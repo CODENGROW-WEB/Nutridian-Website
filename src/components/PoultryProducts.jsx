@@ -147,18 +147,18 @@ export default function PoultryProducts({
   const shareLinks = [
     {
       name: 'Facebook',
-      icon: '/logo_facebook.png',
-      url: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(currentUrl)}`
+      icon: '/logo_facebook.webp',
+      url: 'https://www.facebook.com/share/1A5GBAUGz1/?mibextid=wwXIfr'
     },
     {
       name: 'LinkedIn',
-      icon: '/logo_linkedin.png',
-      url: `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(currentUrl)}`
+      icon: '/logo_linkedin.webp',
+      url: 'https://www.linkedin.com/company/nutridian-animal-health-a-unit-of-kcpl/'
     },
     {
       name: 'WhatsApp',
-      icon: '/logo_whatsapp.png',
-      url: `https://api.whatsapp.com/send?text=${encodeURIComponent((activeProduct?.name || 'Nutridian') + ' - ' + currentUrl)}`
+      icon: '/logo_whatsapp.webp',
+      url: 'https://wa.me/919004423478'
     }
   ]
 

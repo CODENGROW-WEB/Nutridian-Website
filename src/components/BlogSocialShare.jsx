@@ -10,7 +10,7 @@ export default function BlogSocialShare({
   const shareLinks = [
     {
       name: 'Facebook',
-      url: `https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`,
+      url: 'https://www.facebook.com/share/1A5GBAUGz1/?mibextid=wwXIfr',
       hoverBg: 'hover:bg-[#1877f2] hover:text-white',
       icon: (
         <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">

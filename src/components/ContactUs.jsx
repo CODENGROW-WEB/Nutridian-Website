@@ -160,7 +160,7 @@ export default function ContactUs({ onBackToHome }) {
               <div className="flex items-center justify-between px-1 text-center">
                 {/* Facebook */}
                 <a
-                  href="https://facebook.com"
+                  href="https://www.facebook.com/share/1A5GBAUGz1/?mibextid=wwXIfr"
                   target="_blank"
                   rel="noreferrer"
                   className="flex flex-col items-center gap-1 group cursor-pointer"

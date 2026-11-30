@@ -249,7 +249,7 @@ export default function EnquiryPage({ onBackToHome, initialProduct = '' }) {
               
               {/* 1. FACEBOOK */}
               <a
-                href="https://facebook.com"
+                href="https://www.facebook.com/share/1A5GBAUGz1/?mibextid=wwXIfr"
                 target="_blank"
                 rel="noreferrer"
                 className="flex flex-col items-center gap-1.5 group cursor-pointer"
