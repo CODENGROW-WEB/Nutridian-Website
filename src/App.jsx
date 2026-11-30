@@ -221,8 +221,11 @@ function App() {
 
             {/* 5. A Glance At Our Products Section */}
             <GlanceProducts
-              onRequestInfo={(prodName) =>
-                handleNavigate('ENQUIRY', null, { productId: prodName })
+              onSelectProduct={(category, productId) =>
+                handleNavigate('POULTRY PRODUCT', null, {
+                  category: category,
+                  productId: productId
+                })
               }
             />
 

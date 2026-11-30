@@ -1,18 +1,22 @@
 import SectionHeading from './SectionHeading'
 
-export default function GlanceProducts({ onRequestInfo }) {
+export default function GlanceProducts({ onSelectProduct }) {
   const products = [
     {
-      id: 'god_n',
+      id: 'god-n',
       name: 'GOD-N',
+      category: 'Non Antibiotic Growth Promoters',
+      productId: 'god-n',
       logo: '/products/god_n_logo.webp',
       image: '/products/god_n_5000_25kg.webp?v=20261123',
       alt: 'GOD-N 5000 Feed Additive 25kg Bag',
       kcplBadge: true
     },
     {
-      id: 'nutriquinol',
+      id: 'nutriquinol-60',
       name: 'Nutriquinol Powder',
+      category: 'Non Antibiotic Growth Promoters',
+      productId: 'nutriquinol-60',
       logo: '/products/nutriquinol_60_logo.webp',
       isPowder: true,
       image: '/products/nutriquinol_powder_25kg.webp?v=20261123',
@@ -20,8 +24,10 @@ export default function GlanceProducts({ onRequestInfo }) {
       kcplBadge: true
     },
     {
-      id: 'avirom_plus',
+      id: 'avirom-plus',
       name: 'AVIROM PLUS',
+      category: 'Non Antibiotic Growth Promoters',
+      productId: 'avirom-plus',
       logo: '/products/avirom_plus_logo.webp',
       image: '/products/avirom_plus_25kg.webp?v=20261123',
       alt: 'Avirom Plus Premixture 25kg Bag',
@@ -41,7 +47,7 @@ export default function GlanceProducts({ onRequestInfo }) {
           {products.map((p) => (
             <div
               key={p.id}
-              onClick={() => onRequestInfo && onRequestInfo(p.name)}
+              onClick={() => onSelectProduct && onSelectProduct(p.category, p.productId)}
               className="group relative flex flex-col bg-white rounded-3xl border-2 border-slate-300/80 overflow-hidden shadow-lg hover:shadow-2xl hover:border-orange-500/80 transition-all duration-300 cursor-pointer"
             >
               
@@ -56,13 +62,6 @@ export default function GlanceProducts({ onRequestInfo }) {
                   alt={p.alt}
                   className="relative z-10 w-full h-full max-h-[88%] object-contain drop-shadow-[0_18px_30px_rgba(0,0,0,0.30)] transition-transform duration-300 group-hover:scale-105 select-none"
                 />
-
-                {/* Hover CTA Overlay Button */}
-                <div className="absolute inset-0 bg-slate-900/20 backdrop-blur-3xs opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-20">
-                  <span className="px-6 py-3 rounded-full bg-[#ea580c] hover:bg-[#c2410c] text-white text-xs sm:text-sm font-extrabold uppercase tracking-wider shadow-xl transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
-                    Request Information
-                  </span>
-                </div>
               </div>
 
               {/* Bottom White Rectangular Title Box - Authentic Brand Logo Images */}
