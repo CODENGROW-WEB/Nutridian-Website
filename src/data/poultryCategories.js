@@ -725,11 +725,11 @@ export const POULTRY_CATEGORIES = [
         title: 'VITAFAST VIT E 50%',
         subTitle: 'Pure Stabilized Vitamin E 50% Premix Powder',
         rating: 4.8,
-        image: '/products/vitafast_e50_1kg_pack.webp',
+        image: '/products/vitafast_e50_1kg_pack.webp?v=20261130_nobg',
         logoImage: '/products/vitafast_e50_logo.webp',
         gallery: [
-          '/products/vitafast_e50_1kg_pack.webp',
-          '/products/vitafast_e50_5kg_pack.webp',
+          '/products/vitafast_e50_1kg_pack.webp?v=20261130_nobg',
+          '/products/vitafast_e50_5kg_pack.webp?v=20261130_nobg',
           '/products/vitafast_e50_leaflet.webp'
         ],
         composition: 'Each 1 kg contains :\nVitamin E..........................50%\nExcipient (Ad).................100%',
@@ -1029,10 +1029,10 @@ export const POULTRY_CATEGORIES = [
         title: 'NUTRIKACIN',
         subTitle: 'Amikacin Sulphate Injection I.P. (Vet) - Prevents Early Chicks Mortality',
         rating: 4.9,
-        image: '/products/nutrikacin_pack.webp',
+        image: '/products/nutrikacin_pack.webp?v=20261130_nobg',
         logoImage: '/products/nutrikacin_logo.webp',
         gallery: [
-          '/products/nutrikacin_pack.webp',
+          '/products/nutrikacin_pack.webp?v=20261130_nobg',
           '/products/Nutrikacin Leaflet.webp'
         ],
         composition: 'Each ml contains : Amikacin Sulphate IP...........250 mg',
@@ -1046,10 +1046,10 @@ export const POULTRY_CATEGORIES = [
         title: 'TYLOPLUS INJECTABLE',
         subTitle: 'Tylosin Injection IP (Vet) 20%',
         rating: 4.8,
-        image: '/products/tyloplus_inj_pack.webp',
+        image: '/products/tyloplus_inj_pack.webp?v=20261130_nobg',
         logoImage: '/products/tyloplus_logo.webp',
         gallery: [
-          '/products/tyloplus_inj_pack.webp',
+          '/products/tyloplus_inj_pack.webp?v=20261130_nobg',
           '/products/Tyloplus_100 ml Leaflet.webp'
         ],
         composition: 'Each ml contains : \nTylosin IP (Vet) ..... 200 mg \nWater for Injection & Propylene Glycol IP ..... q.s. (In equal Volume)',
