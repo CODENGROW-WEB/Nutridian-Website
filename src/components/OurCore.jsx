@@ -31,7 +31,7 @@ export default function OurCore({ onRequestInfo, onBackToHome, onNavigate }) {
       {/* 1. Top Banner Header: OUR CORE (Full width edge-to-edge touching both sides) */}
       <div className="relative w-full overflow-hidden bg-white border-b border-orange-200/60 shadow-xs">
         <img
-          src="/our_core_banner.webp?v=20261130_hd"
+          src="/our_core_banner.webp?v=20261130_spotlight_bg"
           alt="OUR CORE - Nutridian Animal Health"
           className="w-full h-auto object-contain select-none block"
         />
