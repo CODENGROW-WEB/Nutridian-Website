@@ -1,8 +1,8 @@
 import { POULTRY_CATEGORIES } from '../data/poultryCategories'
 
 export default function CategoryMarquee({ onSelectCategory }) {
-  // Duplicate list to ensure continuous infinite loop
-  const marqueeItems = [...POULTRY_CATEGORIES, ...POULTRY_CATEGORIES, ...POULTRY_CATEGORIES]
+  // 2 sets of categories for seamless 50% loop
+  const marqueeItems = [...POULTRY_CATEGORIES, ...POULTRY_CATEGORIES]
 
   return (
     <div className="w-full bg-transparent pt-10 sm:pt-14 lg:pt-16 pb-4 sm:pb-6 overflow-hidden">

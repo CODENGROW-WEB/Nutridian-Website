@@ -55,7 +55,8 @@
 .animate-marquee {
   display: flex;
   width: max-content;
-  animation: marquee 30s linear infinite;
+  animation: marquee 75s linear infinite;
+  will-change: transform;
 }
 
 .animate-marquee:hover {
