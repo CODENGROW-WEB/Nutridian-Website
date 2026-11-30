@@ -49,11 +49,11 @@ export default function EnquiryPage({ onBackToHome, initialProduct = '' }) {
     <section id="enquiry-page" className="w-full bg-white overflow-hidden min-h-[85vh]">
       
       {/* Top Header Banner - Full width edge-to-edge touching both sides */}
-      <div className="relative w-full overflow-hidden bg-gradient-to-r from-amber-400 via-orange-500 to-amber-500 border-b border-orange-200/60 shadow-xs">
+      <div className="relative w-full overflow-hidden bg-white border-b border-orange-200/60 shadow-xs">
         <img
-          src="/enquire_now_banner.webp"
+          src="/enquire_now_banner.webp?v=20261130_hd"
           alt="ENQUIRE NOW - Nutridian Animal Health"
-          className="w-full h-auto object-cover object-center select-none block"
+          className="w-full h-auto object-contain select-none block"
         />
       </div>
 

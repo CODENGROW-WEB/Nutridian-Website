@@ -29,11 +29,11 @@ export default function OurCore({ onRequestInfo, onBackToHome, onNavigate }) {
     <section id="our-core" className="w-full bg-white overflow-hidden min-h-[80vh]">
       
       {/* 1. Top Banner Header: OUR CORE (Full width edge-to-edge touching both sides) */}
-      <div className="relative w-full overflow-hidden bg-gradient-to-r from-orange-50 via-amber-50 to-orange-50 border-b border-orange-200/60 shadow-xs">
+      <div className="relative w-full overflow-hidden bg-white border-b border-orange-200/60 shadow-xs">
         <img
-          src="/our_core_banner.webp"
+          src="/our_core_banner.webp?v=20261130_hd"
           alt="OUR CORE - Nutridian Animal Health"
-          className="w-full h-auto object-cover object-center select-none block"
+          className="w-full h-auto object-contain select-none block"
         />
       </div>
 
@@ -64,9 +64,9 @@ export default function OurCore({ onRequestInfo, onBackToHome, onNavigate }) {
             <div className="relative group max-w-md w-full flex flex-col items-center justify-center">
               <div className="relative p-2 sm:p-4 flex items-center justify-center">
                 <img
-                  src="/chick_hatching_egg.webp"
+                  src="/chick_hatching_egg.webp?v=20261130_hd"
                   alt="Nutridian Hatching Chick Mascot"
-                  className="w-full max-w-[340px] sm:max-w-[420px] lg:max-w-[460px] h-auto object-contain drop-shadow-2xl group-hover:scale-105 transition-transform duration-500"
+                  className="w-full max-w-[320px] sm:max-w-[380px] lg:max-w-[420px] h-auto object-contain drop-shadow-xl group-hover:scale-105 transition-transform duration-500"
                 />
               </div>
             </div>

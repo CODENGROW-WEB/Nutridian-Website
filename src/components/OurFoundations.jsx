@@ -5,12 +5,12 @@ export default function BlogPage({ onBackToHome, onOpenRequestModal }) {
     <section id="blog-page" className="w-full bg-white overflow-hidden min-h-[85vh]">
       
       {/* Top Banner Header: OUR FOUNDATIONS (Full width edge-to-edge touching both sides) */}
-      <div className="relative w-full overflow-hidden bg-gradient-to-r from-orange-50 via-amber-50 to-orange-50 border-b border-orange-200/60 shadow-xs">
+      <div className="relative w-full overflow-hidden bg-white border-b border-orange-200/60 shadow-xs">
         <div className="relative w-full">
           <img
-            src="/our_foundations_banner.webp"
+            src="/our_foundations_banner.webp?v=20261130_hd"
             alt="OUR FOUNDATIONS - Nutridian Animal Health"
-            className="w-full h-auto object-cover object-center select-none block"
+            className="w-full h-auto object-contain select-none block"
           />
 
           {/* Interactive 'Enquiry Now' Button on Left */}
