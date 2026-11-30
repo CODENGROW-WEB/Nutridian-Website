@@ -30,7 +30,7 @@ export default function BlogSocialShare({
     },
     {
       name: 'LinkedIn',
-      url: `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`,
+      url: 'https://www.linkedin.com/company/nutridian-animal-health-a-unit-of-kcpl/',
       hoverBg: 'hover:bg-[#0a66c2] hover:text-white',
       icon: (
         <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">

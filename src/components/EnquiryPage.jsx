@@ -268,7 +268,7 @@ export default function EnquiryPage({ onBackToHome, initialProduct = '' }) {
 
               {/* 2. LINKEDIN */}
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/company/nutridian-animal-health-a-unit-of-kcpl/"
                 target="_blank"
                 rel="noreferrer"
                 className="flex flex-col items-center gap-1.5 group cursor-pointer"

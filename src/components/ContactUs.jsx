@@ -175,7 +175,7 @@ export default function ContactUs({ onBackToHome }) {
 
                 {/* LinkedIn */}
                 <a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/company/nutridian-animal-health-a-unit-of-kcpl/"
                   target="_blank"
                   rel="noreferrer"
                   className="flex flex-col items-center gap-1 group cursor-pointer"
