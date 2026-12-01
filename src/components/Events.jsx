@@ -236,7 +236,7 @@ export default function Events({ onBackToHome }) {
                     {day.name}
                   </h4>
                   <span className="text-xs sm:text-sm font-semibold text-slate-500 mt-1">
-                    {day.date} &bull; {day.gallery.length} Official Photos
+                    {day.date}
                   </span>
                 </div>
 
