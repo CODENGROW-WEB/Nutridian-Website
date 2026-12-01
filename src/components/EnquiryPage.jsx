@@ -51,7 +51,7 @@ export default function EnquiryPage({ onBackToHome, initialProduct = '' }) {
       {/* Top Header Banner - Full width edge-to-edge touching both sides */}
       <div className="relative w-full overflow-hidden bg-white border-b border-orange-200/60 shadow-xs">
         <img
-          src="/enquire_now_banner.webp?v=20261130_hd"
+          src="/enquire_now_banner.webp?v=20261201_corefont"
           alt="ENQUIRE NOW - Nutridian Animal Health"
           className="w-full h-auto object-contain select-none block"
         />
