@@ -29,13 +29,13 @@ export default function BlogSection({ onNavigate }) {
     {
       id: 3,
       date: 'April 11, 2026',
-      badge: 'Biosecurity',
-      title: 'Optimal Biosecurity & Disinfection Protocols in Hatcheries',
-      excerpt: "Proper biosecurity and water sanitation routines can reduce early chick mortality by up to 80%. Learn about synergistic biocide systems that eliminate biofilms...",
+      badge: 'Gut Health Guide',
+      title: 'Synergistic Gut Health Support Against Bacterial and Protozoal Enteric Challenges',
+      excerpt: "Digestive health is one of the main determinants of productive efficiency in poultry. Discover how AVIROM PLUS combines microencapsulated essential oils with stabilized sodium butyrate for dual-action gut support...",
       image: '/blog/blog_3.webp?v=20261123',
       alt: 'Commercial Poultry Farm Flocks',
       views: 760,
-      clickable: false
+      clickable: true
     }
   ]
 
@@ -46,7 +46,7 @@ export default function BlogSection({ onNavigate }) {
       } else {
         window.location.hash = '#article'
       }
-    } else if (b.id === 2) {
+    } else if (b.id === 2 || b.id === 3) {
       if (onNavigate) {
         onNavigate('BLOG_AVIROM')
       } else {
@@ -132,7 +132,7 @@ export default function BlogSection({ onNavigate }) {
 
                     {/* Exact Share : Facebook, WhatsApp, LinkedIn */}
                     <BlogSocialShare
-                      url={`https://nutridian.netlify.app/#${b.id === 1 ? 'article' : b.id === 2 ? 'blog-avirom' : 'blogs'}`}
+                      url={`https://nutridian.netlify.app/#${b.id === 1 ? 'article' : 'blog-avirom'}`}
                       title={b.title}
                       size="sm"
                     />
