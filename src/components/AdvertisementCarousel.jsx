@@ -4,29 +4,29 @@ export const AD_BANNERS = [
   {
     id: 'avirom-plus',
     title: 'Avirom Plus - Digestive Health Booster',
-    image: '/ads/ad_avirom_plus.webp?v=20261130_hd',
-    fallbackJpg: '/ads/ad_avirom_plus.jpg?v=20261130_hd',
+    image: '/ads/ad_avirom_plus.webp?v=20261201_uhd',
+    fallbackJpg: '/ads/ad_avirom_plus.jpg?v=20261201_uhd',
     category: 'Non Antibiotic Growth Promoters'
   },
   {
     id: 'butyron',
     title: 'Butyron - Digestive Health Enhancer',
-    image: '/ads/ad_butyron.webp?v=20261130_hd',
-    fallbackJpg: '/ads/ad_butyron.jpg?v=20261130_hd',
+    image: '/ads/ad_butyron.webp?v=20261201_uhd',
+    fallbackJpg: '/ads/ad_butyron.jpg?v=20261201_uhd',
     category: 'Organic Acids & Acidifier'
   },
   {
     id: 'god-n',
     title: 'GOD-N - Most Reliable Non Antibiotic Growth Promoter',
-    image: '/ads/ad_god_n.webp?v=20261130_hd',
-    fallbackJpg: '/ads/ad_god_n.jpg?v=20261130_hd',
+    image: '/ads/ad_god_n.webp?v=20261201_uhd',
+    fallbackJpg: '/ads/ad_god_n.jpg?v=20261201_uhd',
     category: 'Non Antibiotic Growth Promoters'
   },
   {
     id: 'nutriquinol',
     title: 'Nutriquinol - 3-in-One Versatile Non Antibiotic Growth Promoter',
-    image: '/ads/ad_nutriquinol.webp?v=20261130_hd',
-    fallbackJpg: '/ads/ad_nutriquinol.jpg?v=20261130_hd',
+    image: '/ads/ad_nutriquinol.webp?v=20261201_uhd',
+    fallbackJpg: '/ads/ad_nutriquinol.jpg?v=20261201_uhd',
     category: 'Non Antibiotic Growth Promoters'
   }
 ]
@@ -35,10 +35,11 @@ export default function AdvertisementCarousel({ className = '' }) {
   const [currentAdIndex, setCurrentAdIndex] = useState(0)
   const [isAdTransitioning, setIsAdTransitioning] = useState(true)
   const [isPaused, setIsPaused] = useState(false)
+  const [zoomedAd, setZoomedAd] = useState(null)
 
-  // Auto transition every 5 seconds (pauses when hovered/touched)
+  // Auto transition every 5 seconds (pauses when hovered/touched or zoomed)
   useEffect(() => {
-    if (isPaused) return
+    if (isPaused || zoomedAd) return
 
     const timer = setInterval(() => {
       setIsAdTransitioning(true)
@@ -46,7 +47,16 @@ export default function AdvertisementCarousel({ className = '' }) {
     }, 5000)
 
     return () => clearInterval(timer)
-  }, [isPaused])
+  }, [isPaused, zoomedAd])
+
+  useEffect(() => {
+    if (!zoomedAd) return
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') setZoomedAd(null)
+    }
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
+  }, [zoomedAd])
 
   const goToPrev = (e) => {
     e?.stopPropagation()
@@ -77,7 +87,8 @@ export default function AdvertisementCarousel({ className = '' }) {
         {AD_BANNERS.map((ad, idx) => (
           <div
             key={ad.id}
-            className="w-full shrink-0 relative flex items-center justify-center bg-white"
+            onClick={() => setZoomedAd(ad)}
+            className="w-full shrink-0 relative flex items-center justify-center bg-white cursor-zoom-in"
           >
             <picture className="w-full block">
               <source srcSet={ad.image} type="image/webp" />
@@ -86,11 +97,9 @@ export default function AdvertisementCarousel({ className = '' }) {
                 alt={ad.title}
                 loading={idx === 0 ? 'eager' : 'lazy'}
                 decoding="async"
-                className="w-full h-auto object-cover select-none block"
+                className="w-full h-auto object-contain select-none block"
                 style={{
-                  imageRendering: '-webkit-optimize-contrast',
-                  transform: 'translateZ(0)',
-                  backfaceVisibility: 'hidden'
+                  imageRendering: 'auto'
                 }}
               />
             </picture>
@@ -138,6 +147,36 @@ export default function AdvertisementCarousel({ className = '' }) {
           />
         ))}
       </div>
+      {/* 4. Fullscreen Lightbox Preview for Ad Inspection */}
+      {zoomedAd && (
+        <div
+          onClick={() => setZoomedAd(null)}
+          className="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6 cursor-pointer"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="relative max-w-6xl w-full bg-white rounded-2xl overflow-hidden shadow-2xl border border-white/20 cursor-default"
+          >
+            <button
+              type="button"
+              onClick={() => setZoomedAd(null)}
+              aria-label="Close banner preview"
+              className="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-black/75 hover:bg-orange-600 text-white flex items-center justify-center font-bold text-sm transition-colors cursor-pointer"
+            >
+              ✕
+            </button>
+            <picture className="w-full block">
+              <source srcSet={zoomedAd.image} type="image/webp" />
+              <img
+                src={zoomedAd.fallbackJpg}
+                alt={zoomedAd.title}
+                className="w-full h-auto object-contain block"
+                style={{ imageRendering: 'auto' }}
+              />
+            </picture>
+          </div>
+        </div>
+      )}
     </section>
   )
 }
