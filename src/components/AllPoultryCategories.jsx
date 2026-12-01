@@ -112,9 +112,6 @@ export default function AllPoultryCategories({ onSelectCategory, onBackToHome })
 
         {/* Section Intro */}
         <div className="text-center max-w-3xl mx-auto mb-10">
-          <span className="inline-block text-[11px] font-extrabold uppercase tracking-widest text-orange-700 bg-orange-50 border border-orange-200 px-3 py-1 rounded-full mb-2.5">
-            Complete Product Portfolio
-          </span>
           <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
             Select a Poultry Product Category
           </h2>
@@ -156,12 +153,6 @@ export default function AllPoultryCategories({ onSelectCategory, onBackToHome })
                       <h3 className="text-lg sm:text-xl font-black text-slate-900 group-hover:text-orange-600 transition-colors leading-snug">
                         {cat.name}
                       </h3>
-
-                      {cat.subcategories && cat.subcategories.length > 0 && (
-                        <p className="text-[11px] font-bold uppercase tracking-wider text-orange-600 mt-1">
-                          {cat.subcategories.length} Subcategories
-                        </p>
-                      )}
 
                       {/* Direct Clickable Product Pills */}
                       <div className="mt-3.5 flex flex-wrap gap-1.5">
