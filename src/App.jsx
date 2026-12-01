@@ -7,6 +7,7 @@ import EnquiryPage from './components/EnquiryPage'
 import Events from './components/Events'
 import BlogPage from './components/BlogPage'
 import BlogDetail from './components/BlogDetail'
+import BlogAviromDetail from './components/BlogAviromDetail'
 import OurFoundations from './components/OurFoundations'
 import PoultryProducts from './components/PoultryProducts'
 import AllPoultryCategories from './components/AllPoultryCategories'
@@ -53,6 +54,8 @@ function App() {
         setActivePage('EVENTS')
       } else if (hash === '#blog-detail' || hash === '#article' || hash === '#pharma-outlook') {
         setActivePage('BLOG_DETAIL')
+      } else if (hash === '#blog-avirom' || hash === '#gut-health') {
+        setActivePage('BLOG_AVIROM')
       } else if (hash === '#our-foundations' || hash === '#foundations' || hash === '#about-us' || hash === '#about') {
         setActivePage('OUR FOUNDATIONS')
       } else if (hash === '#blog' || hash === '#blogs') {
@@ -112,6 +115,8 @@ function App() {
       window.location.hash = '#events'
     } else if (pageName === 'BLOG_DETAIL' || pageName === 'ARTICLE') {
       window.location.hash = '#blog-detail'
+    } else if (pageName === 'BLOG_AVIROM') {
+      window.location.hash = '#blog-avirom'
     } else if (pageName === 'OUR FOUNDATIONS' || pageName === 'FOUNDATIONS') {
       window.location.hash = '#our-foundations'
     } else if (pageName === 'BLOG' || pageName === 'BLOGS') {
@@ -203,6 +208,12 @@ function App() {
             onBackToHome={() => handleNavigate('BLOG')}
             onOpenRequestModal={() => handleNavigate('ENQUIRY')}
             onNavigate={handleNavigate}
+          />
+        ) : activePage === 'BLOG_AVIROM' ? (
+          /* Dedicated Avirom Plus Gut Health Blog Detail Page */
+          <BlogAviromDetail
+            onBackToHome={() => handleNavigate('BLOG')}
+            onOpenRequestModal={() => handleNavigate('ENQUIRY')}
           />
         ) : activePage === 'OUR FOUNDATIONS' || activePage === 'FOUNDATIONS' || activePage === 'ABOUT US' || activePage === 'ABOUT' ? (
           /* Dedicated OUR FOUNDATIONS Page View */

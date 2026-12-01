@@ -23,13 +23,13 @@ export default function BlogPage({ onBackToHome, onNavigate, onOpenRequestModal 
     {
       id: 2,
       date: 'April 11, 2026',
-      badge: 'Nutritional Guide',
-      title: '5 Proven Ways to Increase Milk Yield and Quality',
-      excerpt: "Milk production isn't just about quantity; it's about the right balance of minerals and vitamins. In this blog, we share five expert-backed tips on how to elevate ruminant productivity...",
+      badge: 'Gut Health Guide',
+      title: 'Synergistic Gut Health Support Against Bacterial and Protozoal Enteric Challenges',
+      excerpt: "Digestive health is one of the main determinants of productive efficiency in poultry. Discover how AVIROM PLUS combines microencapsulated essential oils with stabilized sodium butyrate for dual-action gut support...",
       image: '/blog/blog_2.webp?v=20261123',
       alt: 'Poultry Broiler Health and Performance',
       views: 890,
-      clickable: false
+      clickable: true
     },
     {
       id: 3,
@@ -45,11 +45,17 @@ export default function BlogPage({ onBackToHome, onNavigate, onOpenRequestModal 
   ]
 
   const handleCardClick = (b) => {
-    if (b.clickable || b.id === 1) {
+    if (b.id === 1) {
       if (onNavigate) {
         onNavigate('BLOG_DETAIL')
       } else {
         window.location.hash = '#article'
+      }
+    } else if (b.id === 2) {
+      if (onNavigate) {
+        onNavigate('BLOG_AVIROM')
+      } else {
+        window.location.hash = '#blog-avirom'
       }
     }
   }
@@ -187,7 +193,7 @@ export default function BlogPage({ onBackToHome, onNavigate, onOpenRequestModal 
 
                     {/* Exact Share : Facebook, WhatsApp, LinkedIn */}
                     <BlogSocialShare
-                      url={`https://nutridian.netlify.app/#${b.id === 1 ? 'article' : 'blogs'}`}
+                      url={`https://nutridian.netlify.app/#${b.id === 1 ? 'article' : b.id === 2 ? 'blog-avirom' : 'blogs'}`}
                       title={b.title}
                       size="sm"
                     />
