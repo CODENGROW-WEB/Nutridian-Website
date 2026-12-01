@@ -16,37 +16,37 @@ export default function Hero({ onRequestInfo }) {
             {/* The Authentic Hero Banner Graphic */}
             <div className="relative w-full aspect-[1024/396] overflow-hidden">
               <img
-                src="/hero_bg_banner.webp?v=20261201_aligned"
+                src="/hero_bg_banner.webp?v=20261201_balanced"
                 alt="Nutridian Animal Health - Leading Innovation Through Technology"
                 className="w-full h-full object-cover block select-none pointer-events-none"
               />
 
-              {/* Left-Side HTML Overlay: Large, bold, vertically centered */}
-              <div className="absolute inset-y-0 left-0 w-[54%] lg:w-[51%] xl:w-[49%] flex flex-col justify-center pl-6 md:pl-10 lg:pl-14 xl:pl-16 2xl:pl-20 pr-4 sm:pr-6 z-10">
+              {/* Left-Side HTML Overlay: Equal horizontal margins (~5.5% left, ~5.5% middle gap, ~6% right) */}
+              <div className="absolute inset-y-0 left-0 w-[56%] flex flex-col justify-center pb-[4.5%] pl-[5.5%] pr-2 z-10">
                 
                 {/* Main Headline */}
                 <div>
-                  <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-[36px] xl:text-[42px] 2xl:text-[48px] font-extrabold tracking-tight text-white leading-tight drop-shadow-[0_2px_6px_rgba(0,0,0,0.3)]">
+                  <h2 className="text-[2.4vw] font-extrabold tracking-tight text-white leading-tight drop-shadow-[0_2px_6px_rgba(0,0,0,0.3)]">
                     Welcome To,
                   </h2>
-                  <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-[44px] xl:text-[54px] 2xl:text-[62px] font-black tracking-tight text-white leading-[1.08] mt-0.5 sm:mt-1 drop-shadow-[0_3px_8px_rgba(0,0,0,0.35)]">
+                  <h1 className="text-[3.3vw] font-black tracking-tight text-white leading-[1.08] mt-[0.2vw] whitespace-nowrap drop-shadow-[0_3px_8px_rgba(0,0,0,0.35)]">
                     Nutridian Animal Health
                   </h1>
                   
                   {/* White Horizontal Line under headline */}
-                  <div className="h-[2px] md:h-[2.5px] lg:h-[3px] w-full max-w-md lg:max-w-xl xl:max-w-2xl bg-white/90 mt-1.5 sm:mt-2 lg:mt-2.5 drop-shadow-sm" />
+                  <div className="h-[2px] md:h-[2.5px] lg:h-[3px] w-full bg-white/90 mt-[0.7vw] drop-shadow-sm" />
                 </div>
 
                 {/* Description Paragraph */}
-                <p className="text-white text-xs sm:text-[13px] md:text-sm lg:text-[15px] xl:text-[16.5px] 2xl:text-[18px] font-semibold leading-relaxed max-w-xl lg:max-w-2xl xl:max-w-3xl mt-2 md:mt-2.5 lg:mt-3 xl:mt-3.5 drop-shadow-[0_1px_4px_rgba(0,0,0,0.4)]">
+                <p className="text-white text-[1.16vw] font-semibold leading-[1.55] w-full mt-[1vw] drop-shadow-[0_1px_4px_rgba(0,0,0,0.4)]">
                   A premier Indian manufacturer of high-performance poultry feed additives. Our mission is simple: provide farmers with a total range of advanced poultry feed additives that are both highly effective, result oriented and deeply affordable. We help our farmers to maximize flock performance and elevate profitability through every stage of production.
                 </p>
 
                 {/* Request Information Button */}
-                <div className="pt-2.5 md:pt-3 lg:pt-4">
+                <div className="pt-[1.3vw]">
                   <button
                     onClick={onRequestInfo}
-                    className="group inline-flex items-center justify-center px-6 md:px-7 lg:px-9 xl:px-10 py-2 md:py-2.5 lg:py-3 rounded-full text-xs sm:text-sm md:text-base lg:text-lg font-black text-[#b91c1c] bg-gradient-to-b from-white via-[#f1f3f6] to-[#d8dce2] border border-[#b0b7c3] shadow-[0_4px_16px_rgba(0,0,0,0.22),inset_0_2px_2px_rgba(255,255,255,0.95),inset_0_-2px_4px_rgba(0,0,0,0.12)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.28),inset_0_2px_2px_rgba(255,255,255,1)] hover:scale-105 active:scale-95 transition-all cursor-pointer"
+                    className="group inline-flex items-center justify-center px-[2.4vw] py-[0.65vw] rounded-full text-[1.25vw] font-black text-[#b91c1c] bg-gradient-to-b from-white via-[#f1f3f6] to-[#d8dce2] border border-[#b0b7c3] shadow-[0_4px_16px_rgba(0,0,0,0.22),inset_0_2px_2px_rgba(255,255,255,0.95),inset_0_-2px_4px_rgba(0,0,0,0.12)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.28),inset_0_2px_2px_rgba(255,255,255,1)] hover:scale-105 active:scale-95 transition-all cursor-pointer"
                   >
                     <span>Request Information</span>
                   </button>
