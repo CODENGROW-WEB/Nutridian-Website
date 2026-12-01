@@ -105,14 +105,14 @@ export default function ContactUs({ onBackToHome }) {
 
                 {/* Our Address */}
                 <div className="flex items-start gap-3.5">
-                  <div className="w-7 h-7 rounded-full bg-black text-white flex items-center justify-center shrink-0 mt-0.5 shadow-xs">
+                  <div className="w-7 h-7 rounded-full bg-black text-white flex items-center justify-center shrink-0 mt-1 shadow-xs">
                     <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
                       <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z" />
                     </svg>
                   </div>
                   <div>
-                    <h3 className="font-extrabold text-black text-base leading-tight">Our Address</h3>
-                    <p className="text-slate-800 font-semibold mt-0.5 text-sm sm:text-base leading-relaxed">
+                    <h3 className="font-extrabold text-black text-lg sm:text-xl leading-tight">Our Address</h3>
+                    <p className="text-slate-800 font-semibold mt-1 text-base sm:text-lg leading-relaxed">
                       Nutridian Animal Health (A Unit of KCPL)<br />
                       428, Signet A, Lodha Amara,<br />
                       Kolshet, Thane (W)<br />
