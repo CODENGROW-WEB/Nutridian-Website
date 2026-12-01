@@ -8,6 +8,7 @@ import Events from './components/Events'
 import BlogPage from './components/BlogPage'
 import BlogDetail from './components/BlogDetail'
 import BlogAviromDetail from './components/BlogAviromDetail'
+import BlogBreederDetail from './components/BlogBreederDetail'
 import OurFoundations from './components/OurFoundations'
 import PoultryProducts from './components/PoultryProducts'
 import AllPoultryCategories from './components/AllPoultryCategories'
@@ -56,6 +57,8 @@ function App() {
         setActivePage('BLOG_DETAIL')
       } else if (hash === '#blog-avirom' || hash === '#gut-health') {
         setActivePage('BLOG_AVIROM')
+      } else if (hash === '#blog-breeder' || hash === '#breeder-fertility') {
+        setActivePage('BLOG_BREEDER')
       } else if (hash === '#our-foundations' || hash === '#foundations' || hash === '#about-us' || hash === '#about') {
         setActivePage('OUR FOUNDATIONS')
       } else if (hash === '#blog' || hash === '#blogs') {
@@ -117,6 +120,8 @@ function App() {
       window.location.hash = '#blog-detail'
     } else if (pageName === 'BLOG_AVIROM') {
       window.location.hash = '#blog-avirom'
+    } else if (pageName === 'BLOG_BREEDER') {
+      window.location.hash = '#blog-breeder'
     } else if (pageName === 'OUR FOUNDATIONS' || pageName === 'FOUNDATIONS') {
       window.location.hash = '#our-foundations'
     } else if (pageName === 'BLOG' || pageName === 'BLOGS') {
@@ -212,6 +217,12 @@ function App() {
         ) : activePage === 'BLOG_AVIROM' ? (
           /* Dedicated Avirom Plus Gut Health Blog Detail Page */
           <BlogAviromDetail
+            onBackToHome={() => handleNavigate('BLOG')}
+            onOpenRequestModal={() => handleNavigate('ENQUIRY')}
+          />
+        ) : activePage === 'BLOG_BREEDER' ? (
+          /* Dedicated Breeder Male Infertility Blog Detail Page */
+          <BlogBreederDetail
             onBackToHome={() => handleNavigate('BLOG')}
             onOpenRequestModal={() => handleNavigate('ENQUIRY')}
           />

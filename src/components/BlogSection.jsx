@@ -29,11 +29,12 @@ export default function BlogSection({ onNavigate }) {
     {
       id: 3,
       date: 'April 11, 2026',
-      badge: 'Gut Health Guide',
-      title: 'Synergistic Gut Health Support Against Bacterial and Protozoal Enteric Challenges',
-      excerpt: "Digestive health is one of the main determinants of productive efficiency in poultry. Discover how AVIROM PLUS combines microencapsulated essential oils with stabilized sodium butyrate for dual-action gut support...",
-      image: '/blog/blog_3.webp?v=20261123',
-      alt: 'Commercial Poultry Farm Flocks',
+      badge: 'Breeder Nutrition',
+      title: 'Current Breeder Male Infertility Issues: Reasons & Key Nutrient Recommendations',
+      excerpt: "Explore the key reasons behind breeder male infertility—from body weight variation and age after 40 weeks to nutritional deficiencies—alongside Vitamin A, Vitamin E, and Selenium supplementation schedules...",
+      image: '/blog/wingspan_logo.webp',
+      alt: 'WINGSPAN - Breeder Male Fertility & Nutrition Advisory',
+      containImage: true,
       views: 760,
       clickable: true
     }
@@ -46,11 +47,17 @@ export default function BlogSection({ onNavigate }) {
       } else {
         window.location.hash = '#article'
       }
-    } else if (b.id === 2 || b.id === 3) {
+    } else if (b.id === 2) {
       if (onNavigate) {
         onNavigate('BLOG_AVIROM')
       } else {
         window.location.hash = '#blog-avirom'
+      }
+    } else if (b.id === 3) {
+      if (onNavigate) {
+        onNavigate('BLOG_BREEDER')
+      } else {
+        window.location.hash = '#blog-breeder'
       }
     }
   }
@@ -58,7 +65,7 @@ export default function BlogSection({ onNavigate }) {
   return (
     <section id="blog" className="py-12 sm:py-16 bg-[#f7f7f7]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Title Header Badge - Authentic rooster icon + pill heading */}
         <SectionHeading title="BLOGS" className="mb-10 sm:mb-12" />
 
@@ -68,19 +75,20 @@ export default function BlogSection({ onNavigate }) {
             <article
               key={b.id}
               onClick={() => handleCardClick(b)}
-              className={`bg-white border shadow-xs transition-all duration-300 flex flex-col justify-between group ${
-                b.clickable || b.id === 1
-                  ? 'border-orange-300 hover:border-[#ea580c] hover:shadow-xl cursor-pointer hover:-translate-y-1'
-                  : 'border-slate-300 hover:shadow-md'
-              }`}
+              className={`bg-white border shadow-xs transition-all duration-300 flex flex-col justify-between group ${b.clickable || b.id === 1
+                ? 'border-orange-300 hover:border-[#ea580c] hover:shadow-xl cursor-pointer hover:-translate-y-1'
+                : 'border-slate-300 hover:shadow-md'
+                }`}
             >
-              
+
               {/* Top Image Box */}
-              <div className="w-full aspect-[4/3] bg-slate-100 overflow-hidden flex items-center justify-center relative">
+              <div className={`w-full aspect-[4/3] overflow-hidden flex items-center justify-center relative ${b.containImage ? 'bg-white p-5 border-b border-slate-100' : 'bg-slate-100'}`}>
                 <img
                   src={b.image}
                   alt={b.alt || b.title}
-                  className="w-full h-full object-cover object-top block transition-transform duration-500 group-hover:scale-105"
+                  className={`w-full h-full block transition-transform duration-500 group-hover:scale-105 ${
+                    b.containImage ? 'object-contain' : 'object-cover object-top'
+                  }`}
                 />
                 {b.badge && (
                   <span className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-black/80 text-white backdrop-blur-xs">
@@ -108,9 +116,8 @@ export default function BlogSection({ onNavigate }) {
                       </span>
                     )}
                   </div>
-                  <h3 className={`text-base sm:text-lg font-bold leading-snug mt-2 transition-colors ${
-                    b.clickable || b.id === 1 ? 'text-slate-900 group-hover:text-[#ea580c]' : 'text-slate-900'
-                  }`}>
+                  <h3 className={`text-base sm:text-lg font-bold leading-snug mt-2 transition-colors ${b.clickable || b.id === 1 ? 'text-slate-900 group-hover:text-[#ea580c]' : 'text-slate-900'
+                    }`}>
                     {b.title}
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed mt-2.5 font-normal line-clamp-3">
@@ -132,7 +139,7 @@ export default function BlogSection({ onNavigate }) {
 
                     {/* Exact Share : Facebook, WhatsApp, LinkedIn */}
                     <BlogSocialShare
-                      url={`https://nutridian.netlify.app/#${b.id === 1 ? 'article' : 'blog-avirom'}`}
+                      url={`https://nutridian.netlify.app/#${b.id === 1 ? 'article' : b.id === 2 ? 'blog-avirom' : 'blog-breeder'}`}
                       title={b.title}
                       size="sm"
                     />
