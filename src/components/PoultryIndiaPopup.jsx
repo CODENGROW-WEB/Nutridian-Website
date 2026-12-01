@@ -1,6 +1,28 @@
-import { useEffect } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
 export default function PoultryIndiaPopup({ isOpen, onClose }) {
+  const [isRevealed, setIsRevealed] = useState(false)
+  const imgRef = useRef(null)
+
+  const triggerReveal = () => {
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        setIsRevealed(true)
+      })
+    })
+  }
+
+  useEffect(() => {
+    if (!isOpen) {
+      setIsRevealed(false)
+      return
+    }
+
+    if (imgRef.current?.complete) {
+      triggerReveal()
+    }
+  }, [isOpen])
+
   // Close on Escape key press
   useEffect(() => {
     if (!isOpen) return
@@ -33,17 +55,22 @@ export default function PoultryIndiaPopup({ isOpen, onClose }) {
     <div
       role="dialog"
       aria-modal="true"
-      aria-label="Poultry India 2026"
-      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-slate-950/80 backdrop-blur-sm animate-in fade-in duration-300 cursor-pointer"
+      aria-label="Memorise - Poultry India Expo 2026"
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-slate-950/80 backdrop-blur-sm animate-popup-backdrop cursor-pointer"
       onClick={(e) => {
         if (e.target === e.currentTarget) {
           onClose()
         }
       }}
     >
-      {/* Pure Image Container */}
-      <div className="relative max-w-sm sm:max-w-md md:max-w-lg lg:max-w-xl max-h-[90vh] rounded-2xl sm:rounded-3xl shadow-[0_25px_60px_rgba(0,0,0,0.7)] overflow-hidden flex items-center justify-center animate-in zoom-in-95 duration-300 cursor-default">
-        
+      {/* Pure Image Container with Blur-to-Normal Reveal Animation */}
+      <div
+        className={`relative max-w-sm sm:max-w-md md:max-w-lg lg:max-w-xl max-h-[90vh] rounded-2xl sm:rounded-3xl shadow-[0_25px_60px_rgba(0,0,0,0.7)] overflow-hidden flex items-center justify-center cursor-default popup-blur-transition ${
+          isRevealed
+            ? 'blur-0 opacity-100 scale-100'
+            : 'blur-[22px] opacity-0 scale-95'
+        }`}
+      >
         {/* Minimalist Close 'X' Button in Corner */}
         <button
           type="button"
@@ -58,8 +85,10 @@ export default function PoultryIndiaPopup({ isOpen, onClose }) {
 
         {/* Pure Image Only */}
         <img
-          src="/events/poultry_india_2026_popup.webp"
-          alt="Meet Us at Poultry India 2026 - Nutridian Animal Health"
+          ref={imgRef}
+          src="/events/poultry_india_2026_memorise.webp"
+          alt="Memorise Poultry India Expo 2026 - Nutridian Animal Health & KCPL"
+          onLoad={triggerReveal}
           className="w-full h-auto max-h-[90vh] object-contain rounded-2xl sm:rounded-3xl select-none"
         />
       </div>
