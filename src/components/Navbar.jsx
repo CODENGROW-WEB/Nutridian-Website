@@ -8,7 +8,7 @@ export default function Navbar({ activePage = 'HOME', onNavigate, onOpenRequestM
   const [isPoultryDropdownOpen, setIsPoultryDropdownOpen] = useState(false)
   const [mobilePoultryOpen, setMobilePoultryOpen] = useState(false)
   const [expandedMobileCat, setExpandedMobileCat] = useState('anticoccidials')
-  const [expandedMobileSubcat, setExpandedMobileSubcat] = useState('anticoccidials-combinations')
+  const [expandedMobileSubcat, setExpandedMobileSubcat] = useState('ionophores')
 
   const dropdownTimeoutRef = useRef(null)
 

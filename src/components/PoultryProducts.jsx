@@ -4,7 +4,7 @@ import AdvertisementCarousel from './AdvertisementCarousel'
 
 export default function PoultryProducts({
   category = 'Anticoccidials',
-  subcategory = 'Anticoccidials Combinations',
+  subcategory = 'Ionophores',
   productId = null,
   onSelectCategory,
   onViewAllCategories,
@@ -12,7 +12,7 @@ export default function PoultryProducts({
   onRequestInfo,
 }) {
   const [activeCatName, setActiveCatName] = useState(category || 'Anticoccidials')
-  const [activeSubcatName, setActiveSubcatName] = useState(subcategory || 'Anticoccidials Combinations')
+  const [activeSubcatName, setActiveSubcatName] = useState(subcategory || 'Ionophores')
   const [selectedProdId, setSelectedProdId] = useState(productId)
   const [activeImageIndex, setActiveImageIndex] = useState(0)
   const [isLightboxOpen, setIsLightboxOpen] = useState(false)
@@ -71,8 +71,8 @@ export default function PoultryProducts({
   const currentSubcategory = hasSubcategories
     ? currentCategory.subcategories.find(
       (s) =>
-        s.name.toLowerCase() === activeSubcatName.toLowerCase() ||
-        s.id === activeSubcatName.toLowerCase()
+        s.name.toLowerCase() === activeSubcatName?.toLowerCase() ||
+        s.id === activeSubcatName?.toLowerCase()
     ) || currentCategory.subcategories[0]
     : null
 

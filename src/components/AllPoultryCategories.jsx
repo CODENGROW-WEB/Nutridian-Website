@@ -24,6 +24,7 @@ export default function AllPoultryCategories({ onSelectCategory, onBackToHome })
   const filteredCategories = trimmed
     ? POULTRY_CATEGORIES.filter((cat) => {
         if (cat.name.toLowerCase().includes(trimmed)) return true
+        if (cat.subcategories?.some((sub) => sub.name.toLowerCase().includes(trimmed))) return true
         const prods = getCategoryProducts(cat)
         return prods.some(
           (p) =>
@@ -154,23 +155,59 @@ export default function AllPoultryCategories({ onSelectCategory, onBackToHome })
                         {cat.name}
                       </h3>
 
-                      {/* Direct Clickable Product Pills */}
-                      <div className="mt-3.5 flex flex-wrap gap-1.5">
-                        {allProds.map((prod) => (
-                          <button
-                            key={prod.id}
-                            type="button"
-                            onClick={(e) => {
-                              e.stopPropagation()
-                              onSelectCategory &&
-                                onSelectCategory(cat.name, prod._subcategoryName, prod.id)
-                            }}
-                            className="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-orange-600 text-slate-700 hover:text-white text-[11px] font-bold transition-colors border border-slate-200/80 hover:border-orange-600 cursor-pointer text-left"
-                          >
-                            {prod.name}
-                          </button>
-                        ))}
-                      </div>
+                      {/* Subcategory Grouped Layout (for Anticoccidials) vs Flat Product Pills */}
+                      {cat.subcategories && cat.subcategories.length > 0 ? (
+                        <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-3.5">
+                          {cat.subcategories.map((sub, subIdx) => (
+                            <div key={sub.id} className="space-y-1.5">
+                              <button
+                                type="button"
+                                onClick={(e) => {
+                                  e.stopPropagation()
+                                  onSelectCategory &&
+                                    onSelectCategory(cat.name, sub.name, sub.products?.[0]?.id || null)
+                                }}
+                                className="text-left text-xs sm:text-[13px] font-bold text-slate-800 hover:text-orange-600 transition-colors cursor-pointer block leading-snug"
+                              >
+                                {subIdx + 1}. {sub.name}
+                              </button>
+                              <div className="flex flex-wrap gap-1.5">
+                                {(sub.products || []).map((prod) => (
+                                  <button
+                                    key={prod.id}
+                                    type="button"
+                                    onClick={(e) => {
+                                      e.stopPropagation()
+                                      onSelectCategory &&
+                                        onSelectCategory(cat.name, sub.name, prod.id)
+                                    }}
+                                    className="px-2 py-0.5 rounded-lg bg-slate-100 hover:bg-orange-600 text-slate-700 hover:text-white text-[11px] font-semibold transition-colors border border-slate-200/80 hover:border-orange-600 cursor-pointer text-left"
+                                  >
+                                    {prod.name}
+                                  </button>
+                                ))}
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      ) : (
+                        <div className="mt-3.5 flex flex-wrap gap-1.5">
+                          {allProds.map((prod) => (
+                            <button
+                              key={prod.id}
+                              type="button"
+                              onClick={(e) => {
+                                e.stopPropagation()
+                                onSelectCategory &&
+                                  onSelectCategory(cat.name, prod._subcategoryName, prod.id)
+                              }}
+                              className="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-orange-600 text-slate-700 hover:text-white text-[11px] font-bold transition-colors border border-slate-200/80 hover:border-orange-600 cursor-pointer text-left"
+                            >
+                              {prod.name}
+                            </button>
+                          ))}
+                        </div>
+                      )}
                     </div>
 
                     {/* Card Footer CTA */}
