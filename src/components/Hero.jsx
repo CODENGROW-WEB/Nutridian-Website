@@ -16,7 +16,7 @@ export default function Hero({ onRequestInfo }) {
             {/* The Authentic Hero Banner Graphic */}
             <div className="relative w-full aspect-[1024/396] overflow-hidden">
               <img
-                src="/hero_bg_banner.webp?v=20261130_silk_bg"
+                src="/hero_bg_banner.webp?v=20261201_aligned"
                 alt="Nutridian Animal Health - Leading Innovation Through Technology"
                 className="w-full h-full object-cover block select-none pointer-events-none"
               />
@@ -92,7 +92,7 @@ export default function Hero({ onRequestInfo }) {
           <div className="w-full flex justify-center pt-4 pb-2 overflow-hidden">
             <div className="relative w-full max-w-[280px] xs:max-w-[320px] sm:max-w-[340px] flex justify-center z-10">
               <img
-                src="/hero_mascot_seamless.webp?v=20261130_silk_bg"
+                src="/hero_mascot_seamless.webp?v=20261201_aligned"
                 alt="Nutridian Animal Health Poultry Mascot"
                 className="w-full h-auto object-contain block select-none pointer-events-none"
               />
