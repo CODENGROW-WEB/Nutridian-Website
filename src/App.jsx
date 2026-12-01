@@ -22,6 +22,7 @@ import Footer from './components/Footer'
 import RequestInfoModal from './components/RequestInfoModal'
 import SearchModal from './components/SearchModal'
 import PoultryIndiaPopup from './components/PoultryIndiaPopup'
+import FloatingWhatsApp from './components/FloatingWhatsApp'
 import { POULTRY_CATEGORIES } from './data/poultryCategories'
 
 function App() {
@@ -308,6 +309,9 @@ function App() {
         isOpen={isPoultryPopupOpen}
         onClose={() => setIsPoultryPopupOpen(false)}
       />
+
+      {/* Floating Bottom-Right WhatsApp Action Button */}
+      <FloatingWhatsApp />
     </div>
   )
 }
