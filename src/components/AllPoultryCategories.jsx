@@ -153,15 +153,6 @@ export default function AllPoultryCategories({ onSelectCategory, onBackToHome })
                   {/* Category Content Only */}
                   <div className="flex-1 p-5 sm:p-6 flex flex-col justify-between bg-white">
                     <div>
-                      <div className="flex items-center justify-between gap-2 mb-3">
-                        <span className="inline-flex items-center justify-center px-2.5 py-1 rounded-full bg-slate-900 text-white text-[11px] font-black tracking-wider">
-                          {String(cat.number).padStart(2, '0')}
-                        </span>
-                        <span className="inline-flex items-center px-2.5 py-1 rounded-full bg-orange-600/95 text-white text-[11px] font-bold">
-                          {allProds.length} {allProds.length === 1 ? 'Product' : 'Products'}
-                        </span>
-                      </div>
-
                       <h3 className="text-lg sm:text-xl font-black text-slate-900 group-hover:text-orange-600 transition-colors leading-snug">
                         {cat.name}
                       </h3>
