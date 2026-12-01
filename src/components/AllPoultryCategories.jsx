@@ -17,15 +17,6 @@ function getCategoryProducts(cat) {
   }))
 }
 
-function getCategoryShowcaseImage(cat, allProds) {
-  // Prefer a clean transparent pack image if the first product uses a cover brochure
-  if (cat.id === 'anti-mycoplasma') {
-    const nutrimulin = allProds.find((p) => p.id === 'nutrimulin-80')
-    if (nutrimulin?.image) return nutrimulin.image
-  }
-  return allProds[0]?.image || '/products/nutriquinol_powder_25kg.webp'
-}
-
 export default function AllPoultryCategories({ onSelectCategory, onBackToHome }) {
   const [searchQuery, setSearchQuery] = useState('')
 
@@ -150,7 +141,6 @@ export default function AllPoultryCategories({ onSelectCategory, onBackToHome })
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {filteredCategories.map((cat) => {
               const allProds = getCategoryProducts(cat)
-              const showcaseImage = getCategoryShowcaseImage(cat, allProds)
               const initialSub = cat.subcategories ? cat.subcategories[0]?.name : null
               const initialProd = allProds[0]?.id || null
 
@@ -160,31 +150,18 @@ export default function AllPoultryCategories({ onSelectCategory, onBackToHome })
                   onClick={() => onSelectCategory && onSelectCategory(cat.name, initialSub, initialProd)}
                   className="group relative flex flex-col bg-white rounded-3xl border-2 border-slate-200/90 overflow-hidden shadow-md hover:shadow-2xl hover:border-orange-500/80 transition-all duration-300 cursor-pointer"
                 >
-                  {/* Visual Showcase Header */}
-                  <div className="relative w-full aspect-[4/3] bg-gradient-to-b from-[#eef2f6] via-[#e2e8f0]/60 to-[#edf2f7] border-b border-slate-200 p-5 sm:p-6 flex items-center justify-center overflow-hidden">
-                    <div className="absolute inset-x-5 top-5 bottom-0 bg-white/75 rounded-t-[70px] border-t border-x border-white/80 pointer-events-none" />
-
-                    {/* Category Number Pill */}
-                    <span className="absolute top-3.5 left-3.5 z-20 inline-flex items-center justify-center px-2.5 py-1 rounded-full bg-slate-900 text-white text-[11px] font-black tracking-wider shadow-sm">
-                      {String(cat.number).padStart(2, '0')}
-                    </span>
-
-                    {/* Product Count Pill */}
-                    <span className="absolute top-3.5 right-3.5 z-20 inline-flex items-center px-2.5 py-1 rounded-full bg-orange-600/95 text-white text-[11px] font-bold shadow-sm">
-                      {allProds.length} {allProds.length === 1 ? 'Product' : 'Products'}
-                    </span>
-
-                    <img
-                      src={showcaseImage}
-                      alt={cat.name}
-                      loading="lazy"
-                      className="relative z-10 w-full h-full max-h-[88%] object-contain drop-shadow-[0_14px_24px_rgba(0,0,0,0.22)] transition-transform duration-300 group-hover:scale-105 select-none"
-                    />
-                  </div>
-
-                  {/* Category Details & Direct Product Selectors */}
+                  {/* Category Content Only */}
                   <div className="flex-1 p-5 sm:p-6 flex flex-col justify-between bg-white">
                     <div>
+                      <div className="flex items-center justify-between gap-2 mb-3">
+                        <span className="inline-flex items-center justify-center px-2.5 py-1 rounded-full bg-slate-900 text-white text-[11px] font-black tracking-wider">
+                          {String(cat.number).padStart(2, '0')}
+                        </span>
+                        <span className="inline-flex items-center px-2.5 py-1 rounded-full bg-orange-600/95 text-white text-[11px] font-bold">
+                          {allProds.length} {allProds.length === 1 ? 'Product' : 'Products'}
+                        </span>
+                      </div>
+
                       <h3 className="text-lg sm:text-xl font-black text-slate-900 group-hover:text-orange-600 transition-colors leading-snug">
                         {cat.name}
                       </h3>
