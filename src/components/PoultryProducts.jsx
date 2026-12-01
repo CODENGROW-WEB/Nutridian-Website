@@ -7,6 +7,7 @@ export default function PoultryProducts({
   subcategory = 'Anticoccidials Combinations',
   productId = null,
   onSelectCategory,
+  onViewAllCategories,
   onBackToHome,
   onRequestInfo,
 }) {
@@ -100,6 +101,7 @@ export default function PoultryProducts({
     if (onSelectCategory) {
       onSelectCategory(cat.name, initialSub, firstProd)
     }
+    window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
   const handleSubcategorySwitch = (sub) => {
@@ -197,20 +199,45 @@ export default function PoultryProducts({
 
         {/* Top Navigation Breadcrumb & Back Button */}
         <div className="mb-5 sm:mb-6 flex flex-wrap items-center justify-between gap-2.5 sm:gap-3 border-b border-slate-200 pb-3 sm:pb-4">
-          <button
-            onClick={onBackToHome}
-            className="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 rounded-xl bg-slate-100 hover:bg-orange-100 text-slate-700 hover:text-orange-700 font-bold text-xs transition-colors cursor-pointer"
-          >
-            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-            </svg>
-            <span>Back to Home</span>
-          </button>
+          <div className="flex flex-wrap items-center gap-2">
+            {onViewAllCategories && (
+              <button
+                onClick={onViewAllCategories}
+                className="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-bold text-xs transition-colors cursor-pointer shadow-xs"
+              >
+                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+                <span>All 15 Categories</span>
+              </button>
+            )}
+            <button
+              onClick={onBackToHome}
+              className="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 rounded-xl bg-slate-100 hover:bg-orange-100 text-slate-700 hover:text-orange-700 font-bold text-xs transition-colors cursor-pointer"
+            >
+              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+              </svg>
+              <span>Back to Home</span>
+            </button>
+          </div>
 
           <div className="text-xs font-semibold text-slate-400 flex flex-wrap items-center gap-1">
-            <span>Home</span>
+            <button
+              type="button"
+              onClick={onBackToHome}
+              className="hover:text-orange-600 transition-colors cursor-pointer"
+            >
+              Home
+            </button>
             <span>/</span>
-            <span className="text-slate-600 font-bold">Poultry Product</span>
+            <button
+              type="button"
+              onClick={() => onViewAllCategories && onViewAllCategories()}
+              className="text-slate-600 hover:text-orange-600 font-bold transition-colors cursor-pointer"
+            >
+              Poultry Product
+            </button>
             <span>/</span>
             <span className="text-orange-600 font-extrabold">{currentCategory.name}</span>
             {currentSubcategory && (

@@ -69,9 +69,9 @@ export default function Navbar({ activePage = 'HOME', onNavigate, onOpenRequestM
     } else if (link.name === 'POULTRY PRODUCT') {
       if (onNavigate) {
         onNavigate('POULTRY PRODUCT', null, {
-          category: 'Anticoccidials',
-          subcategory: 'Anticoccidials Combinations',
-          productId: 'coxicheck-mn'
+          category: null,
+          subcategory: null,
+          productId: null
         })
       }
     } else if (link.name === 'EVENTS') {

@@ -9,6 +9,7 @@ import BlogPage from './components/BlogPage'
 import BlogDetail from './components/BlogDetail'
 import OurFoundations from './components/OurFoundations'
 import PoultryProducts from './components/PoultryProducts'
+import AllPoultryCategories from './components/AllPoultryCategories'
 import CategoryMarquee from './components/CategoryMarquee'
 import ComplianceCertifications from './components/ComplianceCertifications'
 import WhyChooseUs from './components/WhyChooseUs'
@@ -23,9 +24,9 @@ import { POULTRY_CATEGORIES } from './data/poultryCategories'
 
 function App() {
   const [activePage, setActivePage] = useState('HOME')
-  const [selectedCategory, setSelectedCategory] = useState('Anticoccidials')
-  const [selectedSubcategory, setSelectedSubcategory] = useState('Anticoccidials Combinations')
-  const [selectedProductId, setSelectedProductId] = useState('coxicheck-mn')
+  const [selectedCategory, setSelectedCategory] = useState(null)
+  const [selectedSubcategory, setSelectedSubcategory] = useState(null)
+  const [selectedProductId, setSelectedProductId] = useState(null)
   const [isRequestModalOpen, setIsRequestModalOpen] = useState(false)
   const [isSearchModalOpen, setIsSearchModalOpen] = useState(false)
   const [isPoultryPopupOpen, setIsPoultryPopupOpen] = useState(false)
@@ -45,6 +46,9 @@ function App() {
         setActivePage('OUR CORE')
       } else if (hash === '#products' || hash === '#poultry') {
         setActivePage('POULTRY PRODUCT')
+        setSelectedCategory(null)
+        setSelectedSubcategory(null)
+        setSelectedProductId(null)
       } else if (hash === '#events') {
         setActivePage('EVENTS')
       } else if (hash === '#blog-detail' || hash === '#article' || hash === '#pharma-outlook') {
@@ -73,7 +77,11 @@ function App() {
   const handleNavigate = (pageName, anchor, categoryData) => {
     setActivePage(pageName)
     if (categoryData) {
-      if (categoryData.category) {
+      if (categoryData.category === null) {
+        setSelectedCategory(null)
+        setSelectedSubcategory(null)
+        setSelectedProductId(null)
+      } else if (categoryData.category) {
         setSelectedCategory(categoryData.category)
         const catObj = POULTRY_CATEGORIES.find(
           (c) =>
@@ -91,6 +99,10 @@ function App() {
         if (categoryData.subcategory !== undefined) setSelectedSubcategory(categoryData.subcategory)
         if (categoryData.productId !== undefined) setSelectedProductId(categoryData.productId)
       }
+    } else if (pageName === 'POULTRY PRODUCT' || pageName === 'PRODUCTS') {
+      setSelectedCategory(null)
+      setSelectedSubcategory(null)
+      setSelectedProductId(null)
     }
     if (pageName === 'OUR CORE') {
       window.location.hash = '#our-core'
@@ -147,19 +159,32 @@ function App() {
             <WhyChooseUs />
           </>
         ) : activePage === 'POULTRY PRODUCT' || activePage === 'PRODUCTS' ? (
-          /* Dedicated POULTRY PRODUCT Page View */
-          <PoultryProducts
-            category={selectedCategory}
-            subcategory={selectedSubcategory}
-            productId={selectedProductId}
-            onSelectCategory={(catName, subcatName, prodId) => {
-              setSelectedCategory(catName)
-              setSelectedSubcategory(subcatName || null)
-              if (prodId) setSelectedProductId(prodId)
-            }}
-            onBackToHome={() => handleNavigate('HOME')}
-            onRequestInfo={() => handleNavigate('ENQUIRY')}
-          />
+          /* POULTRY PRODUCT: Show All 15 Main Categories Overview when no category selected, else Category Product Detail */
+          !selectedCategory ? (
+            <AllPoultryCategories
+              onSelectCategory={(catName, subcatName, prodId) => {
+                setSelectedCategory(catName)
+                setSelectedSubcategory(subcatName || null)
+                setSelectedProductId(prodId || null)
+                window.scrollTo({ top: 0, behavior: 'instant' })
+              }}
+              onBackToHome={() => handleNavigate('HOME')}
+            />
+          ) : (
+            <PoultryProducts
+              category={selectedCategory}
+              subcategory={selectedSubcategory}
+              productId={selectedProductId}
+              onSelectCategory={(catName, subcatName, prodId) => {
+                setSelectedCategory(catName)
+                setSelectedSubcategory(subcatName || null)
+                if (prodId) setSelectedProductId(prodId)
+              }}
+              onViewAllCategories={() => handleNavigate('POULTRY PRODUCT', null, { category: null })}
+              onBackToHome={() => handleNavigate('HOME')}
+              onRequestInfo={() => handleNavigate('ENQUIRY')}
+            />
+          )
         ) : activePage === 'EVENTS' ? (
           /* Dedicated EVENTS Page View */
           <Events
