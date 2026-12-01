@@ -137,8 +137,10 @@ export default function Footer({ onOpenRequestModal, onNavigate }) {
               </h4>
               <p className="text-xs sm:text-sm text-slate-800 leading-relaxed font-semibold">
                 Nutridian Animal Health (A Unit of KCPL)<br />
-                428, Signet A, Lodha Amara, Kolshet,<br />
-                Thane (W) - 400 607.
+                428, Signet A, Lodha Amara,<br />
+                Kolshet, Thane (W)<br />
+                Mumbai- 400607<br />
+                Maharashtra, India
               </p>
             </div>
 

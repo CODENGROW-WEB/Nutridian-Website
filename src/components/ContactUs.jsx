@@ -115,7 +115,9 @@ export default function ContactUs({ onBackToHome }) {
                     <p className="text-slate-800 font-semibold mt-0.5 text-sm sm:text-base leading-relaxed">
                       Nutridian Animal Health (A Unit of KCPL)<br />
                       428, Signet A, Lodha Amara,<br />
-                      Kolshet, Thane (W) - 400 607.
+                      Kolshet, Thane (W)<br />
+                      Mumbai- 400607<br />
+                      Maharashtra, India
                     </p>
                   </div>
                 </div>
