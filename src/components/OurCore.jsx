@@ -28,12 +28,12 @@ export default function OurCore({ onRequestInfo, onBackToHome, onNavigate }) {
   return (
     <section id="our-core" className="w-full bg-white overflow-hidden min-h-[80vh]">
       
-      {/* 1. Top Banner Header: OUR CORE (Full width edge-to-edge touching both sides) */}
-      <div className="relative w-full overflow-hidden bg-white border-b border-orange-200/60 shadow-xs">
+      {/* 1. Top Banner Header: OUR CORE (Exact 1024/396 ratio matching Hero banner) */}
+      <div className="relative w-full aspect-[1024/396] overflow-hidden bg-white border-b border-orange-200/60 shadow-xs">
         <img
-          src="/our_core_banner.webp?v=20261130_spotlight_bg"
+          src="/our_core_banner.webp?v=20261201_spaced"
           alt="OUR CORE - Nutridian Animal Health"
-          className="w-full h-auto object-contain select-none block"
+          className="w-full h-full object-cover select-none block"
         />
       </div>
 
@@ -59,14 +59,14 @@ export default function OurCore({ onRequestInfo, onBackToHome, onNavigate }) {
         {/* 2. Content Section: 2 Column Layout (Left: Hatching Chick Egg Art, Right: Details) */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-16">
 
-          {/* Left Column: Hatching Chick Illustration (Using exact provided image - enlarged to match marked size) */}
+          {/* Left Column: Hatching Chick Illustration with clean 4-side breathing space */}
           <div className="lg:col-span-5 flex justify-center">
             <div className="relative group max-w-md w-full flex flex-col items-center justify-center">
-              <div className="relative p-2 sm:p-4 flex items-center justify-center">
+              <div className="relative p-5 sm:p-8 flex items-center justify-center">
                 <img
                   src="/chick_hatching_egg.webp?v=20261130_hd"
                   alt="Nutridian Hatching Chick Mascot"
-                  className="w-full max-w-[320px] sm:max-w-[380px] lg:max-w-[420px] h-auto object-contain drop-shadow-xl group-hover:scale-105 transition-transform duration-500"
+                  className="w-full max-w-[260px] sm:max-w-[310px] lg:max-w-[350px] h-auto object-contain drop-shadow-xl group-hover:scale-105 transition-transform duration-500"
                 />
               </div>
             </div>
