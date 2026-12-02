@@ -25,6 +25,128 @@ import PoultryIndiaPopup from './components/PoultryIndiaPopup'
 import FloatingWhatsApp from './components/FloatingWhatsApp'
 import { POULTRY_CATEGORIES } from './data/poultryCategories'
 
+function findCategoryByQuery(query) {
+  if (!query) return null
+  const q = decodeURIComponent(String(query)).trim().toLowerCase()
+  return (
+    POULTRY_CATEGORIES.find(
+      (c) =>
+        c.id.toLowerCase() === q ||
+        c.name.toLowerCase() === q ||
+        c.label?.toLowerCase() === q
+    ) || null
+  )
+}
+
+function resolveCategorySelection(categoryData = {}) {
+  const catObj = findCategoryByQuery(categoryData.categoryId || categoryData.category)
+  if (!catObj) {
+    return {
+      category: null,
+      subcategory: null,
+      productId: null,
+      hash: '#products',
+    }
+  }
+
+  if (catObj.subcategories && catObj.subcategories.length > 0) {
+    const subQuery = categoryData.subcategoryId || categoryData.subcategory
+    const prodQuery = categoryData.productId
+
+    let subObj = null
+    if (subQuery) {
+      const sq = decodeURIComponent(String(subQuery)).trim().toLowerCase()
+      subObj =
+        catObj.subcategories.find(
+          (s) => s.id.toLowerCase() === sq || s.name.toLowerCase() === sq
+        ) || null
+    }
+    if (!subObj && prodQuery) {
+      const pq = decodeURIComponent(String(prodQuery)).trim().toLowerCase()
+      subObj =
+        catObj.subcategories.find((s) =>
+          (s.products || []).some((p) => p.id.toLowerCase() === pq)
+        ) || null
+    }
+    if (!subObj) {
+      subObj = catObj.subcategories[0]
+    }
+
+    const prodList = subObj?.products || []
+    let prodObj = null
+    if (prodQuery) {
+      const pq = decodeURIComponent(String(prodQuery)).trim().toLowerCase()
+      prodObj = prodList.find((p) => p.id.toLowerCase() === pq) || null
+    }
+    if (!prodObj) {
+      prodObj = prodList[0] || null
+    }
+
+    const hashParts = ['#products', catObj.id]
+    if (subObj) hashParts.push(subObj.id)
+    if (prodObj) hashParts.push(prodObj.id)
+
+    return {
+      category: catObj.name,
+      subcategory: subObj ? subObj.name : null,
+      productId: prodObj ? prodObj.id : null,
+      hash: hashParts.join('/'),
+    }
+  }
+
+  const prodList = catObj.products || []
+  let prodObj = null
+  if (categoryData.productId) {
+    const pq = decodeURIComponent(String(categoryData.productId)).trim().toLowerCase()
+    prodObj = prodList.find((p) => p.id.toLowerCase() === pq) || null
+  }
+  if (!prodObj) {
+    prodObj = prodList[0] || null
+  }
+
+  const hash = prodObj ? `#products/${catObj.id}/${prodObj.id}` : `#products/${catObj.id}`
+  return {
+    category: catObj.name,
+    subcategory: null,
+    productId: prodObj ? prodObj.id : null,
+    hash,
+  }
+}
+
+function parseProductHash(rawHash) {
+  const cleaned = rawHash.replace(/^#/, '')
+  const segments = cleaned.split('/').filter(Boolean)
+  if (segments.length <= 1) {
+    return resolveCategorySelection({})
+  }
+
+  const catObj = findCategoryByQuery(segments[1])
+  if (!catObj) {
+    return resolveCategorySelection({})
+  }
+
+  if (segments.length === 2) {
+    return resolveCategorySelection({ categoryId: catObj.id })
+  }
+
+  if (segments.length === 3) {
+    const second = segments[2]
+    const subMatch = catObj.subcategories?.find(
+      (s) => s.id.toLowerCase() === decodeURIComponent(second).toLowerCase()
+    )
+    if (subMatch) {
+      return resolveCategorySelection({ categoryId: catObj.id, subcategoryId: subMatch.id })
+    }
+    return resolveCategorySelection({ categoryId: catObj.id, productId: second })
+  }
+
+  return resolveCategorySelection({
+    categoryId: catObj.id,
+    subcategoryId: segments[2],
+    productId: segments[3],
+  })
+}
+
 function App() {
   const [activePage, setActivePage] = useState('HOME')
   const [selectedCategory, setSelectedCategory] = useState(null)
@@ -42,16 +164,38 @@ function App() {
     return () => clearTimeout(timer)
   }, [])
 
+  const applyCategorySelection = (categoryData = {}, { replaceHash = false } = {}) => {
+    const resolved = resolveCategorySelection(categoryData)
+    setSelectedCategory(resolved.category)
+    setSelectedSubcategory(resolved.subcategory)
+    setSelectedProductId(resolved.productId)
+    if (window.location.hash.toLowerCase() !== resolved.hash.toLowerCase()) {
+      if (replaceHash) {
+        window.history.replaceState(null, '', resolved.hash)
+      } else {
+        window.location.hash = resolved.hash
+      }
+    }
+    return resolved
+  }
+
   useEffect(() => {
     const handleHash = () => {
-      const hash = window.location.hash.toLowerCase()
+      const rawHash = window.location.hash
+      const hash = rawHash.toLowerCase()
       if (hash === '#our-core') {
         setActivePage('OUR CORE')
-      } else if (hash === '#products' || hash === '#poultry') {
+      } else if (
+        hash === '#products' ||
+        hash === '#poultry' ||
+        hash.startsWith('#products/') ||
+        hash.startsWith('#poultry/')
+      ) {
+        const resolved = parseProductHash(rawHash)
         setActivePage('POULTRY PRODUCT')
-        setSelectedCategory(null)
-        setSelectedSubcategory(null)
-        setSelectedProductId(null)
+        setSelectedCategory(resolved.category)
+        setSelectedSubcategory(resolved.subcategory)
+        setSelectedProductId(resolved.productId)
       } else if (hash === '#events') {
         setActivePage('EVENTS')
       } else if (hash === '#blog-detail' || hash === '#article' || hash === '#pharma-outlook') {
@@ -82,56 +226,30 @@ function App() {
   }, [activePage])
 
   const handleNavigate = (pageName, anchor, categoryData) => {
-    setActivePage(pageName)
-    if (categoryData) {
-      if (categoryData.category === null) {
-        setSelectedCategory(null)
-        setSelectedSubcategory(null)
-        setSelectedProductId(null)
-      } else if (categoryData.category) {
-        setSelectedCategory(categoryData.category)
-        const catObj = POULTRY_CATEGORIES.find(
-          (c) =>
-            c.name.toLowerCase() === categoryData.category.toLowerCase() ||
-            c.label?.toLowerCase() === categoryData.category.toLowerCase() ||
-            c.id === categoryData.category.toLowerCase()
-        )
-        const initialSub = categoryData.subcategory !== undefined
-          ? categoryData.subcategory
-          : (catObj?.subcategories ? catObj.subcategories[0].name : null)
-        const initialProd = categoryData.productId || (catObj?.subcategories ? catObj.subcategories[0].products?.[0]?.id : catObj?.products?.[0]?.id)
-        setSelectedSubcategory(initialSub)
-        setSelectedProductId(initialProd || null)
-      } else {
-        if (categoryData.subcategory !== undefined) setSelectedSubcategory(categoryData.subcategory)
-        if (categoryData.productId !== undefined) setSelectedProductId(categoryData.productId)
-      }
-    } else if (pageName === 'POULTRY PRODUCT' || pageName === 'PRODUCTS') {
-      setSelectedCategory(null)
-      setSelectedSubcategory(null)
-      setSelectedProductId(null)
-    }
-    if (pageName === 'OUR CORE') {
+    const normalizedPage = pageName === 'PRODUCTS' ? 'POULTRY PRODUCT' : pageName
+    setActivePage(normalizedPage)
+
+    if (normalizedPage === 'OUR CORE') {
       window.location.hash = '#our-core'
-    } else if (pageName === 'POULTRY PRODUCT') {
-      window.location.hash = '#products'
-    } else if (pageName === 'EVENTS') {
+    } else if (normalizedPage === 'POULTRY PRODUCT') {
+      applyCategorySelection(categoryData || {})
+    } else if (normalizedPage === 'EVENTS') {
       window.location.hash = '#events'
-    } else if (pageName === 'BLOG_DETAIL' || pageName === 'ARTICLE') {
+    } else if (normalizedPage === 'BLOG_DETAIL' || normalizedPage === 'ARTICLE') {
       window.location.hash = '#blog-detail'
-    } else if (pageName === 'BLOG_AVIROM') {
+    } else if (normalizedPage === 'BLOG_AVIROM') {
       window.location.hash = '#blog-avirom'
-    } else if (pageName === 'BLOG_BREEDER') {
+    } else if (normalizedPage === 'BLOG_BREEDER') {
       window.location.hash = '#blog-breeder'
-    } else if (pageName === 'OUR FOUNDATIONS' || pageName === 'FOUNDATIONS') {
+    } else if (normalizedPage === 'OUR FOUNDATIONS' || normalizedPage === 'FOUNDATIONS') {
       window.location.hash = '#our-foundations'
-    } else if (pageName === 'BLOG' || pageName === 'BLOGS') {
+    } else if (normalizedPage === 'BLOG' || normalizedPage === 'BLOGS') {
       window.location.hash = '#blogs'
-    } else if (pageName === 'CONTACT' || pageName === 'CONTACT US') {
+    } else if (normalizedPage === 'CONTACT' || normalizedPage === 'CONTACT US') {
       window.location.hash = '#contact'
-    } else if (pageName === 'ENQUIRY' || pageName === 'ENQUIRE NOW' || pageName === 'ENQUIRE') {
+    } else if (normalizedPage === 'ENQUIRY' || normalizedPage === 'ENQUIRE NOW' || normalizedPage === 'ENQUIRE') {
       window.location.hash = '#enquiry'
-    } else if (pageName === 'HOME') {
+    } else if (normalizedPage === 'HOME') {
       if (anchor) {
         window.location.hash = anchor
         setTimeout(() => {
@@ -174,9 +292,11 @@ function App() {
           !selectedCategory ? (
             <AllPoultryCategories
               onSelectCategory={(catName, subcatName, prodId) => {
-                setSelectedCategory(catName)
-                setSelectedSubcategory(subcatName || null)
-                setSelectedProductId(prodId || null)
+                applyCategorySelection({
+                  category: catName,
+                  subcategory: subcatName,
+                  productId: prodId,
+                })
                 window.scrollTo({ top: 0, behavior: 'instant' })
               }}
               onBackToHome={() => handleNavigate('HOME')}
@@ -187,9 +307,14 @@ function App() {
               subcategory={selectedSubcategory}
               productId={selectedProductId}
               onSelectCategory={(catName, subcatName, prodId) => {
-                setSelectedCategory(catName)
-                setSelectedSubcategory(subcatName || null)
-                if (prodId) setSelectedProductId(prodId)
+                applyCategorySelection(
+                  {
+                    category: catName,
+                    subcategory: subcatName,
+                    productId: prodId,
+                  },
+                  { replaceHash: true }
+                )
               }}
               onViewAllCategories={() => handleNavigate('POULTRY PRODUCT', null, { category: null })}
               onBackToHome={() => handleNavigate('HOME')}

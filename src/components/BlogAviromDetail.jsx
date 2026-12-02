@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import BlogSocialShare from './BlogSocialShare'
+import Picture from './Picture'
 
 export default function BlogAviromDetail({ onBackToHome, onOpenRequestModal }) {
   const [activeTab, setActiveTab] = useState('article')
@@ -220,7 +221,7 @@ export default function BlogAviromDetail({ onBackToHome, onOpenRequestModal }) {
               {/* Featured Product Showcase Card with Caption Bar */}
               <div className="bg-white rounded-xl overflow-hidden border-2 border-slate-300 shadow-md">
                 <div className="bg-gradient-to-b from-slate-50 to-slate-100 p-5 flex items-center justify-center">
-                  <img
+                  <Picture
                     src="/products/avirom_plus_25kg.webp"
                     alt="AVIROM PLUS - Digestive Health Booster"
                     className="w-full max-w-[230px] h-auto object-contain drop-shadow-lg block"
@@ -290,16 +291,16 @@ export default function BlogAviromDetail({ onBackToHome, onOpenRequestModal }) {
               </h4>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="rounded-xl overflow-hidden border border-slate-200 shadow-md bg-white">
-                  <img src="/blog/avirom_gut_page1.webp" alt="Avirom Plus Gut Health - Page 1" className="w-full h-auto" />
+                  <Picture src="/blog/avirom_gut_page1.webp" alt="Avirom Plus Gut Health - Page 1" className="w-full h-auto" />
                 </div>
                 <div className="rounded-xl overflow-hidden border border-slate-200 shadow-md bg-white">
-                  <img src="/blog/avirom_gut_page2.webp" alt="Avirom Plus Gut Health - Page 2" className="w-full h-auto" />
+                  <Picture src="/blog/avirom_gut_page2.webp" alt="Avirom Plus Gut Health - Page 2" className="w-full h-auto" />
                 </div>
                 <div className="rounded-xl overflow-hidden border border-slate-200 shadow-md bg-white">
-                  <img src="/blog/avirom_gut_page3.webp" alt="Avirom Plus Gut Health - Page 3" className="w-full h-auto" />
+                  <Picture src="/blog/avirom_gut_page3.webp" alt="Avirom Plus Gut Health - Page 3" className="w-full h-auto" />
                 </div>
                 <div className="rounded-xl overflow-hidden border border-slate-200 shadow-md bg-white">
-                  <img src="/blog/avirom_gut_page4.webp" alt="Avirom Plus Gut Health - Page 4" className="w-full h-auto" />
+                  <Picture src="/blog/avirom_gut_page4.webp" alt="Avirom Plus Gut Health - Page 4" className="w-full h-auto" />
                 </div>
               </div>
             </div>

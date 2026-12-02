@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { submitToNutridian } from '../services/formService'
+import Picture from './Picture'
 
 export default function EnquiryPage({ onBackToHome, initialProduct = '' }) {
   const [formData, setFormData] = useState({
@@ -50,7 +51,7 @@ export default function EnquiryPage({ onBackToHome, initialProduct = '' }) {
       
       {/* Top Header Banner - Full width edge-to-edge touching both sides */}
       <div className="relative w-full overflow-hidden bg-white border-b border-orange-200/60 shadow-xs">
-        <img
+        <Picture
           src="/enquire_now_banner.webp?v=20261201_corefont"
           alt="ENQUIRE NOW - Nutridian Animal Health"
           className="w-full h-auto object-contain select-none block"
@@ -255,7 +256,7 @@ export default function EnquiryPage({ onBackToHome, initialProduct = '' }) {
                 className="flex flex-col items-center gap-1.5 group cursor-pointer"
               >
                 <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl sm:rounded-2xl bg-black flex items-center justify-center shadow-xs group-hover:scale-108 group-hover:shadow-lg transition-all duration-200 overflow-hidden">
-                  <img
+                  <Picture
                     src="/logo_facebook.webp"
                     alt="Facebook"
                     className="w-full h-full object-contain select-none"
@@ -274,7 +275,7 @@ export default function EnquiryPage({ onBackToHome, initialProduct = '' }) {
                 className="flex flex-col items-center gap-1.5 group cursor-pointer"
               >
                 <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl sm:rounded-2xl bg-black flex items-center justify-center shadow-xs group-hover:scale-108 group-hover:shadow-lg transition-all duration-200 overflow-hidden">
-                  <img
+                  <Picture
                     src="/logo_linkedin.webp"
                     alt="LinkedIn"
                     className="w-full h-full object-contain select-none"
@@ -293,7 +294,7 @@ export default function EnquiryPage({ onBackToHome, initialProduct = '' }) {
                 className="flex flex-col items-center gap-1.5 group cursor-pointer"
               >
                 <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl sm:rounded-2xl bg-black flex items-center justify-center shadow-xs group-hover:scale-108 group-hover:shadow-lg transition-all duration-200 overflow-hidden p-1">
-                  <img
+                  <Picture
                     src="/logo_whatsapp.webp"
                     alt="WhatsApp"
                     className="w-full h-full object-contain select-none"

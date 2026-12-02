@@ -1,5 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { POULTRY_CATEGORIES } from '../data/poultryCategories'
+import Picture from './Picture'
+import { toAvifImageSet } from '../utils/imageFormats'
 
 export default function Navbar({ activePage = 'HOME', onNavigate, onOpenRequestModal, onOpenSearch }) {
   const [activeLink, setActiveLink] = useState(activePage)
@@ -141,7 +143,7 @@ export default function Navbar({ activePage = 'HOME', onNavigate, onOpenRequestM
       {/* 1. Signature Striped Lines Image Bar just upon the navbar */}
       <div
         className="w-full h-8 sm:h-9 bg-repeat-x bg-[length:auto_100%] relative"
-        style={{ backgroundImage: "url('/navbar_stripe.webp')" }}
+        style={{ backgroundImage: toAvifImageSet('/navbar_stripe.webp') }}
       />
 
       {/* 2. Main White Navigation Header Container */}
@@ -166,7 +168,7 @@ export default function Navbar({ activePage = 'HOME', onNavigate, onOpenRequestM
               className="relative z-30 inline-flex items-center cursor-pointer -mt-1 sm:-mt-2 transition-transform duration-200 hover:scale-[1.01]"
               aria-label="Nutridian Animal Health & KCPL Home"
             >
-              <img
+              <Picture
                 src="/nutridian_kcpl_logo.webp"
                 alt="Nutridian Animal Health - KCPL Manufacturer & Exporter Since 1971"
                 className="h-9 xs:h-11 sm:h-13 md:h-15 lg:h-16 w-auto object-contain max-w-[190px] xs:max-w-[240px] sm:max-w-[320px] md:max-w-none"
@@ -266,7 +268,7 @@ export default function Navbar({ activePage = 'HOME', onNavigate, onOpenRequestM
                                                   }}
                                                   className="w-full text-left px-2.5 py-1 text-[12px] font-semibold text-slate-700 hover:text-orange-600 hover:bg-slate-100 rounded-lg flex items-center gap-2 transition-colors cursor-pointer"
                                                 >
-                                                  <img
+                                                  <Picture
                                                     src={prod.thumbnail || prod.logoImage || prod.image}
                                                     alt=""
                                                     className="w-5 h-5 object-contain rounded shrink-0 bg-slate-50 border border-slate-200"
@@ -302,7 +304,7 @@ export default function Navbar({ activePage = 'HOME', onNavigate, onOpenRequestM
                                           }}
                                           className="w-full text-left px-3 py-1.5 text-[12.5px] font-bold text-slate-800 hover:bg-slate-100 hover:text-orange-600 rounded-lg transition-colors cursor-pointer flex items-center gap-2.5"
                                         >
-                                          <img
+                                          <Picture
                                             src={prod.thumbnail || prod.logoImage || prod.image}
                                             alt=""
                                             className="w-6 h-6 object-contain rounded shrink-0 bg-slate-50 border border-slate-200"
@@ -527,7 +529,7 @@ export default function Navbar({ activePage = 'HOME', onNavigate, onOpenRequestM
                                                 onClick={() => handleSelectProduct(cat, sub, prod)}
                                                 className="flex items-center gap-2 text-left text-[11px] font-medium text-slate-600 hover:text-orange-600 truncate w-full py-0.5"
                                               >
-                                                <img
+                                                <Picture
                                                   src={prod.thumbnail || prod.logoImage || prod.image}
                                                   alt=""
                                                   className="w-4 h-4 object-contain rounded shrink-0 bg-slate-50 border border-slate-200"
@@ -555,7 +557,7 @@ export default function Navbar({ activePage = 'HOME', onNavigate, onOpenRequestM
                                       onClick={() => handleSelectProduct(cat, null, prod)}
                                       className="flex items-center gap-2 w-full text-left py-0.5 px-1 text-[11px] font-medium text-slate-700 hover:text-orange-600 truncate"
                                     >
-                                      <img
+                                      <Picture
                                         src={prod.thumbnail || prod.logoImage || prod.image}
                                         alt=""
                                         className="w-4 h-4 object-contain rounded shrink-0 bg-slate-50 border border-slate-200"

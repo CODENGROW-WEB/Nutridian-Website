@@ -29,4 +29,5 @@ thumb_inspect/
 test_download.png
 scratch_*
 *.tmp
+backup_images/
 

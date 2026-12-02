@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import BlogSocialShare from './BlogSocialShare'
+import Picture from './Picture'
 
 export default function BlogBreederDetail({ onBackToHome, onOpenRequestModal }) {
   const [activeTab, setActiveTab] = useState('article')
@@ -202,7 +203,7 @@ export default function BlogBreederDetail({ onBackToHome, onOpenRequestModal }) 
               {/* Featured Logo Card with Caption Bar */}
               <div className="bg-white rounded-xl overflow-hidden border-2 border-slate-300 shadow-md">
                 <div className="p-6 bg-white flex items-center justify-center">
-                  <img
+                  <Picture
                     src="/blog/wingspan_logo.webp"
                     alt="WINGSPAN - Breeder Management & Fertility Support"
                     className="w-full max-w-[260px] h-auto object-contain block"
@@ -272,10 +273,10 @@ export default function BlogBreederDetail({ onBackToHome, onOpenRequestModal }) 
               </h4>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="rounded-xl overflow-hidden border border-slate-200 shadow-md bg-white">
-                  <img src="/blog/breeder_fertility_page1.webp" alt="Breeder Male Infertility - Page 1" className="w-full h-auto" />
+                  <Picture src="/blog/breeder_fertility_page1.webp" alt="Breeder Male Infertility - Page 1" className="w-full h-auto" />
                 </div>
                 <div className="rounded-xl overflow-hidden border border-slate-200 shadow-md bg-white">
-                  <img src="/blog/breeder_fertility_page2.webp" alt="Breeder Male Infertility Recommendations - Page 2" className="w-full h-auto" />
+                  <Picture src="/blog/breeder_fertility_page2.webp" alt="Breeder Male Infertility Recommendations - Page 2" className="w-full h-auto" />
                 </div>
               </div>
             </div>

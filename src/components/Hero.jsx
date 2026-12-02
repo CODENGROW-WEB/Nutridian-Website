@@ -1,3 +1,5 @@
+import Picture from './Picture'
+
 export default function Hero({ onRequestInfo }) {
   return (
     <div className="relative w-full overflow-hidden z-20">
@@ -15,7 +17,7 @@ export default function Hero({ onRequestInfo }) {
             
             {/* The Authentic Hero Banner Graphic */}
             <div className="relative w-full aspect-[1024/396] overflow-hidden">
-              <img
+              <Picture
                 src="/hero_bg_banner.webp?v=20261201_balanced"
                 alt="Nutridian Animal Health - Leading Innovation Through Technology"
                 className="w-full h-full object-cover block select-none pointer-events-none"
@@ -91,7 +93,7 @@ export default function Hero({ onRequestInfo }) {
           {/* Mobile Mascot Graphic: fits neatly inside container with pb-2, no -mb-8 overflow */}
           <div className="w-full flex justify-center pt-4 pb-2 overflow-hidden">
             <div className="relative w-full max-w-[280px] xs:max-w-[320px] sm:max-w-[340px] flex justify-center z-10">
-              <img
+              <Picture
                 src="/hero_mascot_seamless.webp?v=20261201_aligned"
                 alt="Nutridian Animal Health Poultry Mascot"
                 className="w-full h-auto object-contain block select-none pointer-events-none"

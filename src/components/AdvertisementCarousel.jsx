@@ -1,32 +1,41 @@
 import { useState, useEffect } from 'react'
+import { toImageFormat } from '../utils/imageFormats'
 
 export const AD_BANNERS = [
   {
     id: 'avirom-plus',
     title: 'Avirom Plus - Digestive Health Booster',
-    image: '/ads/ad_avirom_plus.webp?v=20261201_uhd',
-    fallbackJpg: '/ads/ad_avirom_plus.jpg?v=20261201_uhd',
+    image: '/ads/ad_avirom_plus.webp?v=20261202_3k_vector2',
+    avif: '/ads/ad_avirom_plus.avif?v=20261202_3k_vector2',
+    width: 3072,
+    height: 960,
     category: 'Non Antibiotic Growth Promoters'
   },
   {
     id: 'butyron',
     title: 'Butyron - Digestive Health Enhancer',
-    image: '/ads/ad_butyron.webp?v=20261201_uhd',
-    fallbackJpg: '/ads/ad_butyron.jpg?v=20261201_uhd',
+    image: '/ads/ad_butyron.webp?v=20261202_3k_vector',
+    avif: '/ads/ad_butyron.avif?v=20261202_3k_vector',
+    width: 3072,
+    height: 948,
     category: 'Organic Acids & Acidifier'
   },
   {
     id: 'god-n',
     title: 'GOD-N - Most Reliable Non Antibiotic Growth Promoter',
-    image: '/ads/ad_god_n.webp?v=20261201_uhd',
-    fallbackJpg: '/ads/ad_god_n.jpg?v=20261201_uhd',
+    image: '/ads/ad_god_n.webp?v=20261202_3k_vector',
+    avif: '/ads/ad_god_n.avif?v=20261202_3k_vector',
+    width: 3072,
+    height: 948,
     category: 'Non Antibiotic Growth Promoters'
   },
   {
     id: 'nutriquinol',
     title: 'Nutriquinol - 3-in-One Versatile Non Antibiotic Growth Promoter',
-    image: '/ads/ad_nutriquinol.webp?v=20261201_uhd',
-    fallbackJpg: '/ads/ad_nutriquinol.jpg?v=20261201_uhd',
+    image: '/ads/ad_nutriquinol.webp?v=20261202_3k_vector',
+    avif: '/ads/ad_nutriquinol.avif?v=20261202_3k_vector',
+    width: 3072,
+    height: 948,
     category: 'Non Antibiotic Growth Promoters'
   }
 ]
@@ -92,15 +101,15 @@ export default function AdvertisementCarousel({ className = '' }) {
           >
             <picture className="w-full block">
               <source srcSet={ad.image} type="image/webp" />
+              <source srcSet={ad.avif || toImageFormat(ad.image, 'avif')} type="image/avif" />
               <img
-                src={ad.fallbackJpg}
+                src={ad.image}
                 alt={ad.title}
+                width={ad.width}
+                height={ad.height}
                 loading={idx === 0 ? 'eager' : 'lazy'}
                 decoding="async"
                 className="w-full h-auto object-contain select-none block"
-                style={{
-                  imageRendering: 'auto'
-                }}
               />
             </picture>
           </div>
@@ -147,6 +156,7 @@ export default function AdvertisementCarousel({ className = '' }) {
           />
         ))}
       </div>
+
       {/* 4. Fullscreen Lightbox Preview for Ad Inspection */}
       {zoomedAd && (
         <div
@@ -155,7 +165,7 @@ export default function AdvertisementCarousel({ className = '' }) {
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative max-w-6xl w-full bg-white rounded-2xl overflow-hidden shadow-2xl border border-white/20 cursor-default"
+            className="relative max-w-7xl w-full bg-white rounded-2xl overflow-hidden shadow-2xl border border-white/20 cursor-default"
           >
             <button
               type="button"
@@ -167,11 +177,13 @@ export default function AdvertisementCarousel({ className = '' }) {
             </button>
             <picture className="w-full block">
               <source srcSet={zoomedAd.image} type="image/webp" />
+              <source srcSet={zoomedAd.avif || toImageFormat(zoomedAd.image, 'avif')} type="image/avif" />
               <img
-                src={zoomedAd.fallbackJpg}
+                src={zoomedAd.image}
                 alt={zoomedAd.title}
+                width={zoomedAd.width}
+                height={zoomedAd.height}
                 className="w-full h-auto object-contain block"
-                style={{ imageRendering: 'auto' }}
               />
             </picture>
           </div>

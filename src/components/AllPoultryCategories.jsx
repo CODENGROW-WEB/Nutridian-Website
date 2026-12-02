@@ -41,9 +41,10 @@ export default function AllPoultryCategories({ onSelectCategory, onBackToHome })
       <div className="relative w-full overflow-hidden bg-white border-b border-orange-200/60 shadow-xs">
         <div className="relative w-full">
           <picture className="w-full block">
+            <source srcSet="/products/product_banner_custom_bg_hd.avif?v=20261201_contactsize" type="image/avif" />
             <source srcSet="/products/product_banner_custom_bg_hd.webp?v=20261201_contactsize" type="image/webp" />
             <img
-              src="/products/product_banner_custom_bg_hd.png?v=20261201_contactsize"
+              src="/products/product_banner_custom_bg_hd.webp?v=20261201_contactsize"
               alt="Poultry Products Banner"
               className="w-full h-auto block select-none pointer-events-none"
             />

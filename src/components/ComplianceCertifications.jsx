@@ -1,3 +1,5 @@
+import Picture from './Picture'
+
 export default function ComplianceCertifications() {
   return (
     <section className="py-6 sm:py-10 md:py-14 bg-white overflow-hidden">
@@ -8,7 +10,7 @@ export default function ComplianceCertifications() {
           
           {/* Authentic Broken Egg Banner Graphic */}
           <div className="relative w-full group transition-transform duration-300 hover:scale-[1.01]">
-            <img
+            <Picture
               src="/compliance_banner_fssai.webp?v=20261201_shadow"
               alt="Compliance & Certifications Banner - cGMP, ISO 22000, ISO 9001, FAMI-QS, FSSAI, HALAL"
               className="w-full h-auto select-none pointer-events-none drop-shadow-md block mx-auto"

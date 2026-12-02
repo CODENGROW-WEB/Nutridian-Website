@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import Picture from './Picture'
 
 export default function PoultryIndiaPopup({ isOpen, onClose }) {
   const [isRevealed, setIsRevealed] = useState(false)
@@ -84,7 +85,7 @@ export default function PoultryIndiaPopup({ isOpen, onClose }) {
         </button>
 
         {/* Pure Image Only */}
-        <img
+        <Picture
           ref={imgRef}
           src="/events/poultry_india_2026_memorise.webp"
           alt="Memorise Poultry India Expo 2026 - Nutridian Animal Health & KCPL"

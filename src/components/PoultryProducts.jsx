@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { POULTRY_CATEGORIES } from '../data/poultryCategories'
 import AdvertisementCarousel from './AdvertisementCarousel'
+import Picture from './Picture'
 
 export default function PoultryProducts({
   category = 'Anticoccidials',
@@ -25,7 +26,7 @@ export default function PoultryProducts({
   useEffect(() => {
     if (category) setActiveCatName(category)
     setActiveSubcatName(subcategory || null)
-    if (productId) setSelectedProdId(productId)
+    setSelectedProdId(productId || null)
   }, [category, subcategory, productId])
 
   // Keyboard navigation & Esc to close Lightbox
@@ -124,7 +125,7 @@ export default function PoultryProducts({
   // Active gallery images - filter out logos and deduplicate
   const rawGallery = activeProduct?.gallery && activeProduct.gallery.length > 0
     ? activeProduct.gallery
-    : [activeProduct?.image || '/products/poultry_banner_bg.png']
+    : [activeProduct?.image || '/products/poultry_banner_bg.webp']
 
   const filteredGallery = Array.from(new Set(
     rawGallery.filter((img) => {
@@ -137,7 +138,7 @@ export default function PoultryProducts({
   ))
   const galleryImages = filteredGallery.length > 0
     ? filteredGallery
-    : [activeProduct?.image || '/products/poultry_banner_bg.png']
+    : [activeProduct?.image || '/products/poultry_banner_bg.webp']
 
   const thumbnailImages = activeProduct?.thumbnails && activeProduct.thumbnails.length > 0
     ? activeProduct.thumbnails
@@ -172,9 +173,10 @@ export default function PoultryProducts({
         <div className="relative w-full">
           {/* Authentic Chevron Banner Graphic with Hexagon Constellation Network and downward V-shape */}
           <picture className="w-full block">
+            <source srcSet="/products/product_banner_custom_bg_hd.avif?v=20261201_contactsize" type="image/avif" />
             <source srcSet="/products/product_banner_custom_bg_hd.webp?v=20261201_contactsize" type="image/webp" />
             <img
-              src="/products/product_banner_custom_bg_hd.png?v=20261201_contactsize"
+              src="/products/product_banner_custom_bg_hd.webp?v=20261201_contactsize"
               alt="Product Category Banner Background"
               className="w-full h-auto block select-none pointer-events-none"
             />
@@ -317,7 +319,7 @@ export default function PoultryProducts({
                 title="Click to view full leaflet in high-resolution zoom"
               >
                 {/* Active Main Product Image - Full Visibility */}
-                <img
+                <Picture
                   src={currentMainImage}
                   alt={`${activeProduct.name} Preview`}
                   className="relative z-10 w-full h-full max-h-[92%] object-contain drop-shadow-[0_20px_35px_rgba(0,0,0,0.35)] transition-all duration-300 group-hover:scale-[1.03]"
@@ -353,7 +355,7 @@ export default function PoultryProducts({
                           : 'border-orange-300 hover:border-[#ea580c] opacity-80 hover:opacity-100 hover:scale-102'
                           }`}
                       >
-                        <img
+                        <Picture
                           src={thumbSrc}
                           alt={`Thumbnail ${idx + 1}`}
                           className="w-full h-full object-contain"
@@ -383,7 +385,7 @@ export default function PoultryProducts({
               {/* Brand Logo Banner & Subtitle: Enlarged Brand Logo Image */}
               {activeProduct.logoImage ? (
                 <div className="my-2">
-                  <img
+                  <Picture
                     src={activeProduct.logoImage}
                     alt={`${activeProduct.name} Logo`}
                     className="h-16 sm:h-20 lg:h-26 w-auto max-w-[360px] sm:max-w-[460px] lg:max-w-[540px] object-contain object-left drop-shadow-sm"
@@ -637,7 +639,7 @@ export default function PoultryProducts({
                         title={`Share on ${s.name}`}
                         className="w-9 h-9 sm:w-10 sm:h-10 rounded-md overflow-hidden hover:scale-108 active:scale-95 transition-all shadow-xs cursor-pointer block shrink-0 bg-black"
                       >
-                        <img
+                        <Picture
                           src={s.icon}
                           alt={s.name}
                           className="w-full h-full object-cover select-none"
@@ -898,7 +900,7 @@ export default function PoultryProducts({
                 transformOrigin: 'center center'
               }}
             >
-              <img
+              <Picture
                 src={currentMainImage}
                 alt={`${activeProduct.name} High Resolution Leaflet`}
                 className="max-h-[75vh] max-w-full object-contain rounded-lg shadow-2xl drop-shadow-[0_20px_40px_rgba(0,0,0,0.8)]"
@@ -929,7 +931,7 @@ export default function PoultryProducts({
                     className={`w-14 h-14 sm:w-16 sm:h-16 rounded-xl border-2 overflow-hidden bg-white/10 p-0.5 cursor-pointer transition-all ${isActive ? 'border-orange-500 scale-110 shadow-lg' : 'border-white/20 opacity-60 hover:opacity-100'
                       }`}
                   >
-                    <img src={imgUrl} alt={`Page ${idx + 1}`} className="w-full h-full object-contain" />
+                    <Picture src={imgUrl} alt={`Page ${idx + 1}`} className="w-full h-full object-contain" />
                   </button>
                 )
               })}

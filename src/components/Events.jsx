@@ -1,6 +1,8 @@
 import { useState, useEffect } from 'react'
 import SectionHeading from './SectionHeading'
 import { EVENTS_DATA } from '../data/eventsData'
+import Picture from './Picture'
+import { toAvifImageSet } from '../utils/imageFormats'
 
 export default function Events({ onBackToHome }) {
   const [activeYear, setActiveYear] = useState('2022')
@@ -50,7 +52,7 @@ export default function Events({ onBackToHome }) {
         <div
           className="relative w-full min-h-[280px] sm:min-h-[360px] md:min-h-[420px] flex flex-col items-center justify-center text-center p-6 sm:p-10 bg-cover bg-center overflow-hidden"
           style={{
-            backgroundImage: "url('/events/our_events_collage_web.webp')",
+            backgroundImage: toAvifImageSet('/events/our_events_collage_web.webp'),
           }}
         >
           {/* Dark semi-transparent overlay to make typography pop */}
@@ -58,7 +60,7 @@ export default function Events({ onBackToHome }) {
 
           {/* Authentic OUR EVENTS header image from Drive root */}
           <div className="relative z-10 max-w-xl mx-auto px-4 mb-4">
-            <img
+            <Picture
               src="/events/our_events_header.webp"
               alt="OUR EVENTS"
               className="h-16 sm:h-24 md:h-28 w-auto object-contain mx-auto drop-shadow-[0_8px_20px_rgba(0,0,0,0.8)] filter brightness-110"
@@ -248,7 +250,7 @@ export default function Events({ onBackToHome }) {
                       onClick={() => setSelectedImage(item)}
                       className="group relative rounded-xl sm:rounded-2xl overflow-hidden border border-slate-200 sm:border-2 shadow-xs hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 bg-slate-100 cursor-pointer aspect-[4/3]"
                     >
-                      <img
+                      <Picture
                         src={item.src}
                         alt={item.caption || 'Nutridian Event Photo'}
                         loading="lazy"
@@ -291,7 +293,7 @@ export default function Events({ onBackToHome }) {
             onClick={() => setIsCollageModalOpen(true)}
             className="group relative rounded-3xl overflow-hidden border-2 border-slate-300 shadow-xl cursor-pointer hover:border-orange-500 transition-all"
           >
-            <img
+            <Picture
               src="/events/our_events_collage_web.webp"
               alt="Nutridian Animal Health Events Collage"
               className="w-full h-auto object-cover group-hover:scale-[1.02] transition-transform duration-500"
@@ -325,7 +327,7 @@ export default function Events({ onBackToHome }) {
                 ✕
               </button>
               <div className="p-2 sm:p-4 flex items-center justify-center bg-black min-h-[300px]">
-                <img
+                <Picture
                   src={selectedImage.src}
                   alt={selectedImage.caption}
                   className="w-full h-auto max-h-[78vh] object-contain"
@@ -368,7 +370,7 @@ export default function Events({ onBackToHome }) {
                 </button>
               </div>
               <div className="overflow-auto p-2 sm:p-4 flex items-center justify-center bg-black">
-                <img
+                <Picture
                   src="/events/our_events_collage_web.webp"
                   alt="Nutridian Events Panorama"
                   className="w-full h-auto object-contain"

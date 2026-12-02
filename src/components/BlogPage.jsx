@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import AdvertisementCarousel from './AdvertisementCarousel'
 import BlogSocialShare from './BlogSocialShare'
+import Picture from './Picture'
 
 export default function BlogPage({ onBackToHome, onNavigate, onOpenRequestModal }) {
 
@@ -144,7 +145,7 @@ export default function BlogPage({ onBackToHome, onNavigate, onOpenRequestModal 
 
               {/* Top Image Box */}
               <div className={`w-full aspect-[4/3] overflow-hidden flex items-center justify-center relative ${b.containImage ? 'bg-white p-5 border-b border-slate-100' : 'bg-slate-100'}`}>
-                <img
+                <Picture
                   src={b.image}
                   alt={b.alt || b.title}
                   className={`w-full h-full block transition-transform duration-500 group-hover:scale-105 ${

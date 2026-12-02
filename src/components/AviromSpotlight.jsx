@@ -1,3 +1,5 @@
+import Picture from './Picture'
+
 export default function AviromSpotlight({ onRequestInfo }) {
   return (
     <section className="w-full bg-white overflow-hidden my-6 sm:my-10">
@@ -9,7 +11,7 @@ export default function AviromSpotlight({ onRequestInfo }) {
         title="AVIROM PLUS Digestive Health Booster - Click to Request Information"
       >
         {/* Authentic High-Resolution AVIROM PLUS Banner Image Graphic */}
-        <img
+        <Picture
           src="/avirom_plus_banner.webp"
           alt="AVIROM PLUS Digestive Health Booster by igusol - Nutridian Animal Health"
           className="w-full h-auto object-cover object-center block select-none"

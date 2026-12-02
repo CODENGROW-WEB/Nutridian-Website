@@ -1,10 +1,12 @@
+import Picture from './Picture'
+
 export default function Footer({ onOpenRequestModal, onNavigate }) {
   return (
     <footer className="w-full bg-[#f0f0f0] text-slate-800 font-sans border-t border-slate-300">
 
       {/* Signature Total Site Traffic Counter Bar */}
       <div className="w-full bg-white py-4 px-4 sm:px-6 border-b border-slate-200/80 flex items-center justify-center">
-        <img
+        <Picture
           src="/total_site_traffic.webp"
           alt="Total Site Traffic - Nutridian Animal Health"
           className="h-16 sm:h-20 md:h-24 w-auto object-contain select-none block"
@@ -12,14 +14,14 @@ export default function Footer({ onOpenRequestModal, onNavigate }) {
       </div>
 
       {/* Main 3-Column Footer Information Section */}
-      <div className="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12">
+      <div className="p-6 sm:p-8 lg:p-10 max-w-7xl mx-auto">
+        <div className="w-full max-w-sm md:max-w-none mx-auto flex flex-col md:flex-row items-start md:justify-between gap-8 sm:gap-10 md:gap-12">
 
           {/* Column 1: Brand Logo, Mission Text & Social Icons (Facebook, LinkedIn, WhatsApp) */}
-          <div className="md:col-span-5 space-y-4 text-left">
+          <div className="w-full md:max-w-md lg:max-w-lg space-y-4 text-left">
             {/* Nutridian & KCPL Logo as shown in reference */}
             <div className="flex items-center">
-              <img
+              <Picture
                 src="/nutridian_kcpl_logo.webp"
                 alt="Nutridian Animal Health & KCPL Manufacturer & Exporter Since 1971"
                 className="h-11 sm:h-12 w-auto object-contain cursor-pointer"
@@ -28,7 +30,7 @@ export default function Footer({ onOpenRequestModal, onNavigate }) {
             </div>
 
             {/* Mission Statement Paragraph */}
-            <p className="text-slate-700 text-xs sm:text-sm leading-relaxed font-medium max-w-md pt-1">
+            <p className="text-slate-700 text-xs sm:text-sm leading-relaxed font-medium pt-1">
               With the noble, worldwide movement towards the use of lesser and lesser antibiotics in animal feed, Nutridian the pioneers in the development of Chlorohydroxyquinoline, bring to the industry a unique solution in this endeavor.
             </p>
 
@@ -72,7 +74,7 @@ export default function Footer({ onOpenRequestModal, onNavigate }) {
           </div>
 
           {/* Column 2: Quick Links (Exact match to reference image) */}
-          <div className="md:col-span-3 space-y-3 text-left">
+          <div className="space-y-3 text-left shrink-0">
             <h4 className="text-base sm:text-lg font-black text-slate-900 tracking-tight">
               Quick Links:
             </h4>
@@ -130,7 +132,7 @@ export default function Footer({ onOpenRequestModal, onNavigate }) {
           </div>
 
           {/* Column 3: Contact Address Details (Exact match to reference image) */}
-          <div className="md:col-span-4 space-y-4 text-left">
+          <div className="space-y-4 text-left shrink-0">
             <div>
               <h4 className="text-base sm:text-lg font-black text-slate-900 mb-1 tracking-tight">
                 Our Address:
@@ -173,7 +175,7 @@ export default function Footer({ onOpenRequestModal, onNavigate }) {
       </div>
 
       {/* Bottom Black Copyright Bar */}
-      <div className="bg-black py-4 px-4 text-center text-white text-xs sm:text-sm font-semibold tracking-wide">
+      <div className="bg-black p-4 text-center text-white text-xs sm:text-sm font-semibold tracking-wide">
         Copyright &copy; 2025-2026 Nutridian.in - All Right Reserved
       </div>
 

@@ -1,3 +1,5 @@
+import Picture from './Picture'
+
 export default function SectionHeading({
   title,
   subtitle,
@@ -28,7 +30,7 @@ export default function SectionHeading({
       <div className={`relative inline-flex items-center ${heightClasses} select-none drop-shadow-md max-w-full`}>
 
         {/* Left Segment: Concentric Arc Ripples + Rooster Emblem Badge + Start of Orange Pill */}
-        <img
+        <Picture
           src="/heading_rooster_left_clean.webp"
           alt=""
           aria-hidden="true"
@@ -58,7 +60,7 @@ export default function SectionHeading({
         </div>
 
         {/* Right Segment: Smooth Pill End Cap */}
-        <img
+        <Picture
           src="/heading_pill_right_clean.webp"
           alt=""
           aria-hidden="true"

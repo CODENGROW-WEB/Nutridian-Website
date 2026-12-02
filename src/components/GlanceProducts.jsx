@@ -1,4 +1,5 @@
 import SectionHeading from './SectionHeading'
+import Picture from './Picture'
 
 export default function GlanceProducts({ onSelectProduct }) {
   const products = [
@@ -57,7 +58,7 @@ export default function GlanceProducts({ onSelectProduct }) {
                 <div className="absolute inset-x-6 top-6 bottom-0 bg-white/70 rounded-t-[80px] sm:rounded-t-[100px] border-t border-x border-white/80 pointer-events-none" />
 
                 {/* 3D Product Bag Graphic - Full Visibility (No Cutoff) */}
-                <img
+                <Picture
                   src={p.image}
                   alt={p.alt}
                   className="relative z-10 w-full h-full max-h-[88%] object-contain drop-shadow-[0_18px_30px_rgba(0,0,0,0.30)] transition-transform duration-300 group-hover:scale-105 select-none"
@@ -66,7 +67,7 @@ export default function GlanceProducts({ onSelectProduct }) {
 
               {/* Bottom White Rectangular Title Box - Authentic Brand Logo Images */}
               <div className="py-6 sm:py-8 px-4 bg-white flex flex-col items-center justify-center min-h-[120px] sm:min-h-[140px]">
-                <img
+                <Picture
                   src={p.logo}
                   alt={p.name}
                   className="h-11 sm:h-13 lg:h-15 w-auto max-w-[85%] object-contain drop-shadow-xs transition-transform group-hover:scale-105"

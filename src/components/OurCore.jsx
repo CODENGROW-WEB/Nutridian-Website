@@ -1,5 +1,6 @@
 import React from 'react'
 import SectionHeading from './SectionHeading'
+import Picture from './Picture'
 
 export default function OurCore({ onRequestInfo, onBackToHome, onNavigate }) {
   const portfolioItems = [
@@ -30,7 +31,7 @@ export default function OurCore({ onRequestInfo, onBackToHome, onNavigate }) {
       
       {/* 1. Top Banner Header: OUR CORE (Exact 1024/396 ratio matching Hero banner) */}
       <div className="relative w-full aspect-[1024/396] overflow-hidden bg-white border-b border-orange-200/60 shadow-xs">
-        <img
+        <Picture
           src="/our_core_banner.webp?v=20261201_spaced"
           alt="OUR CORE - Nutridian Animal Health"
           className="w-full h-full object-cover select-none block"
@@ -63,7 +64,7 @@ export default function OurCore({ onRequestInfo, onBackToHome, onNavigate }) {
           <div className="lg:col-span-5 flex justify-center">
             <div className="relative group max-w-md w-full flex flex-col items-center justify-center">
               <div className="relative p-5 sm:p-8 flex items-center justify-center">
-                <img
+                <Picture
                   src="/chick_hatching_egg.webp?v=20261130_hd"
                   alt="Nutridian Hatching Chick Mascot"
                   className="w-full max-w-[260px] sm:max-w-[310px] lg:max-w-[350px] h-auto object-contain drop-shadow-xl group-hover:scale-105 transition-transform duration-500"
@@ -153,7 +154,7 @@ export default function OurCore({ onRequestInfo, onBackToHome, onNavigate }) {
               {/* Photo Frame Left */}
               <div className="md:col-span-5 lg:col-span-4 flex justify-center">
                 <div className="relative group">
-                  <img
+                  <Picture
                     src="/leader_umashankar_hd.webp"
                     alt="Mr. Umashankar Shah - Director"
                     className="w-64 sm:w-72 md:w-80 h-auto object-contain transform group-hover:scale-[1.03] transition-transform duration-300 drop-shadow-xl"
@@ -197,7 +198,7 @@ export default function OurCore({ onRequestInfo, onBackToHome, onNavigate }) {
               {/* Photo Frame Right */}
               <div className="md:col-span-5 lg:col-span-4 flex justify-center order-1 md:order-2">
                 <div className="relative group">
-                  <img
+                  <Picture
                     src="/leader_mona_hd.webp"
                     alt="Mrs. Mona Deepak Shah - Managing Director"
                     className="w-64 sm:w-72 md:w-80 h-auto object-contain transform group-hover:scale-[1.03] transition-transform duration-300 drop-shadow-xl"
@@ -211,7 +212,7 @@ export default function OurCore({ onRequestInfo, onBackToHome, onNavigate }) {
               {/* Photo Frame Left */}
               <div className="md:col-span-5 lg:col-span-4 flex justify-center">
                 <div className="relative group">
-                  <img
+                  <Picture
                     src="/leader_pravinkumar_hd.webp"
                     alt="Dr. Pravinkumar Handekar - CEO"
                     className="w-64 sm:w-72 md:w-80 h-auto object-contain transform group-hover:scale-[1.03] transition-transform duration-300 drop-shadow-xl"
@@ -250,14 +251,14 @@ export default function OurCore({ onRequestInfo, onBackToHome, onNavigate }) {
       <div className="w-full bg-gradient-to-r from-orange-600 via-amber-600 to-orange-700 py-10 sm:py-14 px-4 sm:px-8 md:px-12 shadow-xl text-white border-y border-orange-500/50">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center sm:items-start gap-6 sm:gap-10">
           {/* Giant White Quote Icon */}
-          <div className="text-white shrink-0 opacity-90 leading-none font-serif text-6xl sm:text-8xl -mt-2 sm:-mt-4 select-none">
-            &ldquo;&ldquo;
+          <div className="text-white shrink-0 opacity-95 leading-none font-serif text-4xl sm:text-5xl md:text-6xl -mt-1 sm:-mt-2 select-none">
+            &ldquo;
           </div>
 
           {/* Quote Text & Author */}
           <div className="space-y-2 text-center sm:text-left flex-1">
             <h4 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-extrabold leading-snug tracking-wide">
-              Customer service should not be a department. It should be the entire company.
+              Customer service should not be a department. It should be the entire company.<span className="inline-block font-serif text-4xl sm:text-5xl md:text-6xl leading-[0] opacity-95 relative top-[0.22em] ml-1.5 select-none">&rdquo;</span>
             </h4>
             <p className="text-base sm:text-lg md:text-xl font-bold opacity-90 pt-1">
               &mdash; Tony Hsieh

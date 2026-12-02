@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { POULTRY_CATEGORIES } from '../data/poultryCategories'
+import Picture from './Picture'
 
 export default function SearchModal({ isOpen, onClose, onNavigate }) {
   const [query, setQuery] = useState('')
@@ -123,7 +124,7 @@ export default function SearchModal({ isOpen, onClose, onNavigate }) {
                 className="p-3 rounded-xl hover:bg-orange-50/80 border border-transparent hover:border-orange-200 transition-colors cursor-pointer flex items-center gap-3"
               >
                 {item.image && (
-                  <img
+                  <Picture
                     src={item.image}
                     alt=""
                     className="w-10 h-10 object-contain rounded-lg border border-slate-200 bg-slate-50 shrink-0 p-0.5"

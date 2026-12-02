@@ -1,4 +1,5 @@
 import SectionHeading from './SectionHeading'
+import Picture from './Picture'
 
 export default function BlogPage({ onBackToHome, onOpenRequestModal }) {
   return (
@@ -7,7 +8,7 @@ export default function BlogPage({ onBackToHome, onOpenRequestModal }) {
       {/* Top Banner Header: OUR FOUNDATIONS (Full width edge-to-edge touching both sides) */}
       <div className="relative w-full overflow-hidden bg-white border-b border-orange-200/60 shadow-xs">
         <div className="relative w-full">
-          <img
+          <Picture
             src="/our_foundations_banner.webp?v=20261130_hd"
             alt="OUR FOUNDATIONS - Nutridian Animal Health"
             className="w-full h-auto object-contain select-none block"
@@ -61,7 +62,7 @@ export default function BlogPage({ onBackToHome, onOpenRequestModal }) {
             {/* Right Column: Kanad Chemicals Factory Gate Photo (Exact provided image) */}
             <div className="lg:col-span-5 flex justify-center">
               <div className="relative group max-w-md w-full">
-                <img
+                <Picture
                   src="/kanad_factory_gate.webp"
                   alt="Kanad Chemicals Private Limited Manufacturing Facility"
                   className="w-full h-auto object-contain select-none transition-transform duration-300 group-hover:scale-[1.02]"
@@ -84,7 +85,7 @@ export default function BlogPage({ onBackToHome, onOpenRequestModal }) {
               
               {/* Left Column: 3D Puzzle R & D Graphic (Exact provided image) */}
               <div className="lg:col-span-6 flex justify-center">
-                <img
+                <Picture
                   src="/rd_puzzle_graphic.webp"
                   alt="Manufacturing Unit R&D Puzzle Innovation"
                   className="w-full max-w-sm lg:max-w-none h-auto object-contain select-none transition-transform duration-300 hover:scale-[1.02]"
@@ -133,7 +134,7 @@ export default function BlogPage({ onBackToHome, onOpenRequestModal }) {
               {/* CARD 1: OUR VISION */}
               <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-slate-300 flex flex-col bg-[#476982] text-white group">
                 <div className="w-full aspect-[1024/526] overflow-hidden bg-white">
-                  <img
+                  <Picture
                     src="/card_our_vision.webp"
                     alt="Our Vision"
                     className="w-full h-[200%] object-cover object-top select-none group-hover:scale-105 transition-transform duration-500"
@@ -155,7 +156,7 @@ export default function BlogPage({ onBackToHome, onOpenRequestModal }) {
               {/* CARD 2: OUR MISSION */}
               <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-slate-300 flex flex-col bg-[#476982] text-white group">
                 <div className="w-full aspect-[1024/526] overflow-hidden bg-white">
-                  <img
+                  <Picture
                     src="/card_our_mission.webp"
                     alt="Our Mission"
                     className="w-full h-[200%] object-cover object-top select-none group-hover:scale-105 transition-transform duration-500"
@@ -177,7 +178,7 @@ export default function BlogPage({ onBackToHome, onOpenRequestModal }) {
               {/* CARD 3: OUR VALUES */}
               <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-slate-300 flex flex-col bg-[#476982] text-white group">
                 <div className="w-full aspect-[1024/526] overflow-hidden bg-white">
-                  <img
+                  <Picture
                     src="/card_our_values.webp"
                     alt="Our Values"
                     className="w-full h-[200%] object-cover object-top select-none group-hover:scale-105 transition-transform duration-500"
@@ -265,7 +266,7 @@ export default function BlogPage({ onBackToHome, onOpenRequestModal }) {
                 className="bg-white border-2 border-slate-200 rounded-xl p-2 sm:p-2.5 shadow-2xs flex flex-col items-center justify-center overflow-hidden"
               >
                 <div className="relative w-full overflow-hidden rounded-lg bg-slate-50 flex items-center justify-center">
-                  <img
+                  <Picture
                     src={cert.img}
                     alt={cert.name}
                     className="w-full h-auto object-contain select-none"
@@ -282,7 +283,7 @@ export default function BlogPage({ onBackToHome, onOpenRequestModal }) {
 
           {/* Official Quality Logos Strip (Exact shared image) */}
           <div className="max-w-2xl mx-auto px-4 flex justify-center pt-2">
-            <img
+            <Picture
               src="/compliance_cert_logos.webp"
               alt="cGMP, ISO 22000, ISO 9001:2015, HALAL, FAMI-QS Certified"
               className="w-full max-w-xl h-auto object-contain select-none drop-shadow-xs"

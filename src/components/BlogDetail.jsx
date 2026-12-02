@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import BlogSocialShare from './BlogSocialShare'
+import Picture from './Picture'
 
 export default function BlogDetail({ onBackToHome, onOpenRequestModal }) {
   const [activeTab, setActiveTab] = useState('article')
@@ -118,7 +119,7 @@ export default function BlogDetail({ onBackToHome, onOpenRequestModal }) {
               
               {/* Director Portrait with Caption Bar */}
               <div className="bg-white rounded-xl overflow-hidden border-2 border-slate-300 shadow-md">
-                <img
+                <Picture
                   src="/blog/director_umashankar_shah.webp"
                   alt="Umashankar Shah, Director"
                   className="w-full h-auto object-cover block"
@@ -187,10 +188,10 @@ export default function BlogDetail({ onBackToHome, onOpenRequestModal }) {
               </h4>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="rounded-xl overflow-hidden border border-slate-200 shadow-md">
-                  <img src="/blog/pharma_outlook_page1.webp" alt="Pharma Outlook Feature - Page 24" className="w-full h-auto" />
+                  <Picture src="/blog/pharma_outlook_page1.webp" alt="Pharma Outlook Feature - Page 24" className="w-full h-auto" />
                 </div>
                 <div className="rounded-xl overflow-hidden border border-slate-200 shadow-md">
-                  <img src="/blog/pharma_outlook_page2.webp" alt="Pharma Outlook Feature - Page 25" className="w-full h-auto" />
+                  <Picture src="/blog/pharma_outlook_page2.webp" alt="Pharma Outlook Feature - Page 25" className="w-full h-auto" />
                 </div>
               </div>
             </div>
