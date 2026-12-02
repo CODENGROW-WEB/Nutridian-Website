@@ -42,6 +42,38 @@
   font-family: 'Lato', system-ui, -apple-system, sans-serif;
 }
 
+.font-foundations-banner {
+  font-family: 'Arial Black', 'Archivo Black', 'Outfit', sans-serif;
+  font-weight: 900;
+  font-synthesis: none;
+}
+
+.banner-display-front {
+  color: #ffffff;
+  -webkit-text-stroke: 0.055em #e33e16;
+  paint-order: stroke fill;
+}
+
+.banner-display-shadow {
+  color: #e33e16;
+  -webkit-text-stroke: 0.055em #e33e16;
+  paint-order: stroke fill;
+  transform: translate(0.05em, 0.05em);
+}
+
+.banner-subtitle-front {
+  color: #ffffff;
+  -webkit-text-stroke: 0.06em #e33e16;
+  paint-order: stroke fill;
+}
+
+.banner-subtitle-shadow {
+  color: #e33e16;
+  -webkit-text-stroke: 0.06em #e33e16;
+  paint-order: stroke fill;
+  transform: translate(0.045em, 0.045em);
+}
+
 @keyframes marquee {
   0% {
     transform: translateX(0%);

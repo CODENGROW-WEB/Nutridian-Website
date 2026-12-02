@@ -9,7 +9,7 @@ export default function BlogPage({ onBackToHome, onOpenRequestModal }) {
       <div className="relative w-full overflow-hidden bg-white border-b border-orange-200/60 shadow-xs">
         <div className="relative w-full">
           <Picture
-            src="/our_foundations_banner.webp?v=20261130_hd"
+            src="/our_foundations_banner.webp?v=20261202_3k_vector"
             alt="OUR FOUNDATIONS - Nutridian Animal Health"
             className="w-full h-auto object-contain select-none block"
           />

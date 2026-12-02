@@ -30,11 +30,13 @@ export default function OurCore({ onRequestInfo, onBackToHome, onNavigate }) {
     <section id="our-core" className="w-full bg-white overflow-hidden min-h-[80vh]">
       
       {/* 1. Top Banner Header: OUR CORE (Exact 1024/396 ratio matching Hero banner) */}
-      <div className="relative w-full aspect-[1024/396] overflow-hidden bg-white border-b border-orange-200/60 shadow-xs">
+      <div className="relative w-full overflow-hidden bg-white border-b border-orange-200/60 shadow-xs">
         <Picture
-          src="/our_core_banner.webp?v=20261201_spaced"
+          src="/our_core_banner.webp?v=20261202_3k_centered"
           alt="OUR CORE - Nutridian Animal Health"
-          className="w-full h-full object-cover select-none block"
+          width={3072}
+          height={1188}
+          className="w-full h-auto object-contain select-none block"
         />
       </div>
 

@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { POULTRY_CATEGORIES } from '../data/poultryCategories'
 import AdvertisementCarousel from './AdvertisementCarousel'
+import BannerHeading from './BannerHeading'
 
 function getCategoryProducts(cat) {
   if (cat.subcategories && cat.subcategories.length > 0) {
@@ -41,24 +42,20 @@ export default function AllPoultryCategories({ onSelectCategory, onBackToHome })
       <div className="relative w-full overflow-hidden bg-white border-b border-orange-200/60 shadow-xs">
         <div className="relative w-full">
           <picture className="w-full block">
-            <source srcSet="/products/product_banner_custom_bg_hd.avif?v=20261201_contactsize" type="image/avif" />
-            <source srcSet="/products/product_banner_custom_bg_hd.webp?v=20261201_contactsize" type="image/webp" />
+            <source srcSet="/products/product_banner_custom_bg_hd.avif?v=20261202_3k_vector" type="image/avif" />
+            <source srcSet="/products/product_banner_custom_bg_hd.webp?v=20261202_3k_vector" type="image/webp" />
             <img
-              src="/products/product_banner_custom_bg_hd.webp?v=20261201_contactsize"
+              src="/products/product_banner_custom_bg_hd.webp?v=20261202_3k_vector"
               alt="Poultry Products Banner"
               className="w-full h-auto block select-none pointer-events-none"
             />
           </picture>
 
-          {/* Centered Title */}
-          <div className="absolute inset-0 flex flex-col items-center justify-center pb-[4%] px-4 z-10 pointer-events-none">
-            <h1 className="text-lg xs:text-xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-black tracking-wider uppercase text-white drop-shadow-[0_4px_14px_rgba(0,0,0,0.55)] font-sans text-center px-2">
-              POULTRY PRODUCTS
-            </h1>
-            <p className="text-xs xs:text-sm sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-extrabold text-white tracking-wider uppercase mt-1 xs:mt-1.5 sm:mt-2.5 font-sans drop-shadow-[0_3px_10px_rgba(0,0,0,0.5)] text-center px-2">
-              15 Specialized Solution Categories
-            </p>
-          </div>
+          {/* Centered Title matching Our Foundations banner typography */}
+          <BannerHeading
+            title="POULTRY PRODUCTS"
+            subtitle="15 Specialized Solution Categories"
+          />
         </div>
       </div>
 

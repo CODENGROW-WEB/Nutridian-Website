@@ -37,7 +37,7 @@ export default function ContactUs({ onBackToHome }) {
       {/* Top Header Banner - Full width edge-to-edge touching both sides */}
       <div className="relative w-full overflow-hidden bg-white border-b border-orange-200/60 shadow-xs">
         <Picture
-          src="/contact_us_banner.webp?v=20261201_corefont"
+          src="/contact_us_banner.webp?v=20261202_3k_vector"
           alt="CONTACT US - Nutridian Animal Health"
           className="w-full h-auto object-contain select-none block"
         />

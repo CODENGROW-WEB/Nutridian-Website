@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { POULTRY_CATEGORIES } from '../data/poultryCategories'
 import AdvertisementCarousel from './AdvertisementCarousel'
+import BannerHeading from './BannerHeading'
 import Picture from './Picture'
 
 export default function PoultryProducts({
@@ -173,27 +174,20 @@ export default function PoultryProducts({
         <div className="relative w-full">
           {/* Authentic Chevron Banner Graphic with Hexagon Constellation Network and downward V-shape */}
           <picture className="w-full block">
-            <source srcSet="/products/product_banner_custom_bg_hd.avif?v=20261201_contactsize" type="image/avif" />
-            <source srcSet="/products/product_banner_custom_bg_hd.webp?v=20261201_contactsize" type="image/webp" />
+            <source srcSet="/products/product_banner_custom_bg_hd.avif?v=20261202_3k_vector" type="image/avif" />
+            <source srcSet="/products/product_banner_custom_bg_hd.webp?v=20261202_3k_vector" type="image/webp" />
             <img
-              src="/products/product_banner_custom_bg_hd.webp?v=20261201_contactsize"
+              src="/products/product_banner_custom_bg_hd.webp?v=20261202_3k_vector"
               alt="Product Category Banner Background"
               className="w-full h-auto block select-none pointer-events-none"
             />
           </picture>
 
-          {/* Titles Centered Over Banner */}
-          <div className="absolute inset-0 flex flex-col items-center justify-center pb-[4%] px-4 z-10 pointer-events-none">
-            {/* Category Title */}
-            <h1 className="text-lg xs:text-xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-black tracking-wider uppercase text-white drop-shadow-[0_4px_14px_rgba(0,0,0,0.55)] font-sans text-center px-2">
-              {currentCategory.label || currentCategory.name.toUpperCase()}
-            </h1>
-
-            {/* Subtitle / Subcategory */}
-            <p className="text-xs xs:text-sm sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-extrabold text-white tracking-wider uppercase mt-1 xs:mt-1.5 sm:mt-2.5 font-sans drop-shadow-[0_3px_10px_rgba(0,0,0,0.5)] text-center px-2">
-              {currentSubcategory ? currentSubcategory.name : currentCategory.name}
-            </p>
-          </div>
+          {/* Titles Centered Over Banner matching Our Foundations banner typography */}
+          <BannerHeading
+            title={currentCategory.label || currentCategory.name.toUpperCase()}
+            subtitle={currentSubcategory ? currentSubcategory.name : currentCategory.name}
+          />
         </div>
       </div>
 
