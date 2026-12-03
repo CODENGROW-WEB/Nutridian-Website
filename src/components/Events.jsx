@@ -174,9 +174,9 @@ export default function Events({ onBackToHome }) {
             {/* Timeline Horizontal Axis Line */}
             <div className="absolute inset-x-2 top-1/2 h-0.5 bg-slate-300 -z-0" />
 
-            {/* Year Buttons for authentic user provided events: 2022, 2023, 2026 */}
+            {/* Year Buttons for authentic user provided events: 2022, 2023, 2024, 2025, 2026 */}
             <div className="relative z-10 flex items-center gap-2 sm:gap-4 bg-white px-3 sm:px-6 py-1 rounded-full overflow-x-auto no-scrollbar max-w-full">
-              {['2022', '2023', '2026'].map((year) => {
+              {['2022', '2023', '2024', '2025', '2026'].map((year) => {
                 const isActive = activeYear === year
                 return (
                   <button

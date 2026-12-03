@@ -6,7 +6,7 @@ import Picture from './Picture'
 
 export default function PoultryProducts({
   category = 'Anticoccidials',
-  subcategory = 'Ionophores',
+  subcategory = 'Anticoccidials Combinations',
   productId = null,
   onSelectCategory,
   onViewAllCategories,
@@ -14,7 +14,7 @@ export default function PoultryProducts({
   onRequestInfo,
 }) {
   const [activeCatName, setActiveCatName] = useState(category || 'Anticoccidials')
-  const [activeSubcatName, setActiveSubcatName] = useState(subcategory || 'Ionophores')
+  const [activeSubcatName, setActiveSubcatName] = useState(subcategory || 'Anticoccidials Combinations')
   const [selectedProdId, setSelectedProdId] = useState(productId)
   const [activeImageIndex, setActiveImageIndex] = useState(0)
   const [isLightboxOpen, setIsLightboxOpen] = useState(false)
@@ -186,13 +186,6 @@ export default function PoultryProducts({
           {/* Titles Centered Over Banner matching Our Foundations banner typography */}
           <BannerHeading
             title={currentCategory.label || currentCategory.name.toUpperCase()}
-            subtitle={
-              currentSubcategory &&
-              currentSubcategory.name.trim().toLowerCase() !==
-                (currentCategory.label || currentCategory.name).trim().toLowerCase()
-                ? currentSubcategory.name
-                : null
-            }
           />
         </div>
       </div>

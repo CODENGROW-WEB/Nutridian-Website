@@ -135,9 +135,9 @@ export const POULTRY_CATEGORIES = [
     number: 2,
     subcategories: [
       {
-        id: 'ionophores',
-        name: 'Ionophores',
-        description: 'Fermentation-derived ionophores that disrupt coccidial osmotic equilibrium while allowing birds to develop robust active natural flock immunity.',
+        id: 'anticoccidials-combinations',
+        name: 'Anticoccidials Combinations',
+        description: 'Synergistic combinations engineered to overcome anticoccidial resistance and deliver broad-spectrum coccidiosis control across broiler and layer flocks.',
         products: [
           {
             id: 'coxicheck-mn',
@@ -160,66 +160,6 @@ export const POULTRY_CATEGORIES = [
             withdrawalPeriod: '• Meat : 4 days'
           },
           {
-            id: 'monendian-200',
-            name: 'Monendian 200',
-            title: 'MONENDIAN 200',
-            subTitle: '200 gm/kg Monensin Sodium',
-            rating: 4.6,
-            image: '/products/monendian_200_pack.webp',
-            logoImage: '/products/monendian_200_logo.webp',
-            gallery: [
-              '/products/monendian_200_pack.webp',
-              '/products/monendian_leaflet.webp'
-            ],
-            composition: '200 gm/kg Monensin Sodium',
-            advantage: 'MonenDian 200 is a proven ionophore for the prevention and control of coccidiosis caused by Eimeria species. MonenDian 200 can be utilized effectively in shuttle or rotation programs with other coccidiostats.',
-            modeOfAction: 'MonenDian 200 contains monensin, a polyether ionophore that alters the pH and sodium-potassium balance resulting in cell death.',
-            indication: 'For the prevention of coccidiosis in broilers caused by Eimeria species.',
-            usage: '450 - 550 gm/ton of finished feed or as recommended by Nutritionist',
-            withdrawalPeriod: 'Meat : Zero (0) day\n\n(Animal Feed Supplement Not For Human & Medicinal Use For Animal Use Only)'
-          },
-          {
-            id: 'maduradian-1',
-            name: 'Maduradian 1%',
-            title: 'MADURADIAN 1%',
-            subTitle: 'Protect Your Performance',
-            rating: 4.7,
-            image: '/products/maduradian_1_pack.webp',
-            logoImage: '/products/maduradian_1_logo.webp',
-            gallery: [
-              '/products/maduradian_1_pack.webp',
-              '/products/maduradian_leaflet.webp'
-            ],
-            benefits: '• High Potency Active\n• Broad Spectrum Control\n• High Compatibility\n• Increased Growth Rate\n• Improved Feed Efficiency\n• Reduced Mortality',
-            usage: '500 gm/ton of feed (5ppm) or as directed by Nutritionists',
-            withdrawalPeriod: 'Meat : 5 days\n\n(Animal Feed Supplement Not For Human & Medicinal Use For Animal Use Only)'
-          }
-        ]
-      },
-      {
-        id: 'synthetic-chemicals',
-        name: 'Synthetic Chemicals',
-        description: 'Potent synthetic coccidiostats providing rapid knockdown of destructive Eimeria species during high-challenge periods and clean-up programs.',
-        products: [
-          {
-            id: 'robidian-10',
-            name: 'ROBIDIAN 10%',
-            title: 'ROBIDIAN 10%',
-            subTitle: 'Robenidine HCL',
-            rating: 4.6,
-            image: '/products/robidian_10_pack.webp',
-            logoImage: '/products/robidian_10_logo.webp',
-            gallery: [
-              '/products/robidian_10_pack.webp',
-              '/products/robidian_leaflet.webp'
-            ],
-            composition: 'Robidian 10% contains 100 gm of Active Robenidine HCL in 1 Kg Premix',
-            spectrum: 'Robidian 10% is an anticoccidal of choice for cleanup program. Highly effective on E. mitis, E. brunette, E. tenella, E. acervulina, E. maxima, E. necatrix & E. praecox',
-            indication: 'Prevention & treatment of coccidiosis in Broilers & Turkeys caused by E. mitis, E. brunette, E. tenella, E. acervulina, E. maxima, E. necatrix & E. praecox',
-            usage: '330-500 gm/ton of feed or as recommended by Veterinary consultant.',
-            withdrawalPeriod: 'Poultry meat : 5 days'
-          },
-          {
             id: 'n-carb',
             name: 'N-CARB™',
             title: 'N-CARB™',
@@ -238,49 +178,13 @@ export const POULTRY_CATEGORIES = [
             indication: 'For the prevention of coccidiosis in broilers caused by Eimeria species.',
             usage: 'Poultry Prescription: 500 - 625 gm/ton of finished feed (equivalent to 40-50ppm monensin and 40 - 50 ppm nicarbazin)',
             withdrawalPeriod: '• Meat : 1 day'
-          },
-          {
-            id: 'nutriquinate',
-            name: 'Nutriquinate',
-            title: 'NUTRIQUINATE',
-            subTitle: '60 gm/kg decoquinate',
-            rating: 4.5,
-            image: '/products/nutriquinate_pack.webp',
-            logoImage: '/products/nutriquinate_logo.webp',
-            gallery: [
-              '/products/nutriquinate_pack.webp',
-              '/products/nutriquinate_leaflet.webp'
-            ],
-            composition: '60 gm/kg decoquinate',
-            advantage: 'Nutriquinate is a quinolone cocdidiostat at used in the prevention and control of coccidiosis caused by Eimeria tenella, E. acervulina, E. maxima, E. necatrix, E. brunetti, E.mivati and Toxoplasma species. Nutriquinate can be utilized effectively in shuttle or rotation programs with other anticoccidials to enhance feed efficiency and rate of gain.',
-            indication: 'For the prevention and treatment of coccidiosis in broilers, sheep and cattle caused by Eimeria and Toxoplasma species.',
-            usage: 'Poultry : 0.5 kg/ton of finished feed (equivalent to 30 ppm decoquinate).',
-            withdrawalPeriod: 'Poultry : 0.5 kg/ton of finished feed (equivalent to 30ppm decoquinate)'
-          },
-          {
-            id: 'nutristat-12',
-            name: 'Nutristat 12%',
-            title: 'NUTRISTAT 12%',
-            subTitle: '120 gm/kg Salinomycin Sodium',
-            rating: 4.7,
-            image: '/products/nutristat_12_pack.webp',
-            logoImage: '/products/nutristat_12_logo.webp',
-            gallery: [
-              '/products/nutristat_12_pack.webp',
-              '/products/nutristat_leaflet.webp'
-            ],
-            composition: '120 gm/kg Salinomycin Sodium + 880 gm/kg Calcium Carbonate',
-            advantage: 'NutriSTAT 12% is a flexible, monovalent ionophore which can be utilized effectively in all seasons as a whole-life product or in shuttle or rotation programs with other anticoccidials. Salinomycin has been widely used over a long period of time with negligible resistance issues.',
-            indication: 'For the prevention of broilers caused by E. tenelle, E. necatrix, E. acervulina, E. maxima, E. brunetti, E. mivati.',
-            usage: 'Poultry : 500 gm/ton of finished feed or as recommended by Nutritionist',
-            withdrawalPeriod: 'Meat : Zero (0) day\nDo not feed to horses, turkeys or birds which are producing eggs or egg products for human consumption. Animals and birds should not receive products containing Tiamulin, during or for at least seven day before or after treatment.\n\n(Animal Feed Supplement Not For Human & Medicinal Use For Animal Use Only)'
           }
         ]
       },
       {
-        id: 'combinations',
-        name: 'Combinations',
-        description: 'Synergistic combinations engineered to overcome anticoccidial resistance and deliver broad-spectrum coccidiosis control across broiler and layer flocks.',
+        id: 'chemical-anticoccidials',
+        name: 'Chemical Anticoccidials',
+        description: 'Potent synthetic coccidiostats providing rapid knockdown of destructive Eimeria species during high-challenge periods and clean-up programs.',
         products: [
           {
             id: 'nutridol-25',
@@ -301,6 +205,42 @@ export const POULTRY_CATEGORIES = [
             withdrawalPeriod: 'BROILER CHICKENS : 0 day\nEGGS : DO NOT FEED to birds which are producing eggs or egg products for human consumption.'
           },
           {
+            id: 'robidian-10',
+            name: 'ROBIDIAN 10%',
+            title: 'ROBIDIAN 10%',
+            subTitle: 'Robenidine HCL',
+            rating: 4.6,
+            image: '/products/robidian_10_pack.webp',
+            logoImage: '/products/robidian_10_logo.webp',
+            gallery: [
+              '/products/robidian_10_pack.webp',
+              '/products/robidian_leaflet.webp'
+            ],
+            composition: 'Robidian 10% contains 100 gm of Active Robenidine HCL in 1 Kg Premix',
+            spectrum: 'Robidian 10% is an anticoccidal of choice for cleanup program. Highly effective on E. mitis, E. brunette, E. tenella, E. acervulina, E. maxima, E. necatrix & E. praecox',
+            indication: 'Prevention & treatment of coccidiosis in Broilers & Turkeys caused by E. mitis, E. brunette, E. tenella, E. acervulina, E. maxima, E. necatrix & E. praecox',
+            usage: '330-500 gm/ton of feed or as recommended by Veterinary consultant.',
+            withdrawalPeriod: 'Poultry meat : 5 days'
+          },
+          {
+            id: 'nutriquinate',
+            name: 'Nutriquinate',
+            title: 'NUTRIQUINATE',
+            subTitle: '60 gm/kg decoquinate',
+            rating: 4.5,
+            image: '/products/nutriquinate_pack.webp',
+            logoImage: '/products/nutriquinate_logo.webp',
+            gallery: [
+              '/products/nutriquinate_pack.webp',
+              '/products/nutriquinate_leaflet.webp'
+            ],
+            composition: '60 gm/kg decoquinate',
+            advantage: 'Nutriquinate is a quinolone cocdidiostat at used in the prevention and control of coccidiosis caused by Eimeria tenella, E. acervulina, E. maxima, E. necatrix, E. brunetti, E.mivati and Toxoplasma species. Nutriquinate can be utilized effectively in shuttle or rotation programs with other anticoccidials to enhance feed efficiency and rate of gain.',
+            indication: 'For the prevention and treatment of coccidiosis in broilers, sheep and cattle caused by Eimeria and Toxoplasma species.',
+            usage: 'Poultry : 0.5 kg/ton of finished feed (equivalent to 30 ppm decoquinate).',
+            withdrawalPeriod: 'Poultry : 0.5 kg/ton of finished feed (equivalent to 30ppm decoquinate)'
+          },
+          {
             id: 'nilcox-25',
             name: 'Nilcox',
             title: 'NILCOX',
@@ -317,14 +257,7 @@ export const POULTRY_CATEGORIES = [
             directionsForUse: 'Use nilcox medicated feed as the only ration from the time chicks are placed on litter until past the time when coccidiosis is ordinarily a hazard.',
             mixingDirections: '500 gm of Nilcox 25% should be thoroughly and evenly mixed in the feed in accordance with current good manufacturing practice for feed.',
             storage: 'Store in cool, dry place away from direct sunlight'
-          }
-        ]
-      },
-      {
-        id: 'water-soluble-rx',
-        name: 'Water-Soluble / Rx',
-        description: 'Water-soluble and drinking water therapeutics for immediate therapeutic intervention during active acute flock outbreaks.',
-        products: [
+          },
           {
             id: 'vetocox',
             name: 'Vetocox',
@@ -340,7 +273,74 @@ export const POULTRY_CATEGORIES = [
             composition: 'Diclazuril 0.5%',
             usage: '200 gm/ton of feed (1 ppm of Diclox)',
             mixingDirections: '500 gm of Nilcox 25% should be thoroughly and evenly mixed in the feed in accordance with current good manufacturing practice for feed.'
+          }
+        ]
+      },
+      {
+        id: 'monovalent-ionophores',
+        name: 'Monovalent Ionophores',
+        description: 'Fermentation-derived ionophores that disrupt coccidial osmotic equilibrium while allowing birds to develop robust active natural flock immunity.',
+        products: [
+          {
+            id: 'monendian-200',
+            name: 'Monendian 200',
+            title: 'MONENDIAN 200',
+            subTitle: '200 gm/kg Monensin Sodium',
+            rating: 4.6,
+            image: '/products/monendian_200_pack.webp',
+            logoImage: '/products/monendian_200_logo.webp',
+            gallery: [
+              '/products/monendian_200_pack.webp',
+              '/products/monendian_leaflet.webp'
+            ],
+            composition: '200 gm/kg Monensin Sodium',
+            advantage: 'MonenDian 200 is a proven ionophore for the prevention and control of coccidiosis caused by Eimeria species. MonenDian 200 can be utilized effectively in shuttle or rotation programs with other coccidiostats.',
+            modeOfAction: 'MonenDian 200 contains monensin, a polyether ionophore that alters the pH and sodium-potassium balance resulting in cell death.',
+            indication: 'For the prevention of coccidiosis in broilers caused by Eimeria species.',
+            usage: '450 - 550 gm/ton of finished feed or as recommended by Nutritionist',
+            withdrawalPeriod: 'Meat : Zero (0) day\n\n(Animal Feed Supplement Not For Human & Medicinal Use For Animal Use Only)'
           },
+          {
+            id: 'nutristat-12',
+            name: 'Nutristat 12%',
+            title: 'NUTRISTAT 12%',
+            subTitle: '120 gm/kg Salinomycin Sodium',
+            rating: 4.7,
+            image: '/products/nutristat_12_pack.webp',
+            logoImage: '/products/nutristat_12_logo.webp',
+            gallery: [
+              '/products/nutristat_12_pack.webp',
+              '/products/nutristat_leaflet.webp'
+            ],
+            composition: '120 gm/kg Salinomycin Sodium + 880 gm/kg Calcium Carbonate',
+            advantage: 'NutriSTAT 12% is a flexible, monovalent ionophore which can be utilized effectively in all seasons as a whole-life product or in shuttle or rotation programs with other anticoccidials. Salinomycin has been widely used over a long period of time with negligible resistance issues.',
+            indication: 'For the prevention of broilers caused by E. tenelle, E. necatrix, E. acervulina, E. maxima, E. brunetti, E. mivati.',
+            usage: 'Poultry : 500 gm/ton of finished feed or as recommended by Nutritionist',
+            withdrawalPeriod: 'Meat : Zero (0) day\nDo not feed to horses, turkeys or birds which are producing eggs or egg products for human consumption. Animals and birds should not receive products containing Tiamulin, during or for at least seven day before or after treatment.\n\n(Animal Feed Supplement Not For Human & Medicinal Use For Animal Use Only)'
+          },
+          {
+            id: 'maduradian-1',
+            name: 'Maduradian 1%',
+            title: 'MADURADIAN 1%',
+            subTitle: 'Protect Your Performance',
+            rating: 4.7,
+            image: '/products/maduradian_1_pack.webp',
+            logoImage: '/products/maduradian_1_logo.webp',
+            gallery: [
+              '/products/maduradian_1_pack.webp',
+              '/products/maduradian_leaflet.webp'
+            ],
+            benefits: '• High Potency Active\n• Broad Spectrum Control\n• High Compatibility\n• Increased Growth Rate\n• Improved Feed Efficiency\n• Reduced Mortality',
+            usage: '500 gm/ton of feed (5ppm) or as directed by Nutritionists',
+            withdrawalPeriod: 'Meat : 5 days\n\n(Animal Feed Supplement Not For Human & Medicinal Use For Animal Use Only)'
+          }
+        ]
+      },
+      {
+        id: 'oral-anticoccidial',
+        name: 'Oral Anticoccidial',
+        description: 'Water-soluble and drinking water therapeutics for immediate therapeutic intervention during active acute flock outbreaks.',
+        products: [
           {
             id: 'amprodian-k',
             name: 'Amprodian K',
