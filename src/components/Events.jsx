@@ -188,7 +188,7 @@ export default function Events({ onBackToHome }) {
                         : 'bg-white text-slate-800 border border-slate-300 hover:border-orange-500 hover:text-orange-600'
                     }`}
                   >
-                    {year === '2026' ? '2026 (Upcoming)' : year}
+                    {year}
                   </button>
                 )
               })}

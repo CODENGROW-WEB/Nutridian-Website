@@ -186,7 +186,13 @@ export default function PoultryProducts({
           {/* Titles Centered Over Banner matching Our Foundations banner typography */}
           <BannerHeading
             title={currentCategory.label || currentCategory.name.toUpperCase()}
-            subtitle={currentSubcategory ? currentSubcategory.name : currentCategory.name}
+            subtitle={
+              currentSubcategory &&
+              currentSubcategory.name.trim().toLowerCase() !==
+                (currentCategory.label || currentCategory.name).trim().toLowerCase()
+                ? currentSubcategory.name
+                : null
+            }
           />
         </div>
       </div>

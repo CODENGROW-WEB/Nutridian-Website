@@ -22,7 +22,7 @@ export default function BlogSection({ onNavigate }) {
       badge: 'Gut Health Guide',
       title: 'Synergistic Gut Health Support Against Bacterial and Protozoal Enteric Challenges',
       excerpt: "Digestive health is one of the main determinants of productive efficiency in poultry. Discover how AVIROM PLUS combines microencapsulated essential oils with stabilized sodium butyrate for dual-action gut support...",
-      image: '/blog/blog_2.webp?v=20261123',
+      image: '/blog/blog_2.webp?v=20261203_hd',
       alt: 'Poultry Broiler Health and Performance',
       views: 890,
       clickable: true

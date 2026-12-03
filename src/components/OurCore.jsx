@@ -32,7 +32,7 @@ export default function OurCore({ onRequestInfo, onBackToHome, onNavigate }) {
       {/* 1. Top Banner Header: OUR CORE (Exact 1024/396 ratio matching Hero banner) */}
       <div className="relative w-full overflow-hidden bg-white border-b border-orange-200/60 shadow-xs">
         <Picture
-          src="/our_core_banner.webp?v=20261202_3k_centered"
+          src="/our_core_banner.webp?v=20261203_3k_logo"
           alt="OUR CORE - Nutridian Animal Health"
           width={3072}
           height={1188}

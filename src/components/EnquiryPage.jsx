@@ -104,7 +104,7 @@ export default function EnquiryPage({ onBackToHome, initialProduct = '' }) {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
                 <div>
                   <label className="block text-xs sm:text-sm font-semibold text-slate-900 mb-1">
-                    Full Name
+                    Full Name <span className="text-red-600 font-bold">*</span>
                   </label>
                   <input
                     type="text"
@@ -119,11 +119,12 @@ export default function EnquiryPage({ onBackToHome, initialProduct = '' }) {
 
                 <div>
                   <label className="block text-xs sm:text-sm font-semibold text-slate-900 mb-1">
-                    Company Name
+                    Company Name <span className="text-red-600 font-bold">*</span>
                   </label>
                   <input
                     type="text"
                     name="companyName"
+                    required
                     value={formData.companyName}
                     onChange={handleChange}
                     placeholder="Company Name"
@@ -135,7 +136,7 @@ export default function EnquiryPage({ onBackToHome, initialProduct = '' }) {
               {/* Row 2: Email */}
               <div>
                 <label className="block text-xs sm:text-sm font-semibold text-slate-900 mb-1">
-                  Email
+                  Email <span className="text-red-600 font-bold">*</span>
                 </label>
                 <input
                   type="email"
@@ -166,7 +167,7 @@ export default function EnquiryPage({ onBackToHome, initialProduct = '' }) {
 
                 <div>
                   <label className="block text-xs sm:text-sm font-semibold text-slate-900 mb-1">
-                    Mobile No.
+                    Mobile No. <span className="text-red-600 font-bold">*</span>
                   </label>
                   <input
                     type="tel"
