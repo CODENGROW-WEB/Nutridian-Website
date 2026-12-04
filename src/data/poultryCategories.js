@@ -16,10 +16,10 @@ export const POULTRY_CATEGORIES = [
         logoImage: '/products/nutriquinol_60_logo.webp',
         gallery: [
           '/products/nutriquinol_powder_25kg.webp?v=20261123',
-          '/products/nutriquinol_60_page1.webp',
+          '/products/nutriquinol_60_page1.webp?v=20261204',
           '/products/nutriquinol_60_page2.webp',
           '/products/nutriquinol_60_page3.webp',
-          '/products/nutriquinol_60_page4.webp'
+          '/products/nutriquinol_60_page4.webp?v=20261204'
         ],
         composition: 'Chlorohydroxyquinoline................60% w/w',
         benefits: '•  Proven non antibiotic growth promoter\n•  Active against Gram+, Gram- bacteria and Fungi\n•  Nutriquinol potentiates the effect of anti coccidial drugs in poultry\n•  Prevents & control all types of non specific diarrhea\n•  No resistance development reported so far\n•  No residues during withdrawal period\n•  Control wet dropping in poultry and thereby fly breeding in poultry',
@@ -31,14 +31,14 @@ export const POULTRY_CATEGORIES = [
         title: 'NUTRIQUINOL ADVANCE 12%',
         subTitle: '3-in-one Versatile Non AGP & Antidiarrheal',
         rating: 4.7,
-        image: '/products/nutriquinol_12_pack.webp',
-        logoImage: '/products/nutriquinol_12_logo.webp',
+        image: '/products/nutriquinol_12_pack.webp?v=20261204',
+        logoImage: '/products/nutriquinol_12_logo.webp?v=20261204',
         gallery: [
-          '/products/nutriquinol_12_pack.webp',
-          '/products/nutriquinol_12_page1.webp',
-          '/products/nutriquinol_12_page2.webp',
-          '/products/nutriquinol_12_page3.webp',
-          '/products/nutriquinol_12_page4.webp'
+          '/products/nutriquinol_12_pack.webp?v=20261204',
+          '/products/nutriquinol_12_page1.webp?v=20261204',
+          '/products/nutriquinol_12_page2.webp?v=20261204',
+          '/products/nutriquinol_12_page3.webp?v=20261204',
+          '/products/nutriquinol_12_page4.webp?v=20261204'
         ],
         composition: 'Chlorohydroxyquinoline..12%\nFortified with specialized potentiator for better results...q.s.',
         benefits: '•	Prevents & control all types of non specific diarrhea & wet dropping\n•	Proven non antibiotic growth promoter\n•	Active against gram positive, gram negative bacteria & fungi\n•	Nutriquinol potentiates the effect of anti coccidial drugs in Poultry\n•	No resistance development reported so far\n•	No residues during withdrawal period\n•	Control wet dropping in poultry and thereby fly breeding and controls fly population\n•	Improves FCR, weight gain and egg production in poultry',
@@ -90,11 +90,10 @@ export const POULTRY_CATEGORIES = [
         title: 'GOD N',
         subTitle: 'Glucose Oxidase',
         rating: 4.8,
-        image: '/products/god_n_5000_25kg.webp?v=20261123',
+        image: '/products/god_n_5000_25kg.webp?v=20261204',
         logoImage: '/products/god_n_logo.webp',
         gallery: [
-          '/products/god_n_5000_25kg.webp?v=20261123',
-          '/products/god_n_5000_25kg.webp?v=20261123',
+          '/products/god_n_5000_25kg.webp?v=20261204',
           '/products/God-N Folder 01.webp',
           '/products/God-N Folder 02.webp',
           '/products/God-N Folder 03.webp',
@@ -112,13 +111,13 @@ export const POULTRY_CATEGORIES = [
         subTitle: 'Ultimate Solution to Stop Mould & Fungal Spores',
         rating: 4.7,
         image: '/products/Cuoxine.webp',
-        logoImage: '/products/cuoxine_logo.webp',
+        logoImage: '/products/cuoxine_logo.webp?v=20261204',
         gallery: [
           '/products/Cuoxine.webp',
-          '/products/CuOxine Folder 01.webp',
-          '/products/CuOxine Folder 02.webp',
-          '/products/CuOxine Folder 03.webp',
-          '/products/CuOxine Folder 04.webp'
+          '/products/CuOxine Folder 01.webp?v=20261204',
+          '/products/CuOxine Folder 02.webp?v=20261204',
+          '/products/CuOxine Folder 03.webp?v=20261204',
+          '/products/CuOxine Folder 04.webp?v=20261204'
         ],
         composition: 'Copper Oxine bio-chelated complex on stabilized carrier.',
         advantage: 'Broad-spectrum anti-fungal and mold barrier that eliminates mould growth, preserves feed freshness, and prevents mycotoxin formation in raw feed grains.',
@@ -446,9 +445,10 @@ export const POULTRY_CATEGORIES = [
         title: 'LINCODIAN 11%',
         subTitle: 'Antimicrobial Performance Enhancer',
         rating: 4.8,
-        image: '/products/lincodian_11_leaflet.webp',
+        image: '/products/lincodian_11_pack.webp?v=20261204',
         logoImage: '/products/lincodian_11_logo.webp',
         gallery: [
+          '/products/lincodian_11_pack.webp?v=20261204',
           '/products/lincodian_11_leaflet.webp'
         ],
         composition: '•  Lincomycin Hydrochloride...0.88%\n•  Neomycin Sulphate...............5%',

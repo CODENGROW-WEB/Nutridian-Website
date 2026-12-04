@@ -9,7 +9,7 @@ export default function GlanceProducts({ onSelectProduct }) {
       category: 'Non Antibiotic Growth Promoters',
       productId: 'god-n',
       logo: '/products/god_n_logo.webp',
-      image: '/products/god_n_5000_25kg.webp?v=20261123',
+      image: '/products/god_n_5000_25kg.webp?v=20261204',
       alt: 'GOD-N 5000 Feed Additive 25kg Bag',
       kcplBadge: true
     },
