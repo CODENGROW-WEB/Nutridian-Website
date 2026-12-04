@@ -108,7 +108,7 @@ export const POULTRY_CATEGORIES = [
         id: 'cuoxine',
         name: 'CuOxine (Feed Hygiene)',
         title: 'CUOXINE',
-        subTitle: 'Ultimate Solution to Stop Mould & Fungal Spores',
+        subTitle: 'The Mould Terminator\nIs the best solution to stop mould/fungal growth effectively',
         rating: 4.7,
         image: '/products/Cuoxine.webp',
         logoImage: '/products/cuoxine_logo.webp?v=20261204',
@@ -119,11 +119,11 @@ export const POULTRY_CATEGORIES = [
           '/products/CuOxine Folder 03.webp?v=20261204',
           '/products/CuOxine Folder 04.webp?v=20261204'
         ],
-        composition: 'Copper Oxine bio-chelated complex on stabilized carrier.',
-        advantage: 'Broad-spectrum anti-fungal and mold barrier that eliminates mould growth, preserves feed freshness, and prevents mycotoxin formation in raw feed grains.',
-        indication: 'Prevention of mould, fungi, and feed spoilage in feed mills and storage silos.',
-        usage: '500 gm/ton of feed during normal conditions; 1 kg/ton during high moisture seasons.',
-        withdrawalPeriod: 'Nil (0 days).'
+        about: 'Mould/fungal infestation of agriculture harvest, poultry feed ingredients & sometimes in poultry feeds is common problem during transport and storage. Mould growth results in mycotoxin formation in grains/feed which has negative impact on the health & performance from birds. When the moulds grow, they also consume the nutrients in the grains and deteriorates the quality of the grains/feed.',
+        modeOfActionLabel: 'Mechanism of Action :',
+        modeOfAction: '• CuOxine interacts with sulphur containing enzymes in fungal cells & inhibits its metabolism.\n• CuOxine has strong chelation activity & it interacts with specific cellular functions in fungi by antagonising riboflavin & folic acid.\n• CuOxine causes oxidative stress, activates metacaspase & induces apoptosis in fungal cells. It depolarises mitochondrial membrane, accumulates calcium & releases cytochrome c thereby causes apoptosis.',
+        benefits: '• CuOxine effectively inhibit fungal growth, improves feed hygiene & storage conditions.\n• CuOxine is very useful when the new crop of maize with high moisture is available.\n• CuOxine can be used in the formulation of toxin binder.',
+        dosage: '• For use in finished feed : CuOxine @ 50-100 gm/ton of feed.'
       }
     ]
   },
@@ -142,7 +142,7 @@ export const POULTRY_CATEGORIES = [
             id: 'coxicheck-mn',
             name: 'COXICHECK - MN',
             title: 'COXICHECK - MN',
-            subTitle: '7.5 gm/kg maduramycin ammonium and 80 gm/kg nicarbazin',
+            subTitle: '7.5 gm/kg maduramycin ammonium, 80 gm/kg nicarbazin',
             rating: 4.0,
             image: '/products/coxicheck_mn_pack.webp',
             logoImage: '/products/coxichek_logo.webp',
@@ -155,7 +155,7 @@ export const POULTRY_CATEGORIES = [
             advantage: 'Coxicheck MN is a combination of two proven anticoccidials, maduramycin and nicarbazin. This combination optimises the different modes and sites of action of both ingredients and can be utilized effectively in all seasons in shuttle or rotation programs with other anticoccidials.',
             modeOfAction: 'Maduramycin is an ionophore anticoccidial that acts during the first 48 hours on multiple early stages of the Eimeria lifecycle. Maduramycin controls the coccidia by disrupting the transport of sodium and potassium ions across the cell membrane. Nicarbazin is complementary as it acts on the later stages of the Eimeria lifecycle, reducing the damage to intestinal tissue that these stages of coccidia can cause.',
             indication: 'For the prevention of coccidiosis in broilers caused by Eimeria species.',
-            usage: 'Prevention : 500 gm/ton of finished feed (equivalent to 3.75ppm maduramycin and 40ppm nicarbazin)',
+            usage: 'Poultry\nPrevention : 500 gm/ton of finished feed (equivalent to 3.75ppm maduramycin and 40ppm nicarbazin)',
             withdrawalPeriod: '• Meat : 4 days'
           },
           {
@@ -195,6 +195,7 @@ export const POULTRY_CATEGORIES = [
             logoImage: '/products/nutridol_25_logo.webp',
             gallery: [
               '/products/nutridol_25_pack.webp',
+              '/products/NutriDol 25%_2026 01.webp',
               '/products/nutridol_25_leaflet_hd.webp'
             ],
             composition: '250 gm/kg Clopidol NutriDol 25% is highly effective coccidiostat product. It consist of 3,5-dichloro-2,6-dimethyl-4-pyridinol (clopidol), a pyridine derivative.',
@@ -217,6 +218,7 @@ export const POULTRY_CATEGORIES = [
             ],
             composition: 'Robidian 10% contains 100 gm of Active Robenidine HCL in 1 Kg Premix',
             spectrum: 'Robidian 10% is an anticoccidal of choice for cleanup program. Highly effective on E. mitis, E. brunette, E. tenella, E. acervulina, E. maxima, E. necatrix & E. praecox',
+            indicationLabel: 'Benefits & Indications :',
             indication: 'Prevention & treatment of coccidiosis in Broilers & Turkeys caused by E. mitis, E. brunette, E. tenella, E. acervulina, E. maxima, E. necatrix & E. praecox',
             usage: '330-500 gm/ton of feed or as recommended by Veterinary consultant.',
             withdrawalPeriod: 'Poultry meat : 5 days'
@@ -237,7 +239,7 @@ export const POULTRY_CATEGORIES = [
             advantage: 'Nutriquinate is a quinolone cocdidiostat at used in the prevention and control of coccidiosis caused by Eimeria tenella, E. acervulina, E. maxima, E. necatrix, E. brunetti, E.mivati and Toxoplasma species. Nutriquinate can be utilized effectively in shuttle or rotation programs with other anticoccidials to enhance feed efficiency and rate of gain.',
             indication: 'For the prevention and treatment of coccidiosis in broilers, sheep and cattle caused by Eimeria and Toxoplasma species.',
             usage: 'Poultry : 0.5 kg/ton of finished feed (equivalent to 30 ppm decoquinate).',
-            withdrawalPeriod: 'Poultry : 0.5 kg/ton of finished feed (equivalent to 30ppm decoquinate)'
+            withdrawalPeriod: 'Poultry, Cattle and Sheep Meat: Zero (0) day'
           },
           {
             id: 'nilcox-25',
@@ -270,8 +272,8 @@ export const POULTRY_CATEGORIES = [
               '/products/vetocox_leaflet.webp'
             ],
             composition: 'Diclazuril 0.5%',
-            usage: '200 gm/ton of feed (1 ppm of Diclox)',
-            mixingDirections: '500 gm of Nilcox 25% should be thoroughly and evenly mixed in the feed in accordance with current good manufacturing practice for feed.'
+            highlights: '• Highly potent molecule with a unique chemical structure\n• Active against the stages of the parasite found at the end of the cycle\n• Reduces oocyst shedding\n• It is effective against second generation schizonts of Eimeria\n• It inhibits the sporulation of oocyst',
+            usage: '200 gm/ton of feed (1 ppm of Diclox)'
           }
         ]
       },
@@ -297,7 +299,7 @@ export const POULTRY_CATEGORIES = [
             modeOfAction: 'MonenDian 200 contains monensin, a polyether ionophore that alters the pH and sodium-potassium balance resulting in cell death.',
             indication: 'For the prevention of coccidiosis in broilers caused by Eimeria species.',
             usage: '450 - 550 gm/ton of finished feed or as recommended by Nutritionist',
-            withdrawalPeriod: 'Meat : Zero (0) day\n\n(Animal Feed Supplement Not For Human & Medicinal Use For Animal Use Only)'
+            withdrawalPeriod: 'Meat : Zero (0) day'
           },
           {
             id: 'nutristat-12',
@@ -315,13 +317,13 @@ export const POULTRY_CATEGORIES = [
             advantage: 'NutriSTAT 12% is a flexible, monovalent ionophore which can be utilized effectively in all seasons as a whole-life product or in shuttle or rotation programs with other anticoccidials. Salinomycin has been widely used over a long period of time with negligible resistance issues.',
             indication: 'For the prevention of broilers caused by E. tenelle, E. necatrix, E. acervulina, E. maxima, E. brunetti, E. mivati.',
             usage: 'Poultry : 500 gm/ton of finished feed or as recommended by Nutritionist',
-            withdrawalPeriod: 'Meat : Zero (0) day\nDo not feed to horses, turkeys or birds which are producing eggs or egg products for human consumption. Animals and birds should not receive products containing Tiamulin, during or for at least seven day before or after treatment.\n\n(Animal Feed Supplement Not For Human & Medicinal Use For Animal Use Only)'
+            withdrawalPeriod: 'Meat : Zero (0) day\nDo not feed to horses, turkeys or birds which are producing eggs or egg products for human consumption. Animals and birds should not receive products containing Tiamulin, during or for at least seven day before or after treatment.'
           },
           {
             id: 'maduradian-1',
             name: 'Maduradian 1%',
             title: 'MADURADIAN 1%',
-            subTitle: 'Protect Your Performance',
+            subTitle: 'The Economical Choice for Cocci Control',
             rating: 4.7,
             image: '/products/maduradian_1_pack.webp',
             logoImage: '/products/maduradian_1_logo.webp',
@@ -329,9 +331,10 @@ export const POULTRY_CATEGORIES = [
               '/products/maduradian_1_pack.webp',
               '/products/maduradian_leaflet.webp'
             ],
+            about: 'Maduradian1%, the active ingredient in Maduradian1%, is a highly effective, monovalent, monoglycoside polyether ionophore anticoccidial. It exerts both anticoccidial and antibacterial effects. Maduradian1% induces an anticoccidial effect on the asexual forms of Eimeria by interfering with the passage of ions across the cell membrane. It also provides indirect protection against necrotic enteritis by preventing clinical coccidiosis from acting as a predisposing factor.',
             benefits: '• High Potency Active\n• Broad Spectrum Control\n• High Compatibility\n• Increased Growth Rate\n• Improved Feed Efficiency\n• Reduced Mortality',
             usage: '500 gm/ton of feed (5ppm) or as directed by Nutritionists',
-            withdrawalPeriod: 'Meat : 5 days\n\n(Animal Feed Supplement Not For Human & Medicinal Use For Animal Use Only)'
+            withdrawalPeriod: 'Meat : 5 days'
           }
         ]
       },

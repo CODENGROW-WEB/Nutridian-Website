@@ -381,35 +381,35 @@ export default function PoultryProducts({
                   <Picture
                     src={activeProduct.logoImage}
                     alt={`${activeProduct.name} Logo`}
-                    className="h-16 sm:h-20 lg:h-26 w-auto max-w-[360px] sm:max-w-[460px] lg:max-w-[540px] object-contain object-left drop-shadow-sm"
+                    className="h-14 sm:h-16 lg:h-20 w-auto max-w-[240px] sm:max-w-[300px] lg:max-w-[340px] object-contain object-left drop-shadow-sm"
                     onError={(e) => {
                       e.target.style.display = 'none'
                     }}
                   />
                   {activeProduct.subTitle && (
-                    <p className="text-sm font-bold text-slate-700 mt-1.5">
+                    <p className="text-sm font-bold text-slate-700 mt-1.5 whitespace-pre-line">
                       {activeProduct.subTitle}
                     </p>
                   )}
                 </div>
               ) : activeProduct.brandRender === 'coxicheck_mn' ? (
                 <div className="my-1">
-                  <div className="flex items-center font-black text-5xl sm:text-6xl lg:text-7xl tracking-tight text-blue-900 font-sans">
+                  <div className="flex items-center font-black text-4xl sm:text-5xl lg:text-6xl tracking-tight text-blue-900 font-sans">
                     <span className="text-[#1a4a84]">Coxi</span>
                     <span className="text-[#0055a5]">check</span>
-                    <span className="ml-2 text-[#ea580c] border-2 sm:border-3 border-[#ea580c] rounded-md px-2.5 py-0.5 text-2xl sm:text-3xl lg:text-4xl font-black">MN</span>
+                    <span className="ml-2 text-[#ea580c] border-2 sm:border-3 border-[#ea580c] rounded-md px-2.5 py-0.5 text-xl sm:text-2xl lg:text-3xl font-black">MN</span>
                   </div>
-                  <p className="text-sm font-bold text-slate-700 mt-1">
+                  <p className="text-sm font-bold text-slate-700 mt-1 whitespace-pre-line">
                     {activeProduct.subTitle}
                   </p>
                 </div>
               ) : activeProduct.brandRender === 'n_carb' ? (
                 <div className="my-1">
-                  <div className="flex items-center font-black text-5xl sm:text-6xl lg:text-7xl tracking-tight text-slate-800 font-sans">
-                    <span className="text-[#dc2626] font-serif italic text-6xl sm:text-7xl mr-1">N</span>
+                  <div className="flex items-center font-black text-4xl sm:text-5xl lg:text-6xl tracking-tight text-slate-800 font-sans">
+                    <span className="text-[#dc2626] font-serif italic text-5xl sm:text-6xl mr-1">N</span>
                     <span className="text-slate-900 font-extrabold tracking-wide">Carb™</span>
                   </div>
-                  <p className="text-sm font-bold text-slate-700 mt-1">
+                  <p className="text-sm font-bold text-slate-700 mt-1 whitespace-pre-line">
                     {activeProduct.subTitle}
                   </p>
                 </div>
@@ -419,7 +419,7 @@ export default function PoultryProducts({
                     {activeProduct.name}
                   </div>
                   {activeProduct.subTitle && (
-                    <p className="text-sm font-bold text-slate-700 mt-0.5">
+                    <p className="text-sm font-bold text-slate-700 mt-0.5 whitespace-pre-line">
                       {activeProduct.subTitle}
                     </p>
                   )}
@@ -434,11 +434,26 @@ export default function PoultryProducts({
                 About
               </h3>
 
+              {/* About Intro Paragraph (if available) */}
+              {activeProduct.about && (
+                <p className="text-xs sm:text-sm text-slate-700 leading-relaxed whitespace-pre-line">
+                  {activeProduct.about}
+                </p>
+              )}
+
               {/* Composition */}
               {activeProduct.composition && (
                 <div className="text-xs sm:text-sm text-slate-800 leading-relaxed space-y-1">
                   <strong className="text-slate-900 font-bold block">Composition :</strong>
                   <p className="text-slate-700 whitespace-pre-line">{activeProduct.composition}</p>
+                </div>
+              )}
+
+              {/* Highlights */}
+              {activeProduct.highlights && (
+                <div className="text-xs sm:text-sm text-slate-800 leading-relaxed space-y-1 pt-1">
+                  <strong className="text-slate-900 font-bold block">Highlights :</strong>
+                  <p className="text-slate-700 whitespace-pre-line">{activeProduct.highlights}</p>
                 </div>
               )}
 
@@ -485,7 +500,7 @@ export default function PoultryProducts({
               {/* Mode of Action (if available) */}
               {activeProduct.modeOfAction && (
                 <div className="text-xs sm:text-sm text-slate-800 leading-relaxed space-y-1 pt-1">
-                  <strong className="text-slate-900 font-bold block">Mode of Action</strong>
+                  <strong className="text-slate-900 font-bold block">{activeProduct.modeOfActionLabel || 'Mode of Action'}</strong>
                   <p className="text-slate-700 whitespace-pre-line">{activeProduct.modeOfAction}</p>
                 </div>
               )}
@@ -493,7 +508,7 @@ export default function PoultryProducts({
               {/* Indication */}
               {activeProduct.indication && (
                 <div className="text-xs sm:text-sm text-slate-800 leading-relaxed space-y-1 pt-1">
-                  <strong className="text-slate-900 font-bold block">Indication :</strong>
+                  <strong className="text-slate-900 font-bold block">{activeProduct.indicationLabel || 'Indication :'}</strong>
                   <p className="text-slate-700 whitespace-pre-line">{activeProduct.indication}</p>
                 </div>
               )}
@@ -501,7 +516,7 @@ export default function PoultryProducts({
               {/* Usage */}
               {activeProduct.usage && (
                 <div className="text-xs sm:text-sm text-slate-800 leading-relaxed space-y-1 pt-1">
-                  {!/^(usage|usages|poultry prescription|inclusion rate)/i.test(activeProduct.usage.trim()) && (
+                  {!/^(usage|usages|inclusion rate)/i.test(activeProduct.usage.trim()) && (
                     <strong className="text-slate-900 font-bold block">Usage :</strong>
                   )}
                   <p className="text-slate-700 whitespace-pre-line">{activeProduct.usage}</p>
@@ -602,10 +617,10 @@ export default function PoultryProducts({
 
               {/* Bottom Regulatory Compliance Box (Left aligned directly above share section) */}
               <div className="pt-4 flex justify-start w-full">
-                <div className="border border-slate-900 p-2.5 text-left text-[11px] font-bold text-slate-900 leading-tight bg-white shadow-2xs max-w-[220px]">
+                <div className="border border-slate-900 p-2.5 text-left text-[11px] font-bold text-slate-900 leading-tight bg-white shadow-2xs max-w-[240px]">
                   <p>Animal Feed Supplement</p>
-                  <p>Not For Human &amp; Medicinal</p>
-                  <p>Use For Animal Use Only</p>
+                  <p>Not For Human &amp; Medicinal Use</p>
+                  <p>For Animal Use Only</p>
                 </div>
               </div>
 
