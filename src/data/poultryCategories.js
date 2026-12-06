@@ -17,8 +17,8 @@ export const POULTRY_CATEGORIES = [
         gallery: [
           '/products/nutriquinol_powder_25kg.webp?v=20261123',
           '/products/nutriquinol_60_page1.webp?v=20261204',
-          '/products/nutriquinol_60_page2.webp',
-          '/products/nutriquinol_60_page3.webp',
+          '/products/nutriquinol_60_page2.webp?v=20261206',
+          '/products/nutriquinol_60_page3.webp?v=20261206',
           '/products/nutriquinol_60_page4.webp?v=20261204'
         ],
         composition: 'Chlorohydroxyquinoline................60% w/w',
@@ -65,19 +65,18 @@ export const POULTRY_CATEGORIES = [
         id: 'avirom-plus',
         name: 'Avirom Plus',
         title: 'AVIROM PLUS',
-        subTitle: 'Enramycin 8% Granules',
+        subTitle: 'Digestive Health Booster',
         rating: 4.9,
         image: '/products/avirom_plus_25kg.webp?v=20261123',
         logoImage: '/products/avirom_plus_logo.webp',
         gallery: [
           '/products/avirom_plus_25kg.webp?v=20261123',
-          '/products/Avirom plus.webp',
           '/products/Avirom Folder 2026 01.webp',
-          '/products/Avirom Folder 2026 02.webp',
           '/products/Avirom Folder 2026 03.webp',
           '/products/Avirom Folder 2026 04.webp',
           '/products/Avirom Folder 2026 05.webp',
-          '/products/Avirom Folder 2026 06.webp'
+          '/products/Avirom Folder 2026 06.webp',
+          '/products/Avirom plus.webp'
         ],
         composition: 'Sodium Butyrate....30%\nEssential Oils (Cinnamon, Thymol, Oregano)....10%, Excipient Kieselgurh',
         indication: '• Natural Growth Promoter • Treatment against Dysbacteriosis',
@@ -90,11 +89,10 @@ export const POULTRY_CATEGORIES = [
         title: 'GOD N',
         subTitle: 'Glucose Oxidase',
         rating: 4.8,
-        image: '/products/god_n_5000_25kg.webp?v=20261204',
+        image: '/products/god_n_25kg.webp?v=20261206',
         logoImage: '/products/god_n_logo.webp',
         gallery: [
-          '/products/god_n_5000_25kg.webp?v=20261204',
-          '/products/God-N Folder 01.webp',
+          '/products/god_n_25kg.webp?v=20261206',
           '/products/God-N Folder 02.webp',
           '/products/God-N Folder 03.webp',
           '/products/God-N Folder 04.webp',
@@ -195,7 +193,7 @@ export const POULTRY_CATEGORIES = [
             logoImage: '/products/nutridol_25_logo.webp',
             gallery: [
               '/products/nutridol_25_pack.webp',
-              '/products/NutriDol 25%_2026 01.webp',
+              '/products/nutridol_25_page1.webp?v=20261206',
               '/products/nutridol_25_leaflet_hd.webp'
             ],
             composition: '250 gm/kg Clopidol NutriDol 25% is highly effective coccidiostat product. It consist of 3,5-dichloro-2,6-dimethyl-4-pyridinol (clopidol), a pyridine derivative.',
