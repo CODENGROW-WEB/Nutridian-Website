@@ -96,7 +96,12 @@ export const POULTRY_CATEGORIES = [
           '/products/God-N Folder 02.webp',
           '/products/God-N Folder 03.webp',
           '/products/God-N Folder 04.webp',
-          '/products/God-N.webp'
+          '/products/God-N.webp',
+          '/products/god_n_5000_25kg.webp?v=20261208',
+          '/products/god_n_5000_page1.webp?v=20261208',
+          '/products/god_n_5000_page2.webp?v=20261208',
+          '/products/god_n_5000_page3.webp?v=20261208',
+          '/products/god_n_5000_page4.webp?v=20261208'
         ],
         composition: 'Glucose Oxidase activity - 2000 U/gm',
         indication: '●  Reduces infection pressure in GIT, controls pathogen population and can replace antibiotics\n●  GOD-N destroyes chemical structure of mycotoxins in feed so reduces toxicity and improves immunity.\n●  It has antibacterial and Antifungal effect in Gut\n●  GOD-N improves intestinal microecological environment\n●  GOD-N helps to adjust intestinal pH, enhances digestion & absorption of feed',
@@ -386,7 +391,7 @@ export const POULTRY_CATEGORIES = [
         composition: 'ChlorNEX contains 150 gm of Active Chlortetracycline HCL in 1 Kg Granular Premix',
         spectrum: "ChlorNEX 15% is truly broad spectrum antimicrobial. Effective on Gram '+', Gram '-' bacteria & protozoa.",
         benefits: '●	Granular ChlorNEX 15% is free flowing so easy to handle & homogenous in mixing.\n●	Due to Granulation, ChlorNEX 15% is more stable & reduces losses by dusting\n●	ChlorNEX improves FCR, Weight gain & is suitable growth promoter for Poultry\n●	Very effective in Prevention & treatment of CRD along with Tyl O Plus\n●	As a treatment in systemic infections like enteric, respiratory & reproductive\n●	ChlorNEX 15% reduces early chick mortality\n●	In layers/breeders improves general health & egg production',
-        usage: 'Veterinary Prescription Required. For Animal Use Only.\n\nPoultry :\nPrevention : Feed continuously at the rate of 1.0 Kg/ton of finished feed (equivalent to 150 ppm)\nTreatment : Feed continuously for up to 14 days at the rate of 1.0 - 2.0 Kg/ton of finished feed (equivalent to 150-300 ppm)',
+        usage: 'Veterinary Prescription Required. For Animal Use Only.\n\n**Poultry :**\nPrevention : Feed continuously at the rate of 1.0 Kg/ton of finished feed (equivalent to 150 ppm)\nTreatment : Feed continuously for up to 14 days at the rate of 1.0 - 2.0 Kg/ton of finished feed (equivalent to 150-300 ppm)',
         withdrawalPeriod: 'Poultry Meat : Seven (7) day\nEggs : NIL\nContraindications : None'
       },
       {
@@ -403,8 +408,9 @@ export const POULTRY_CATEGORIES = [
           '/products/nutrimycin_leaf2.webp'
         ],
         composition: 'Bambermycin/ Moenomycin/ Flavophospholipol - 80mg/gm',
-        benefits: '•  Avoids generating bacterial resistance and helps minimize antibiotic resistance.\n•  Reserved strictly for in-feed agricultural use to enhance growth and performance in livestock, rather than human applications.\n•  Operates locally in the gut without systemic absorption, leaving no residual buildup.\n•  Supports a balanced digestive microflora by lowering pathogen levels while preserving helpful bacteria such as Lactobacilli and Bifidobacteria.\n•  Assists young birds in establishing healthy intestinal microflora early on.\n•  Lowers pathogen shedding in litter, helping decrease disease transmission.',
-        indication: '•  Enhances weight gain, feed utilization, and overall feed conversion ratio (FCR).\n•  Boosts flock performance.\n•  Decreases footpad issues in coastal or damp litter conditions.',
+        benefits: '• It does not produce bacterial resistance; in fact it reduces antibiotic resistance\n• It is not used in humans, its specific for in-feed use for growth & better performance in productive animals\n• It is gut acting & does not get absorbed from the gut, so no residue problem\n• It maintains equilibrium in gastro-intestinal microbiota by reducing colonization of pathogens and sparing beneficial bacteria like Lactobacilli & Bifidobacteria\n• In early life of bird it helps to establish normal/ beneficial gut microflora\n• It reduces shedding of pathogens in the litter; so reduces disease transmission',
+        indicationLabel: 'Indications :',
+        indication: '• For improving body weight gain, feed utilization and thus for better FCR\n• For improvement of flock performance\n• For reducing footpad infections in coastal areas due to wet litter',
         usage: '•  Broilers: 50 - 100 gm (4-8 ppm)\n•  Layer: 50 - 75 gm (4-6 ppm)\n•  Breeder: 50 - 75 gm (4-6 ppm)\n•  Shrimp: 100 - 250 gm (8-20 ppm)'
       },
       {
@@ -444,7 +450,7 @@ export const POULTRY_CATEGORIES = [
         id: 'lincodian-11',
         name: 'Lincodian 11%',
         title: 'LINCODIAN 11%',
-        subTitle: 'Antimicrobial Performance Enhancer',
+        subTitle: 'Feed Additive',
         rating: 4.8,
         image: '/products/lincodian_11_pack.webp?v=20261204',
         logoImage: '/products/lincodian_11_logo.webp',
@@ -452,15 +458,15 @@ export const POULTRY_CATEGORIES = [
           '/products/lincodian_11_pack.webp?v=20261204',
           '/products/lincodian_11_leaflet.webp'
         ],
-        composition: '•  Lincomycin Hydrochloride...0.88%\n•  Neomycin Sulphate...............5%',
-        benefits: '•  Maintains gut integrity & Improves respiratory health\n•  Enhances growth & FCR',
-        usage: '•  Broilers : 250 gm/ton of feed continuously\n•  Layers : 250 gm/ton of feed as week a month program\n•  Breeders : 250 gm/ton of feed as week a month program\n•  During risk periods/suspected conditions : As preventive double the dosage to be used for 1-2 weeks in feed OR as suggested by Poultry Consultant.'
+        composition: 'Lincomycin HCL B.P. Vet 11% w/w',
+        benefits: '• Lincodian 11% premix is an ideal AGP.\n• Suppresses the growth of harmful gut bacteria.\n• Promotes efficient feed utilization for better returns.\n• Highly active against respiratory infections, necrotic enteritis, anaerobic bacteria etc.\n• Improves FCR, weight gain in broilers and egg production in layers.',
+        dosage: '40 gm/ton of feed is to be uniformly mixed in the feed OR As suggested by Poultry Consultant.'
       },
       {
         id: 'lincodian-n',
         name: 'Lincodian N',
         title: 'LINCODIAN N',
-        subTitle: 'Feed Additive',
+        subTitle: 'Antimicrobial Performance Enhancer',
         rating: 4.8,
         image: '/products/lincodian_n_pack.webp',
         logoImage: '/products/lincodian_n_logo.webp',
@@ -468,9 +474,9 @@ export const POULTRY_CATEGORIES = [
           '/products/lincodian_n_pack.webp',
           '/products/Lincodian N.webp'
         ],
-        composition: 'Lincomycin HCL B.P. Vet 11% w/w',
-        benefits: 'Lincodian 11% premix is an ideal AGP.\nSuppresses the growth of harmful gut bacteria.\nPromotes efficient feed utilization for better returns.\nHighly active against respiratory infections, necrotic enteritis, anaerobic bacteria etc.\nImproves FCR, weight gain in broilers and egg production in layers.',
-        usage: '40 gm/ton of feed is to be uniformly mixed in the feed OR As suggested by Poultry Consultant'
+        composition: '• Lincomycin Hydrochloride...0.88%\n• Neomycin Sulphate...............5%',
+        benefits: '• Maintains gut integrity & Improves respiratory health\n• Enhances growth & FCR',
+        dosage: '• Broilers : 250 gm/ton of feed continuously\n• Layers : 250 gm/ton of feed as week a month program\n• Breeders : 250 gm/ton of feed as week a month program\nDuring risk periods/suspected conditions : As preventive double the dosage to be used for 1-2 weeks in feed OR as suggested by Poultry Consultant.'
       },
       {
         id: 'nutriotc-10',
@@ -485,8 +491,10 @@ export const POULTRY_CATEGORIES = [
           '/products/nutriotc_leaflet.webp'
         ],
         composition: 'Each Kg Contains :\nOxytetracycline HCL..200 gm\nExcipient..................q.s.',
+        indicationLabel: 'Benefits / Indication :',
         indication: 'For the treatment of secondary bacterial infections following respiratory diseases in poultry and for pigs. Bacterial scours and pasteurella in calves and lambs.\nGastroenteritis in pigs caused by bacteria sensitive to oxytetracycline and for the use against other bacterial infections as prescribed by a veterinarian.',
-        usage: 'Species / Prevention and Treatment / Dosage / Interval and Frequency of Medication\n\nPoultry:\nWeight gain and improved feed efficiency: Mix 10-50 gm/ton of feed. Feed continuously\nInfectious synovitis and fowl cholera: Mix 100-200 gm/ton of feed. Feed continuously for 7-14 days\nAir sacculitis (air sac infection): Mix 500 gm/ton of feed. Feed for 5 days\n\nSwine:\nWeight gain and improved feed efficiency: Mix 10-50 gm/ton of feed. Feed continuously.',
+        usageLabel: 'Dosage & Administration :',
+        usage: 'Species / Prevention and Treatment / Dosage / Interval and Frequency of Medication\n\n**Poultry:**\nWeight gain and improved feed efficiency: Mix 10-50 gm/ton of feed. Feed continuously\nInfectious synovitis and fowl cholera: Mix 100-200 gm/ton of feed. Feed continuously for 7-14 days\nAir sacculitis (air sac infection): Mix 500 gm/ton of feed. Feed for 5 days\n\n**Swine:**\nWeight gain and improved feed efficiency: Mix 10-50 gm/ton of feed. Feed continuously.',
         withdrawalPeriod: 'Meat 7 days'
       },
       {
@@ -499,10 +507,14 @@ export const POULTRY_CATEGORIES = [
         logoImage: '/products/fastgro_logo.webp',
         gallery: [
           '/products/fastgro_pack.webp',
-          '/products/fastgro_leaflet.webp'
+          '/products/Fastgro Folder 01.webp',
+          '/products/Fastgro Folder 02.webp',
+          '/products/Fastgro Folder 03.webp',
+          '/products/Fastgro Folder 04.webp'
         ],
         composition: 'Nosiheptide.......10gm/kg\nQuinocetone....100gm/kg\nExcipient..........qs',
         indication: '●	Growth promotion and weight gain enhancement in poultry.\n●	Prevention and control of bacterial enteritis (e.g., necrotic enteritis caused by Clostridium).\n●	Management of digestive disorders like diarrhea from E. coli or Salmonella.\n●	Improvement of overall flock health and productivity in intensive farming systems.',
+        usageLabel: 'Dosage & Administration :',
         usage: '● Mix thoroughly into complete poultry feed. Recommended inclusion rates:\n● Broilers (Growth Promotion): 200-500 gm of FastGrow Combo/ton of feed (providing 2-5 mg/kg Nosiheptide and 20-50 mg/kg Quinocetone).\n● Layers & Turkeys (Health Maintenance): 100-300 gm/ton of feed\n● Therapeutic Use (for Enteritis): Up to 750 gm/ton for 5-7 days, or as suggested by Nutritionist. Ensure uniform mixing to avoid under- or over-dosing.',
         withdrawalPeriod: 'Meat : 3-5 days before slaughter\nEggs : 0 day'
       },
@@ -522,6 +534,19 @@ export const POULTRY_CATEGORIES = [
         indication: 'Poultry :\nFor the control of necrotic enteritis (caused by Clostridium perfringens Types A & C) and as an aid in the prevention of necrotic enteritis in broilers and replacement layers.',
         usage: 'Poultry Prevention :\nPrestarter/Starter - 200-250 gms/ton of finished feed\nGrower/Finisher/Prelayer - 200 gms/ton of finished feed',
         withdrawalPeriod: '7 days'
+      },
+      {
+        id: 'nutriquinol-special',
+        name: 'Nutriquinol Special',
+        title: 'NUTRIQUINOL SPECIAL',
+        subTitle: 'Comprehensive Gut Health Solution',
+        rating: 4.8,
+        image: null,
+        logoImage: null,
+        gallery: [],
+        composition: 'Chloro Hydroxy Quinoline ..60%\nDoxycycline ..........................5%\nExcipient ......q.s',
+        benefits: '● Lowers immune stress which makes proteins available for development of eggs and muscle\n● Protects from enteric infections and diarrhoea\n● Helps in improving FCR\n● No withdrawal period\n● Minimal resistance',
+        usage: '50 - 100 gm / ton of feed\nor as per recommendation of\nNutritionist or Poultry Consultant'
       }
     ]
   },
@@ -544,16 +569,17 @@ export const POULTRY_CATEGORIES = [
           '/products/tyloplus_25_cover_hd.webp',
           '/products/tyloplus_25_details_hd.webp'
         ],
-        composition: 'Each Gram of Tyl O plus 25% contains 250 mg of Tylvalosin Tartrate',
-        indication: 'Tyl O plus 25% (250 mg/g) is indicated for prevention and treatment of Mycoplasmosis (Mycoplasma gallisepticum, M. synoviae and other Mycoplasma species), and for diseases associated with Clostridium perfringens (enteritis resulting in wet litter syndrome and cholangiohepatitis) in chickens. Tyl O plus 25% also has activity against Ornithobacterium Rhinotracheale (ORT) of poultry.',
-        usage: 'Dosage and administration in Poultry :\nThrough water : Tylvalosin tartrate at the rate 20-25 mg per kg body weight for 2-3 days every month Or 3-5 days during stress period.\n\nWeek a month plan for feed :\n•	 Prevention : 200 Grams/ ton of feed (50 ppm)\n•	 Treatment : 400 Grams/ ton of feed (100 ppm)',
+        composition: 'Tylvalosin tartrate 25%',
+        characteristics: '• Rapid Absorption & Quick Distribution\n• Excellent Bioavailability\n• Accumulates in high concentration in Target Tissues compare to plasma & has Lower MIC (0.015 - 0.03 mg/ml) So compare to other Macrolide antibiotic like Tylosine it is several folds effective\n• Tyl O Plus improves non-specific immunity - By improving macrophages activity\n• Tyl O Plus exhibits anti-inflammatory property',
+        indication: 'Tyl O Plus is highly recommended for the prevention & treatment of\n• Respiratory infections like Mycoplasma (CRD/CCRD)\n• Enteric infections like Necrotic Enteritis\n• Diseases caused by micro-organisms sensitive to Tylvalosin (eg. ORT)\n• Excellent growth promoter for poultry in the presence of stress factors/stressors – Improves livability & FCR in broilers',
+        dosage: 'Through feed for 7 days\n• Prevention: 80-200 gm/Ton of feed (20-50 ppm)\n• Treatment: 200-400 gm/Ton of feed (50-100 ppm)\n\nThrough Water for 3 days\n• Prevention: 80-100 gm/ 200 lit of water (20-25 mg/kg)\n• Treatment: 80-100 gm/ 200 lit of water (20-25 mg/kg)\n\nOR As directed by the Veterinarian',
         withdrawalPeriod: 'Meat - 3 days.'
       },
       {
         id: 'nutrimulin-80',
         name: 'Nutrimulin 80%',
         title: 'NUTRIMULIN 80%',
-        subTitle: 'A Revolutionary 3rd Generation Macrolide Antibiotic',
+        subTitle: 'Tiamulin Hydrogen Fumarate 80%',
         rating: 4.8,
         image: '/products/nutrimulin_80_pack.webp',
         logoImage: '/products/nutrimulin_80_logo_hd.webp',
@@ -561,17 +587,18 @@ export const POULTRY_CATEGORIES = [
           '/products/nutrimulin_80_pack.webp',
           '/products/nutrimulin_80_leaflet_hd.webp'
         ],
-        composition: 'Each gram contains : Tiamulin Hydrogen Fumarate .................... 800 mg',
+        composition: 'Each gram contains:\nTiamulin Hydrogen Fumarate ......... 800 mg',
         benefits: '•  Nutrimulin 80% helps in preventing CRD caused by M. gallisepticum, M. synoviae and complicated by other secondary bacterial infections.\n•  Nutrimulin 80% is active against Gram \'+\' ve bacteria, obligate anaerobes & organisms resistant to macrolide antibiotics.\n•  Nutrimulin 80% penetrates target tissues effectively & maintains high concentration.\n•  Reduces morbidity & mortality in CRD.',
         usage: '•  Prevention : 15-20 mg / kg body weight\n•  Treatment : 30-40 mg / kg body weight\n•  Mixing : Make a premix with 5-10 kg of feed or blend with vitamins/mineral before adding to the final blend.',
         contraindications: 'Do not use Nutrimulin 80% with high concentration of ionophoric anti-coccidial molecules especially with Salinomycin, Narasin and Monensin.',
+        caution: 'Avoid direct contact with human skin.\nKeep out from reach of children.',
         withdrawalPeriod: 'Eggs - 0 day, Broilers - 3 days'
       },
       {
         id: 'nutrimulin-10',
         name: 'Nutrimulin 10%',
         title: 'NUTRIMULIN 10%',
-        subTitle: 'A Revolutionary 3rd Generation Macrolide Antibiotic',
+        subTitle: 'Tiamulin Hydrogen Fumarate 10%',
         rating: 4.7,
         image: '/products/nutrimulin_10_pack.webp',
         logoImage: '/products/nutrimulin_10_logo_hd.webp',
@@ -579,12 +606,12 @@ export const POULTRY_CATEGORIES = [
           '/products/nutrimulin_10_pack.webp',
           '/products/nutrimulin_10_leaflet_hd.webp'
         ],
-        composition: 'Each gram contains : Tiamulin Hydrogen Fumarate .................... 100 mg',
+        composition: 'Each gram contains :\nTiamulin Hydrogen Fumarate .......... 100 mg',
         benefits: '•  Nutrimulin 10% helps in preventing CRD caused by M. gallisepticum, M. synoviae and complicated by other secondary bacterial infections\n•  Nutrimulin 10% is active against Gram +ve bacteria, obligate anaerobes & organisms resistant to macrolide antibiotics\n•  Nutrimulin 10% penetrates target tissues effectively & maintains high concentration\n•  Reduces morbidity & mortality in CRD',
-        usage: '•  Prevention : 15-30 mg / kg body weight\n•  Treatment : 30-40 mg / kg body weight\n•  Using : Make a premix with 5-10 kg of feed or blend with vitamin/mineral before adding to the final blend.',
+        usage: '•  Prevention : 15-20 mg / kg body weight\n•  Treatment : 30-40 mg / kg body weight\n•  Mixing : Make a premix with 5-10 kg of feed or blend with vitamins/mineral before adding to the final blend.',
         contraindications: 'Do not use Nutrimulin 10% with high concentration of ionophore anti-coccidial mixtures especially with Salinomycin, Narasin and Monensin.',
         caution: 'Avoid direct contact with human skin. Keep out from reach of children.',
-        withdrawalPeriod: 'Eggs - 0 day Broilers - 3 days'
+        withdrawalPeriod: 'Eggs - 0 day, Broilers - 3 days'
       },
       {
         id: 'tylodian-p',
@@ -621,15 +648,14 @@ export const POULTRY_CATEGORIES = [
         logoImage: '/products/Valecid SR.webp',
         gallery: [
           '/products/valecid_sr_drum_pack.webp',
-          '/products/valecid_sr_bag_pack.webp',
           '/products/Valecid SR Leaflet 01.webp',
           '/products/Valecid SR Leaflet 02.webp',
           '/products/Valecid SR Leaflet 03.webp',
           '/products/Valecid SR Leaflet 04.webp'
         ],
-        composition: 'Combination of Organic Acids, Inorganic Acids, Essential Oils and Phytochemicals protects entire gut (crop to ceca) from variety of pathogens\nFormic acid\t    Valeric acid*\t             Essential oil\nAcetic acid\t              Citric acid\t             Polyphenols\nPropionic acid\t     Lauric acid \t             Curcumin\nButyric acid* \t    Phosphoric acid    \t    Menthol\t             *Esterified',
+        composition: 'Combination of Organic Acids, Inorganic Acids, Essential Oils and Phytochemicals protects entire gut (crop to ceca) from variety of pathogens\n\nFormic acid\t    Valeric acid*\t             Essential oil\nAcetic acid\t              Citric acid\t             Polyphenols\nPropionic acid\t     Lauric acid \t             Curcumin\nButyric acid* \t    Phosphoric acid    \t    Menthol\t             *Esterified',
         indication: '•\tTo control necrotic enteritis and other economically important bacterial infections\n•\tTo improves intestinal defense and maintaining gut integrity\n•\tTo maintains feed hygiene and to reduce pathogen intake through feed \n•\tTo acidify gut for better nutrient digestion\n•\tTo promote growth of probiotics especially lactobacilli\n•\tTo reduces enterocytes villi inflammations',
-        usage: '•\tBroiler Prestarter and Layer Chick : 1 kg/ton of feed\n•\tBroiler starter, Finisher and Layer : 500 gm/ton of feed\n•\tBreeder : 500 gm to 1 kg/ton of feed\n•\tChallenging situations : 1 kg/ ton of feed for 10 day\n•\tOnly Acidifier : 2 kg/ton of feed\n\n(Animal Feed Supplement \nNot For Human & Medicinal Use \nFor Animal Use Only)'
+        usage: '•\tBroiler Prestarter and Layer Chick : 1 kg/ ton of feed\n•\tBroiler starter, Finisher and Layer : 500 gm/ ton of feed\n•\tBreeder : 500 gm to 1 kg/ ton of feed\n•\tChallenging situations : 1 kg/ ton of feed for 10 day\n•\tOnly Acidifier : 2 kg/ ton of feed'
       },
       {
         id: 'provalerin',
@@ -646,8 +672,7 @@ export const POULTRY_CATEGORIES = [
         ],
         composition: 'Valeric Acid......25%',
         benefits: '•\tReduces incidence of Necrotic Enteritis\n•\tReduces NE lesion score – less severe gut damage\n•\tImproves Villus height to Crypt depth Ratio – Gut morphology\n•\tImproves FCR & body weight\n•\tImproves broiler gut health & performance\n•\tProvalerin promotes energy harvest in the Gut\n•\tIntestinotrophic & gut barrier stabilizing effects result in protection against subclinical NE',
-        dosage: '●  Prevention : 1 Kg/ton of feed –  Positive effect on body weight gains\n●  Treatment : 1.5 kg/ton of feed –  Reduces NE lesion score',
-        contraindications: 'Do not use Nutrimulin 80% with high concentration of ionophoric anti-coccidial molecules especially with Salinomycin, Narasin and Monensin.\n\n(Animal Feed Supplement \nNot For Human & Medicinal Use \nFor Animal Use Only)'
+        dosage: '●  Prevention : 1 Kg/ton of feed –  Positive effect on body weight gains\n●  Treatment : 1.5 kg/ton of feed –  Reduces NE lesion score'
       },
       {
         id: 'gutocid-plus',
@@ -664,7 +689,7 @@ export const POULTRY_CATEGORIES = [
         ],
         composition: 'Formic Acid\t   Acetic acid\t   Propionic acid\t      Butyric acid\nValeric acid\t   Citric acid\t   Lauric acid\t      Lactic acid\nPhosphoric acid\t   Curcumin \t   Menthol \t                polyphenols',
         indication: '•\tTo improves Gut Health & prevents enteric infections\n•\tTo improves feed hygiene\n•\tTo acidify gut for better nutrient digestion\n•\tTo improves performance',
-        usage: '• 1 kg/ton of feed\n• Challenging situations - upto 2 kg\n\n(Animal Feed Supplement \nNot For Human & Medicinal Use \nFor Animal Use Only)'
+        usage: '• 1 kg/ton of feed\n• Challenging situations - upto 2 kg'
       }
     ]
   },
@@ -679,7 +704,6 @@ export const POULTRY_CATEGORIES = [
         id: 'immu-ova-360',
         name: 'ImmuOva 360',
         title: 'IMMUOVA 360',
-        subTitle: 'Ovary Stimulant for Layers and Breeders',
         rating: 4.9,
         image: '/products/immu_ova_360_pack.webp',
         logoImage: '/products/immu_ova_360_logo.webp',
@@ -690,7 +714,7 @@ export const POULTRY_CATEGORIES = [
           '/products/Immu-OVA360 03.webp',
           '/products/Immu-OVA360 04.webp'
         ],
-        composition: 'Each kg contains :\nLauric acid ..................30%\nProtein hydrolysate ....10%\nGrowth promoter ........10%',
+        composition: 'Each kg contains :\nLauric acid ..................30%\nProtein hydrolysate ....10%\nGrowth promoter ........10%\n\nA powerful blend of ovary-stimulating phytobiotics, antioxidants and minerals designed to enhance immunity and significantly boost egg production',
         benefits: '●	Maintain hormonal cycle rhythm\n●	Stimulates & strengthens ovary\n●	Mitigates stress & improve production\n●	To improve maturity in pullets\n●	Helps to reduces fluctuations in production & for non layer treatment\n●	Helps to reduces steep decline in production after 45 wks',
         usage: 'First 3 days, 1-2 kg per ton feed\nThereafter 1 kg regularly per ton feed\nFor Treatment : 1-2 kg per ton feed for 7 days'
       },
@@ -698,7 +722,6 @@ export const POULTRY_CATEGORIES = [
         id: 'amorich-o',
         name: 'Amorich O',
         title: 'AMORICH O',
-        subTitle: 'Research Formulation on Ovarian Dysfunction',
         rating: 4.9,
         image: '/products/amorich_o_pack.webp',
         logoImage: '/products/Amorich O.webp',
@@ -709,7 +732,7 @@ export const POULTRY_CATEGORIES = [
         ],
         composition: 'AMORICH O is a perfect blend of Phytobiotics extracted from Capparis spinosa, Terminalia arjuna, Cichorium intybus, Solanum nigrum, Tamarix gallica, Achillea millefolium along with Yeast complex and vital ovarian health minerals like organic Chromium, Zinc, Manganese, Cobalt and Selenium.',
         benefits: '•  Stimulates ovarian development to achieve maturity\n•  Helps to attend peak egg production at proper age and helps to maintain it for long\n•  Improves egg quality and egg mass\n•  Improves immunity and overall health of birds\n•  Helps to regain egg production after drop may be due to any disease condition or toxicity\n•  In Breeders helps to improve hatchability',
-        usage: '•  Ovary Stimulation :\n•  Layer: From 15 week till peak production - 750 g/ton of feed\n•  Breeder: From 18 week till peak production - 1 kg/ton of feed\n•  Thereafter: week a month Program\n\n•  Ovarian Dysfunction (due to Mycotoxin / Chemical / Pesticide toxicity, Any Essential Nutrient Deficiency, Any disease condition affecting Egg Production, or Egg Production drop due to any unknown reason) :\n•  Layer: 1-2 kg/ton of feed for 8-10 days\n•  Breeder: 1.5-2 kg/ton of feed for 8-10 days\n•  Thereafter: week a month Program'
+        usage: '• Ovary Stimulation :\nLayer : From 15 week till peak production - 750 gm/ton of feed\nBreeder : From 18 week till peak production - 1 kg/ton of feed\nThereafter week a month Program\n\n• Ovarian Dysfunction (due to Mycotoxin / Chemical / Pesticide toxicity, Any Essential Nutrient Deficiency, Any disease condition affecting Egg Production, or Egg Production drop due to any unknown reason) :\nLayer : 1-2 kg/ton of feed for 8-10 days\nBreeder : 1.5-2 kg/ton of feed for 8-10 days\nThereafter week a month Program'
       }
     ]
   },

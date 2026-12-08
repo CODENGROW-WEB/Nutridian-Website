@@ -4,6 +4,15 @@ import AdvertisementCarousel from './AdvertisementCarousel'
 import BannerHeading from './BannerHeading'
 import Picture from './Picture'
 
+function renderFormattedText(text) {
+  if (!text || typeof text !== 'string' || !text.includes('**')) return text
+  return text.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
+    part.startsWith('**') && part.endsWith('**')
+      ? <strong key={i} className="font-bold text-slate-900">{part.slice(2, -2)}</strong>
+      : part
+  )
+}
+
 export default function PoultryProducts({
   category = 'Anticoccidials',
   subcategory = 'Anticoccidials Combinations',
@@ -124,9 +133,14 @@ export default function PoultryProducts({
   }
 
   // Active gallery images - filter out logos and deduplicate
+  const hasProductMedia = Boolean(
+    activeProduct?.image || (activeProduct?.gallery && activeProduct.gallery.length > 0)
+  )
   const rawGallery = activeProduct?.gallery && activeProduct.gallery.length > 0
     ? activeProduct.gallery
-    : [activeProduct?.image || '/products/poultry_banner_bg.webp']
+    : activeProduct?.image
+      ? [activeProduct.image]
+      : []
 
   const filteredGallery = Array.from(new Set(
     rawGallery.filter((img) => {
@@ -139,13 +153,15 @@ export default function PoultryProducts({
   ))
   const galleryImages = filteredGallery.length > 0
     ? filteredGallery
-    : [activeProduct?.image || '/products/poultry_banner_bg.webp']
+    : hasProductMedia && activeProduct?.image
+      ? [activeProduct.image]
+      : []
 
   const thumbnailImages = activeProduct?.thumbnails && activeProduct.thumbnails.length > 0
     ? activeProduct.thumbnails
     : galleryImages
 
-  const currentMainImage = galleryImages[activeImageIndex] || galleryImages[0]
+  const currentMainImage = galleryImages[activeImageIndex] || galleryImages[0] || null
 
   const currentUrl = typeof window !== 'undefined' ? window.location.href : 'https://nutridian.in'
   const shareLinks = [
@@ -305,31 +321,45 @@ export default function PoultryProducts({
               {/* Main Large Product Frame - Arched dome top matching media_1794676540873_2642dc21.jpg */}
               <div
                 onClick={() => {
+                  if (!currentMainImage) return
                   setLightboxZoom(1)
                   setIsLightboxOpen(true)
                 }}
-                className="w-full max-w-[360px] sm:max-w-[400px] aspect-[4/5] sm:aspect-[1/1.3] bg-gradient-to-b from-slate-200 via-slate-300/80 to-slate-200 rounded-t-[60px] sm:rounded-t-[80px] rounded-b-3xl border-2 border-slate-300 relative overflow-hidden flex items-center justify-center p-5 sm:p-6 shadow-lg hover:shadow-xl transition-all cursor-zoom-in group select-none"
-                title="Click to view full leaflet in high-resolution zoom"
+                className={`w-full max-w-[360px] sm:max-w-[400px] aspect-[4/5] sm:aspect-[1/1.3] bg-gradient-to-b from-slate-200 via-slate-300/80 to-slate-200 rounded-t-[60px] sm:rounded-t-[80px] rounded-b-3xl border-2 border-slate-300 relative overflow-hidden flex items-center justify-center p-5 sm:p-6 shadow-lg transition-all group select-none ${currentMainImage ? 'hover:shadow-xl cursor-zoom-in' : ''}`}
+                title={currentMainImage ? 'Click to view full leaflet in high-resolution zoom' : 'Product image coming soon'}
               >
-                {/* Active Main Product Image - Full Visibility */}
-                <Picture
-                  src={currentMainImage}
-                  alt={`${activeProduct.name} Preview`}
-                  className="relative z-10 w-full h-full max-h-[92%] object-contain drop-shadow-[0_20px_35px_rgba(0,0,0,0.35)] transition-all duration-300 group-hover:scale-[1.03]"
-                  onError={(e) => {
-                    if (activeProduct.image && e.target.src !== activeProduct.image) {
-                      e.target.src = activeProduct.image
-                    }
-                  }}
-                />
+                {currentMainImage ? (
+                  <>
+                    {/* Active Main Product Image - Full Visibility */}
+                    <Picture
+                      src={currentMainImage}
+                      alt={`${activeProduct.name} Preview`}
+                      className="relative z-10 w-full h-full max-h-[92%] object-contain drop-shadow-[0_20px_35px_rgba(0,0,0,0.35)] transition-all duration-300 group-hover:scale-[1.03]"
+                      onError={(e) => {
+                        if (activeProduct.image && e.target.src !== activeProduct.image) {
+                          e.target.src = activeProduct.image
+                        }
+                      }}
+                    />
 
-                {/* Hover Click to Zoom Pill */}
-                <div className="absolute bottom-3.5 right-3.5 z-20 px-3.5 py-1.5 rounded-full bg-slate-950/85 text-white text-xs font-bold flex items-center gap-2 backdrop-blur-md shadow-lg opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all">
-                  <svg className="w-4 h-4 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
-                  </svg>
-                  <span>Click to Zoom &amp; Read Leaflet</span>
-                </div>
+                    {/* Hover Click to Zoom Pill */}
+                    <div className="absolute bottom-3.5 right-3.5 z-20 px-3.5 py-1.5 rounded-full bg-slate-950/85 text-white text-xs font-bold flex items-center gap-2 backdrop-blur-md shadow-lg opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all">
+                      <svg className="w-4 h-4 text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
+                      </svg>
+                      <span>Click to Zoom &amp; Read Leaflet</span>
+                    </div>
+                  </>
+                ) : (
+                  <div className="text-center px-6 py-8">
+                    <div className="text-xl sm:text-2xl font-black text-slate-700 tracking-tight">
+                      {activeProduct.title || activeProduct.name}
+                    </div>
+                    <p className="text-xs font-semibold text-slate-500 mt-2">
+                      Product Pack &amp; Leaflet Image Coming Soon
+                    </p>
+                  </div>
+                )}
               </div>
 
               {/* Gallery Thumbnails (Only show when there are multiple distinct images/leaflets) */}
@@ -449,6 +479,14 @@ export default function PoultryProducts({
                 </div>
               )}
 
+              {/* Characteristics */}
+              {activeProduct.characteristics && (
+                <div className="text-xs sm:text-sm text-slate-800 leading-relaxed space-y-1 pt-1">
+                  <strong className="text-slate-900 font-bold block">Characteristics :</strong>
+                  <p className="text-slate-700 whitespace-pre-line">{activeProduct.characteristics}</p>
+                </div>
+              )}
+
               {/* Highlights */}
               {activeProduct.highlights && (
                 <div className="text-xs sm:text-sm text-slate-800 leading-relaxed space-y-1 pt-1">
@@ -473,6 +511,14 @@ export default function PoultryProducts({
                 </div>
               )}
 
+              {/* Spectrum */}
+              {activeProduct.spectrum && (
+                <div className="text-xs sm:text-sm text-slate-800 leading-relaxed space-y-1 pt-1">
+                  <strong className="text-slate-900 font-bold block">Spectrum :</strong>
+                  <p className="text-slate-700 whitespace-pre-line">{activeProduct.spectrum}</p>
+                </div>
+              )}
+
               {/* Benefits */}
               {activeProduct.benefits && (
                 <div className="text-xs sm:text-sm text-slate-800 leading-relaxed space-y-1 pt-1">
@@ -486,14 +532,6 @@ export default function PoultryProducts({
                 <div className="text-xs sm:text-sm text-slate-800 leading-relaxed space-y-1 pt-1">
                   <strong className="text-slate-900 font-bold block">Features :</strong>
                   <p className="text-slate-700 whitespace-pre-line">{activeProduct.features}</p>
-                </div>
-              )}
-
-              {/* Spectrum */}
-              {activeProduct.spectrum && (
-                <div className="text-xs sm:text-sm text-slate-800 leading-relaxed space-y-1 pt-1">
-                  <strong className="text-slate-900 font-bold block">Spectrum :</strong>
-                  <p className="text-slate-700 whitespace-pre-line">{activeProduct.spectrum}</p>
                 </div>
               )}
 
@@ -517,9 +555,9 @@ export default function PoultryProducts({
               {activeProduct.usage && (
                 <div className="text-xs sm:text-sm text-slate-800 leading-relaxed space-y-1 pt-1">
                   {!/^(usage|usages|inclusion rate)/i.test(activeProduct.usage.trim()) && (
-                    <strong className="text-slate-900 font-bold block">Usage :</strong>
+                    <strong className="text-slate-900 font-bold block">{activeProduct.usageLabel || 'Usage :'}</strong>
                   )}
-                  <p className="text-slate-700 whitespace-pre-line">{activeProduct.usage}</p>
+                  <p className="text-slate-700 whitespace-pre-line">{renderFormattedText(activeProduct.usage)}</p>
                 </div>
               )}
 
