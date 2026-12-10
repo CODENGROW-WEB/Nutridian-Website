@@ -105,7 +105,7 @@ export const POULTRY_CATEGORIES = [
         ],
         composition: 'Glucose Oxidase activity - 2000 U/gm',
         indication: '●  Reduces infection pressure in GIT, controls pathogen population and can replace antibiotics\n●  GOD-N destroyes chemical structure of mycotoxins in feed so reduces toxicity and improves immunity.\n●  It has antibacterial and Antifungal effect in Gut\n●  GOD-N improves intestinal microecological environment\n●  GOD-N helps to adjust intestinal pH, enhances digestion & absorption of feed',
-        usage: 'For replacing AGP in animal feed : 100-200 gm/ton feed\nFor mycotoxin treatment together with toxin binders : 80-150 gm/ton feed\nFor daily usage as prevention in drinking water on farm : 30-60 gm/1000 lit. of drinking water\nFor disease treatment together with antibiotics on farm : 100-150 gm/1000 lit. of drinking water for 5-7 days'
+        usage: '• Poultry : 50-100 gm/ton feed\nor as recommended by Poultry Nutritionist'
       },
       {
         id: 'cuoxine',
@@ -563,9 +563,11 @@ export const POULTRY_CATEGORIES = [
         title: 'TYLOPLUS 25%',
         subTitle: 'A Revolutionary 3rd Generation Macrolide Antibiotic',
         rating: 4.9,
-        image: '/products/tyloplus_25_cover_hd.webp',
+        image: '/products/tyloplus_25_500g_pack.webp?v=20261210',
         logoImage: '/products/tyloplus_25_logo.webp',
         gallery: [
+          '/products/tyloplus_25_500g_pack.webp?v=20261210',
+          '/products/tyloplus_25_1kg_pack.webp?v=20261210',
           '/products/tyloplus_25_cover_hd.webp',
           '/products/tyloplus_25_details_hd.webp'
         ],
