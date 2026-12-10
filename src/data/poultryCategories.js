@@ -541,9 +541,11 @@ export const POULTRY_CATEGORIES = [
         title: 'NUTRIQUINOL SPECIAL',
         subTitle: 'Comprehensive Gut Health Solution',
         rating: 4.8,
-        image: null,
-        logoImage: null,
-        gallery: [],
+        image: '/products/nutriquinol_special_pack.webp?v=20261210',
+        logoImage: '/products/nutriquinol_special_logo.webp?v=20261210',
+        gallery: [
+          '/products/nutriquinol_special_pack.webp?v=20261210'
+        ],
         composition: 'Chloro Hydroxy Quinoline ..60%\nDoxycycline ..........................5%\nExcipient ......q.s',
         benefits: '● Lowers immune stress which makes proteins available for development of eggs and muscle\n● Protects from enteric infections and diarrhoea\n● Helps in improving FCR\n● No withdrawal period\n● Minimal resistance',
         usage: '50 - 100 gm / ton of feed\nor as per recommendation of\nNutritionist or Poultry Consultant'
