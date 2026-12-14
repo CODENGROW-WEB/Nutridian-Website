@@ -105,7 +105,7 @@ export const POULTRY_CATEGORIES = [
         ],
         composition: 'Glucose Oxidase activity - 2000 U/gm',
         indication: '●  Reduces infection pressure in GIT, controls pathogen population and can replace antibiotics\n●  GOD-N destroyes chemical structure of mycotoxins in feed so reduces toxicity and improves immunity.\n●  It has antibacterial and Antifungal effect in Gut\n●  GOD-N improves intestinal microecological environment\n●  GOD-N helps to adjust intestinal pH, enhances digestion & absorption of feed',
-        usage: '• Poultry : 50-100 gm/ton feed\nor as recommended by Poultry Nutritionist'
+        usage: 'Through Feed: 100-200 gm/ton feed\nThrough Water: 1gm/lit. of water for 7 days ( Do not add any other medicine / Disinfectant / Acidifier in the same water )\nOr as prescribed by consultant'
       },
       {
         id: 'cuoxine',
@@ -326,7 +326,7 @@ export const POULTRY_CATEGORIES = [
             id: 'maduradian-1',
             name: 'Maduradian 1%',
             title: 'MADURADIAN 1%',
-            subTitle: 'The Economical Choice for Cocci Control',
+            subTitle: '10gm/kg maduramicin ammonium',
             rating: 4.7,
             image: '/products/maduradian_1_pack.webp',
             logoImage: '/products/maduradian_1_logo.webp',
@@ -362,7 +362,8 @@ export const POULTRY_CATEGORIES = [
             benefits: '• Amprodian as dietary aid is highly effective against coccidiosis\n• Vitamin K3 checks intestinal hemorrhage\n• As dietary aid is effective against all species of Eimeria which  causes coccidiosis',
             indication: 'Amprodian Soluble Powder is used for management of coccidiosis in\n• Replacement Chicks, Layers & Breeders\n• Broilers & Turkeys',
             administration: '500 gm/ton of feed or 1 gm/1 ltr. of drinking water',
-            withdrawalPeriod: '• Chicken : 28 days   \n• Egg : 7 days\n\n(NOT FOR HUMAN  MEDICINAL USE FOR ANIMAL FEED SUPPLEMENT)'
+            withdrawalPeriod: '• Chicken : 28 days\n• Egg : 7 days',
+            complianceText: ['NOT FOR HUMAN MEDICINAL USE', 'FOR ANIMAL FEED SUPPLEMENT']
           }
         ]
       }
@@ -577,7 +578,8 @@ export const POULTRY_CATEGORIES = [
         characteristics: '• Rapid Absorption & Quick Distribution\n• Excellent Bioavailability\n• Accumulates in high concentration in Target Tissues compare to plasma & has Lower MIC (0.015 - 0.03 mg/ml) So compare to other Macrolide antibiotic like Tylosine it is several folds effective\n• Tyl O Plus improves non-specific immunity - By improving macrophages activity\n• Tyl O Plus exhibits anti-inflammatory property',
         indication: 'Tyl O Plus is highly recommended for the prevention & treatment of\n• Respiratory infections like Mycoplasma (CRD/CCRD)\n• Enteric infections like Necrotic Enteritis\n• Diseases caused by micro-organisms sensitive to Tylvalosin (eg. ORT)\n• Excellent growth promoter for poultry in the presence of stress factors/stressors – Improves livability & FCR in broilers',
         dosage: 'Through feed for 7 days\n• Prevention: 80-200 gm/Ton of feed (20-50 ppm)\n• Treatment: 200-400 gm/Ton of feed (50-100 ppm)\n\nThrough Water for 3 days\n• Prevention: 80-100 gm/ 200 lit of water (20-25 mg/kg)\n• Treatment: 80-100 gm/ 200 lit of water (20-25 mg/kg)\n\nOR As directed by the Veterinarian',
-        withdrawalPeriod: 'Meat - 3 days.'
+        presentation: 'Tyl O plus 25% (250 mg/gm) is packed in 1 KG container.\nEnsure the container is closed securely after each use',
+        withdrawalPeriod: 'Chicken - 3 days.'
       },
       {
         id: 'nutrimulin-80',
@@ -613,9 +615,8 @@ export const POULTRY_CATEGORIES = [
         composition: 'Each gram contains :\nTiamulin Hydrogen Fumarate .......... 100 mg',
         benefits: '•  Nutrimulin 10% helps in preventing CRD caused by M. gallisepticum, M. synoviae and complicated by other secondary bacterial infections\n•  Nutrimulin 10% is active against Gram +ve bacteria, obligate anaerobes & organisms resistant to macrolide antibiotics\n•  Nutrimulin 10% penetrates target tissues effectively & maintains high concentration\n•  Reduces morbidity & mortality in CRD',
         usage: '•  Prevention : 15-20 mg / kg body weight\n•  Treatment : 30-40 mg / kg body weight\n•  Mixing : Make a premix with 5-10 kg of feed or blend with vitamins/mineral before adding to the final blend.',
-        contraindications: 'Do not use Nutrimulin 10% with high concentration of ionophore anti-coccidial mixtures especially with Salinomycin, Narasin and Monensin.',
-        caution: 'Avoid direct contact with human skin. Keep out from reach of children.',
-        withdrawalPeriod: 'Eggs - 0 day, Broilers - 3 days'
+        withdrawalPeriod: 'Eggs - 0 day, Broilers - 3 days',
+        complianceText: ['NOT FOR HUMAN USE', 'FOR ANIMAL USE ONLY']
       },
       {
         id: 'tylodian-p',
@@ -657,7 +658,14 @@ export const POULTRY_CATEGORIES = [
           '/products/Valecid SR Leaflet 03.webp',
           '/products/Valecid SR Leaflet 04.webp'
         ],
-        composition: 'Combination of Organic Acids, Inorganic Acids, Essential Oils and Phytochemicals protects entire gut (crop to ceca) from variety of pathogens\n\nFormic acid\t    Valeric acid*\t             Essential oil\nAcetic acid\t              Citric acid\t             Polyphenols\nPropionic acid\t     Lauric acid \t             Curcumin\nButyric acid* \t    Phosphoric acid    \t    Menthol\t             *Esterified',
+        composition: 'Combination of Organic Acids, Inorganic Acids, Essential Oils and Phytochemicals protects entire gut (crop to ceca) from variety of pathogens',
+        compositionGrid: [
+          ['Formic acid', 'Valeric acid*', 'Essential oil'],
+          ['Acetic acid', 'Citric acid', 'Polyphenols'],
+          ['Propionic acid', 'Lauric acid', 'Curcumin'],
+          ['Butyric acid*', 'Phosphoric acid', 'Menthol'],
+        ],
+        compositionNote: '*Esterified',
         indication: '•\tTo control necrotic enteritis and other economically important bacterial infections\n•\tTo improves intestinal defense and maintaining gut integrity\n•\tTo maintains feed hygiene and to reduce pathogen intake through feed \n•\tTo acidify gut for better nutrient digestion\n•\tTo promote growth of probiotics especially lactobacilli\n•\tTo reduces enterocytes villi inflammations',
         usage: '•\tBroiler Prestarter and Layer Chick : 1 kg/ ton of feed\n•\tBroiler starter, Finisher and Layer : 500 gm/ ton of feed\n•\tBreeder : 500 gm to 1 kg/ ton of feed\n•\tChallenging situations : 1 kg/ ton of feed for 10 day\n•\tOnly Acidifier : 2 kg/ ton of feed'
       },
@@ -691,7 +699,11 @@ export const POULTRY_CATEGORIES = [
           '/products/GutOcid Leaflet 01.webp',
           '/products/GutOcid Leaflet 02.webp'
         ],
-        composition: 'Formic Acid\t   Acetic acid\t   Propionic acid\t      Butyric acid\nValeric acid\t   Citric acid\t   Lauric acid\t      Lactic acid\nPhosphoric acid\t   Curcumin \t   Menthol \t                polyphenols',
+        compositionGrid: [
+          ['Formic Acid', 'Acetic acid', 'Propionic acid', 'Butyric acid'],
+          ['Valeric acid', 'Citric acid', 'Lauric acid', 'Lactic acid'],
+          ['Phosphoric acid', 'Curcumin', 'Menthol', 'Polyphenols'],
+        ],
         indication: '•\tTo improves Gut Health & prevents enteric infections\n•\tTo improves feed hygiene\n•\tTo acidify gut for better nutrient digestion\n•\tTo improves performance',
         usage: '• 1 kg/ton of feed\n• Challenging situations - upto 2 kg'
       }
@@ -755,13 +767,17 @@ export const POULTRY_CATEGORIES = [
         rating: 4.8,
         image: '/products/vitafast_e50_1kg_pack.webp?v=20261130_nobg',
         logoImage: '/products/vitafast_e50_logo.webp',
+        logoClassName: 'h-[62px] sm:h-[72px] lg:h-[87px] w-auto max-w-[260px] sm:max-w-[300px] lg:max-w-[340px] object-contain object-left drop-shadow-sm',
         gallery: [
           '/products/vitafast_e50_1kg_pack.webp?v=20261130_nobg',
           '/products/vitafast_e50_5kg_pack.webp?v=20261130_nobg',
           '/products/vitafast_e50_leaflet.webp'
         ],
-        composition: 'Each 1 kg contains :\nVitamin E..........................50%\nExcipient (Ad).................100%',
-        chemicalStability: 'The product is chemically stable under standard ambient conditions (room temperature)'
+        composition: 'Each 25 kg contains:\nVitamin E......50%\nExcipient (Ad).....100%',
+        chemicalStability: 'The product is chemically stable under standard ambient conditions (room temperature)',
+        benefits: '• Increase immunity and improve meat quality\n• Improves fertility and Ovarian health\n• Potent antioxidant\n• Regulation of muscle metabolism\n• Protection of body tissues from damaging oxidative processes',
+        dosage: '**Poultry**\nBroiler & Layer: 100g/ ton of feed\nBreeders: 150-200g/ ton of feed\nShrimp and Fish: 200-300g/ ton of feed\nCattle: 100-200g/ ton of feed\n\n**Pigs:**\nPrestarter and starter 100-150 g/ ton of feed\nGrower 100 g/ ton of feed\nFinisher : 100 g/ ton of feed\nBreeding sows : 100-200 g / ton of feed\nBreeding boar: 140-160 mg\nOr as recommended by Animal Nutritionist',
+        complianceText: ['Not For Human Consumption', 'For Animal Use Only', 'ANIMAL FEED SUPPLEMENT']
       },
       {
         id: 'vitafast-vit-e-se-biotin',
@@ -771,6 +787,7 @@ export const POULTRY_CATEGORIES = [
         rating: 4.9,
         image: '/products/vitafast_se_biotin_pack.webp',
         logoImage: '/products/vitafast_se_biotin_logo.webp',
+        logoClassName: 'h-[48px] sm:h-[56px] lg:h-[68px] w-auto max-w-[260px] sm:max-w-[300px] lg:max-w-[340px] object-contain object-left drop-shadow-sm',
         gallery: [
           '/products/vitafast_se_biotin_pack.webp',
           '/products/vitafast_se_biotin_leaflet.webp'
@@ -778,7 +795,8 @@ export const POULTRY_CATEGORIES = [
         composition: 'Each 1 kg contains :\nVitamin E...........................50%\nSelenium....................400 ppm\nBiotin............................200 mg',
         chemicalStability: 'The product is chemically stable under standard ambient conditions (room temperature)',
         benefits: '•	Vitamin E enhances specific humoral and cell mediated immune response as well as native resistance to disease by immuno-stimulatory effect\n•	Vitamin E works as free radical scavenger\n•	Biotin is an essential coenzyme in carbohydrate, fat and protein metabolism\n•	Biotin deficiency leads to improper growth and FCR, disturbed and broken feathering, dermatitis and leg and beak deformities\n•	Selenium enhances primary immune response\n•	Vitamin E and Se play a role in protecting against oxidative damages\n•	Selenium destroys peroxides formed before they can damage the cell',
-        usage: '• Layer/Broiler : Mix 50-100 gm/ton of feed.\n• Breeder : Mix 100-200 gm/ton of feed.'
+        usage: '• Layer/Broiler : Mix 50-100 gm/ton of feed.\n• Breeder : Mix 100-200 gm/ton of feed.',
+        complianceText: ['Not For Human Consumption', 'For Animal Use Only', 'ANIMAL FEED SUPPLEMENT']
       },
       {
         id: 'vitafast-chrom-c',
@@ -788,6 +806,7 @@ export const POULTRY_CATEGORIES = [
         rating: 4.8,
         image: '/products/vitafast_chrom_c_1kg_pack.webp',
         logoImage: '/products/vitafast_chrom_c_logo.webp',
+        logoClassName: 'h-[74px] sm:h-[86px] lg:h-[104px] w-auto max-w-[260px] sm:max-w-[300px] lg:max-w-[340px] object-contain object-left drop-shadow-sm',
         gallery: [
           '/products/vitafast_chrom_c_1kg_pack.webp',
           '/products/vitafast_chrom_c_5kg_pack.webp',
@@ -796,7 +815,7 @@ export const POULTRY_CATEGORIES = [
         composition: 'Each kg contents :\nVitamin C (coated).........94%\nBio active Chromium........2%\nExcipients (ad)............100 %',
         indication: 'To build up resistance against diseases\nTo overcome stress\nImproves fertility in breeders\nHigher weight gain in broilers\nAs a growth promoter in all species\nAs nutritional requirement in aquaculture\nBoosts egg production in layers',
         dosage: '• Poultry : 10 gm to 15 gm in 15 ltr. of drinking water for 1000 birds\n• Poultry feed Additive : 100 gm to 200 gm/ton of feed\n• Aquaculture : 200 gm to 500 gm/ton of feed',
-        usage: '• Layer/Broiler : Mix 50-100 gm/ton of feed.\n• Breeder : Mix 100-200 gm/ton of feed.'
+        complianceText: ['Not For Human Consumption', 'For Animal Use Only', 'ANIMAL FEED SUPPLEMENT']
       }
     ]
   },
@@ -811,18 +830,23 @@ export const POULTRY_CATEGORIES = [
         id: 'vitafast-vit-e-se-liquid',
         name: 'VITAFAST VIT E&SE',
         title: 'VITAFAST VIT E&SE',
-        subTitle: 'Ovary Stimulant for Layers and Breeders',
+        subTitle: 'Water Miscible Vitamin E and Selenium',
         rating: 4.8,
         image: '/products/vitafast_e_se_pack.webp',
-        logoImage: '/products/vitafast_e_se_logo.webp',
+        logoImage: '/products/vitafast_e_se_logo.webp?v=20261214',
+        logoClassName: 'h-[62px] sm:h-[72px] lg:h-[88px] w-auto max-w-[260px] sm:max-w-[300px] lg:max-w-[340px] object-contain object-left drop-shadow-sm',
         gallery: [
           '/products/vitafast_e_se_pack.webp',
           '/products/Vitafast E & Se.webp'
         ],
         composition: 'Each ml contains:\nVitamin E ………………. 100 mg\nSelenium ………………. 0.5 mg\nExcipients ………………. q.s.',
+        indicationLabel: 'Indications :',
         indication: '•	To improve vaccine titers (Pre & Post vaccination)\n•	To improve fertility & hatchability\n•	As an immunomodulatory – speeds up recovery and reduces mortality',
         benefits: '•	Easily water soluble\n•	Does not choke nipples\n•	Highly Bio available Organic Selenium & Palmitate salt of Vit. E',
-        usage: '•	Chicks stage - 3-5 ml/ 100 chicks\n•	Broilers - 5-10 ml/ 100 birds\n•	Layers - 5-10 ml/ 100 birds (7-10 days in a month)\n•	Breeders - 10-15 ml/ 100 birds (7-10 days every month)\nor as directed by the poultry consultant.\n\n(Animal Feed Supplement\nNot For Human & Medicinal Use\nFor Animal Use Only)'
+        usageLabel: 'Usages :',
+        usage: '•	Chicks stage - 3-5 ml/ 100 chicks\n•	Broilers - 5-10 ml/ 100 birds\n•	Layers - 5-10 ml/ 100 birds (7-10 days in a month)\n•	Breeders - 10-15 ml/ 100 birds (7-10 days every month)\nor as directed by the poultry consultant.',
+        storage: 'Keep in a cool dark place.',
+        complianceText: ['ANIMAL FEED SUPPLEMENT', 'NOT FOR HUMAN USE,', 'FOR USE IN ANIMALS ONLY']
       },
       {
         id: 'vitafast-vit-ad3e-c',
@@ -831,14 +855,17 @@ export const POULTRY_CATEGORIES = [
         subTitle: 'Water Miscible Vitamin Feed Supplement',
         rating: 4.8,
         image: '/products/vitafast_ad3e_c_pack.webp',
-        logoImage: '/products/vitafast_ad3e_c_logo.webp',
+        logoImage: '/products/vitafast_ad3e_c_logo.webp?v=20261214',
+        logoClassName: 'h-[78px] sm:h-[92px] lg:h-[111px] w-auto max-w-[260px] sm:max-w-[300px] lg:max-w-[340px] object-contain object-left drop-shadow-sm',
         gallery: [
           '/products/vitafast_ad3e_c_pack.webp',
           '/products/Vitafast Vit A D3 & E.webp'
         ],
         composition: 'Each ml contains :\n•  Vitamin A ..................... 50000 IU\n•  Vitamin D3 ................... 5000 IU\n•  Vitamin E ..................... 30 IU\n•  Vitamin C ..................... 100 mg\n•  Carbohydrate nutritive organic base ..................... q.s.',
         usage: 'Water miscible poultry feed supplement liquid oral.',
-        dosage: 'Feeding direction through drinking water:\n•	4 to 5 ml / 100 chicks for 5 to 7 days\n•	5 ml / 100 Broilers / Layers for 5 to 7 days or as directed by nutritionist\n\n(ANIMAL FEED SUPPLEMENT\nNOT FOR HUMAN USE\nFOR USE IN ANIMALS ONLY)'
+        dosage: 'Feeding direction through drinking water:\n•	4 to 5 ml / 100 chicks for 5 to 7 days\n•	5 ml / 100 Broilers / Layers for 5 to 7 days or as directed by nutritionist',
+        storage: 'Keep in a cool dark place.\nKeep away from children.',
+        complianceText: ['ANIMAL FEED SUPPLEMENT', 'NOT FOR HUMAN USE,', 'FOR USE IN ANIMALS ONLY']
       },
       {
         id: 'vitafast-a',
@@ -847,14 +874,18 @@ export const POULTRY_CATEGORIES = [
         subTitle: 'Water-Miscible Vitamin A',
         rating: 4.7,
         image: '/products/vitafast_a_pack.webp',
-        logoImage: '/products/vitafast_a_logo.webp',
+        logoImage: '/products/vitafast_a_logo.webp?v=20261214',
+        logoClassName: 'h-[40px] sm:h-[47px] lg:h-[57px] w-auto max-w-[260px] sm:max-w-[300px] lg:max-w-[340px] object-contain object-left drop-shadow-sm',
         gallery: [
           '/products/vitafast_a_pack.webp',
           '/products/Vitafast A Leaflet.webp'
         ],
-        composition: 'Nutritional value per ml :\n•	Vitamin A ........ 1,00,000 I.U. (As Vitamin A Palmitate)',
+        composition: 'Nutritional value per ml :\n•	Vitamin A ........ 1,00,000 I.U.\n(As Vitamin A Palmitate)',
+        indicationLabel: 'Indications :',
         indication: '•	Prevention & treatment of Vitamin A deficiency\n•	In Breeder – for better Hatchability & production\n•	For maintaining integrity of mucous membranes\n•	For prevention of ataxia & normal bone growth',
-        usage: '•	Chicks: 2-5 ml daily per 100 birds\n•	Growers: 5-10 ml daily per 100 birds\n•	Layers: 5-10 ml daily per 100 birds\n•	Breeder: 10-15 ml/ 100 birds (7-10 days every month)\n•	To be given at least for 7 days in a month in drinking water or as directed by the poultry consultant.\n\n(ANIMAL FEED SUPPLEMENT\nNOT FOR HUMAN USE,\nFOR USE IN ANIMALS ONLY)',
+        usageLabel: 'Usages :',
+        usage: '•	Chicks: 2-5 ml daily per 100 birds\n•	Growers: 5-10 ml daily per 100 birds\n•	Layers: 5-10 ml daily per 100 birds\n•	Breeder: 10-15 ml/ 100 birds (7-10 days every month)\n•	To be given at least for 7 days in a month in drinking water or as directed by the poultry consultant.',
+        complianceText: ['ANIMAL FEED SUPPLEMENT', 'NOT FOR HUMAN USE, FOR USE IN ANIMALS ONLY'],
         presentation: '1 LTR X 12 Jars'
       }
     ]
@@ -878,27 +909,57 @@ export const POULTRY_CATEGORIES = [
           '/products/nutrilivol_forte_pack.webp',
           '/products/Nutrilivol forte - NEW.webp'
         ],
-        composition: '•\tCholine Chloride\n•\tDL Methionine\n•\tLiver Extract\n•\tL-Lysine\n•\tYeast Extract\n•\tManganese\n•\tVitamin B1\n•\tZinc\n•\tVitamin B12\n•\tNiacinamide\n•\tD-Panthenol\n•\tInositol\n•\tFortified with Allicin & Natural complex polysaccharides',
-        benefits: '•\tAllicin & Natural complex polysaccharides boosts immunity, improves appetite, ensures gut health, flavours feed, helps to reduce ammonia odour.\n•\tAllicin has antibacterial & antiviral properties. It helps to reduce abdominal fat.\n•\tProtect liver from toxic effects.\n•\tTreats anorexia and hepatic disorders.\n•\tHelps to control fatty liver condition.\n•\tImmuno-modulatory effects & prevents stress on post-antibiotic therapy.',
-        usage: 'Inclusion Rate :\nBroiler Prestarter / Starter / Layer chicks :\n500 gm/ton of feed\nBroiler Finisher / Layer : 250 gm/ton of feed\nBreeders : 500 gm/ton of feed throughout or as recommended by Poultry Nutritionist\n\n(Animal Feed Supplement\nNot For Human & Medicinal Use\nFor Animal Use Only)',
+        compositionGrid: [
+          ['Choline Chloride', 'Vitamin B12', 'Manganese'],
+          ['Liver Extract', 'D- Panthenol', 'Zinc'],
+          ['Yeast Extract', 'DL Methionine', 'Niacinamide'],
+          ['Vitamin B1', 'L-Lysine', 'Inositol']
+        ],
+        compositionNote: 'Bio-Active Curcumin, Menthol, Allicin & Natural complex polysaccharides\n\nAllicin is responsible for the medicinal properties associated with the Garlic, but It is highly unstable compound. After crushing the garlic, allicin forms immediately but within 15-20 min it gets destroyed completely. So many times birds wont be able to get benefits of raw garlic feeding. With Nutridians extra-stable (ES) technology the Allicin is available to birds.',
+        benefits: '•\tAllicin & Natural complex polysaccharides boosts immunity, improves appetite, ensures gut health, flavours feed, helps to reduce ammonia odour.\n•\tAllicin has antibacterial & antiviral properties.\n•\tIt helps to reduce abdominal fat.\n•\tProtect liver from toxic effects.\n•\tTreats anorexia and hepatic disorders.\n•\tHelps to control fatty liver condition.\n•\tImmuno-modulatory effects & prevents stress on post-antibiotic therapy.',
+        usageLabel: 'Inclusion Rate :',
+        usage: 'Broiler Prestarter / Starter / Layer chicks : 500 gm/ton of feed\nBroiler Finisher / Layer : 250 gm/ton of feed\nBreeders : 500 gm/ton of feed\nthroughout or as recommended by Poultry Nutritionist',
         presentation: '25 KG X 1 Bag'
+      },
+      {
+        id: 'nutrilivol-plus',
+        name: 'Nutrilivol+',
+        title: 'NUTRILIVOL+',
+        subTitle: 'Liver Tonic with Immunity Booster',
+        rating: 4.9,
+        image: '/products/nutrilivol_plus_leaflet.webp?v=20261214',
+        logoImage: '/products/nutrilivol_plus_logo.webp?v=20261214',
+        gallery: [
+          '/products/nutrilivol_plus_leaflet.webp?v=20261214'
+        ],
+        composition: 'Bio-Active Curcumin, Menthol, Allicin & Natural complex polysaccharides',
+        compositionGrid: [
+          ['Choline Chloride', 'Vitamin B12', 'Manganese'],
+          ['Liver Extract', 'D- Panthenol', 'Zinc'],
+          ['Yeast Extract', 'DL Methionine', 'Niacinamide'],
+          ['Vitamin B1', 'L-Lysine', 'Inositol']
+        ],
+        benefits: '•\tNutrilivol+ boosts immunity, improves appetite, ensures gut health, flavours feed, helps to reduce ammonia odour.\n•\tNutrilivol+ helps in flock uniformity & production\n•\tNutrilivol+ reduces stress in poultry\n•\tNutrilivol+ has antibacterial & antiviral properties. It helps to reduce abdominal fat\n•\tNutrilivol+ protect liver from toxic effects\n•\tNutrilivol+ is effective in treating Anorexia, Hepatic & Respiratory Disorders\n•\tNutrilivol+ helps to control fatty liver condition\n•\tNutrilivol+ reduces stress on post-antibiotic therapy\n•\tMenthol in Nutrilivol+ increases performance, decreases morbidity & mortality in poultry',
+        usageLabel: 'Inclusion Rate :',
+        usage: 'Broiler Prestarter / Starter / Layer chicks : 500 gm/ton of feed\nBroiler Finisher / Layer : 250 gm/ton of feed\nBreeders : 500 to 1 kg/ton of feed\nthroughout or as recommended by Poultry Nutritionist',
+        presentation: '25 kg bag'
       },
       {
         id: 'curmint',
         name: 'Curmint',
         title: 'CURMINT',
-        subTitle: 'Blend of Ancient Knowledge With Modern Technology',
+        subTitle: 'Blend of Ancient Knowledge with Modern Technology',
         rating: 4.8,
         image: '/products/curmint_pack.webp',
         logoImage: '/products/curmint_logo.webp',
         gallery: [
           '/products/curmint_pack.webp',
-          '/products/Curmint 01.webp',
-          '/products/Curmint 02.webp'
+          '/products/Curmint 01.webp?v=20261214',
+          '/products/Curmint 02.webp?v=20261214'
         ],
-        composition: 'Curmint Contains :\n• Bio-Active Curcumin\n• Menthol    • Turmerones\n• Fortified with Polyphenols,\n• Antioxidants & Fatty Acids.',
-        benefits: 'Broilers :\n•\tAntiseptic & Anti-inflammatory in Gut\n•\tImprovement in FCR & Daily Weight Gain\n•\tActs as an Immunity Optimizer\n•\tHelps to reduce mortality\n•\tImparts attractive yellow colour to feed\n•\tHelps to reduce abdominal & subcutaneous fat\n•\tImproves Meat Quality\n\nBreeder / Layers :\n•\tHelps to improve Egg Production & Chick Quality\n•\tImprove Flock Uniformity\n•\tActs as an Immunity Optimizer\n•\tHelps to reduce stress in males',
-        usage: '0.5 Kg / ton of feed in all stages of Chickens\n(Layers/ Broilers and Breeders)\nOr as directed by Poultry Nutritionist\n\n(Animal Feed Supplement\nNot For Human & Medicinal Use\nFor Animal Use Only)',
+        composition: '• Bio-Active Curcumin\n• Menthol    • Turmerones\n• Fortified with Polyphenols, Antioxidants & Fatty Acids.',
+        benefits: '**Broilers**\n- Acts as an Antiseptic & Anti-inflammatory in Gut\n- Improvement in FCR & daily weight gain\n- Immunity optimizer\n- Reduces mortality\n- Provides attractive yellow colour to feed\n- Reduces abdominal and subcutaneous fat\n- Improvement in meat quality\n\n**Breeders/Layers**\n- Improves egg production & chick quality\n- Flock uniformity\n- Immunity optimizer\n- Reduces stress in males\n\n**Menthol helps in**\n- Facilitates breathing\n- Improves the function of the respiratory tract\n- Fast relief from respiratory symptoms in poultry',
+        usage: '0.5 Kg / ton of feed in all stages of Chickens\n(Layers/ Broilers and Breeders) or as directed by Poultry Nutritionist',
         presentation: '25 KG X 1 Bag'
       }
     ]

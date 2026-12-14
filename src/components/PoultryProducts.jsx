@@ -411,7 +411,7 @@ export default function PoultryProducts({
                   <Picture
                     src={activeProduct.logoImage}
                     alt={`${activeProduct.name} Logo`}
-                    className="h-14 sm:h-16 lg:h-20 w-auto max-w-[240px] sm:max-w-[300px] lg:max-w-[340px] object-contain object-left drop-shadow-sm"
+                    className={activeProduct.logoClassName || 'h-14 sm:h-16 lg:h-20 w-auto max-w-[240px] sm:max-w-[300px] lg:max-w-[340px] object-contain object-left drop-shadow-sm'}
                     onError={(e) => {
                       e.target.style.display = 'none'
                     }}
@@ -472,10 +472,31 @@ export default function PoultryProducts({
               )}
 
               {/* Composition */}
-              {activeProduct.composition && (
-                <div className="text-xs sm:text-sm text-slate-800 leading-relaxed space-y-1">
+              {(activeProduct.composition || activeProduct.compositionGrid) && (
+                <div className="text-xs sm:text-sm text-slate-800 leading-relaxed space-y-2">
                   <strong className="text-slate-900 font-bold block">Composition :</strong>
-                  <p className="text-slate-700 whitespace-pre-line">{activeProduct.composition}</p>
+                  {activeProduct.composition && (
+                    <p className="text-slate-700 whitespace-pre-line">{activeProduct.composition}</p>
+                  )}
+                  {activeProduct.compositionGrid && (
+                    <div className="space-y-1.5 pt-1 max-w-xl">
+                      {activeProduct.compositionGrid.map((row, rIdx) => (
+                        <div
+                          key={rIdx}
+                          className={`grid gap-x-4 gap-y-1 text-slate-700 ${
+                            row.length >= 4 ? 'grid-cols-2 sm:grid-cols-4' : 'grid-cols-3'
+                          }`}
+                        >
+                          {row.map((cell, cIdx) => (
+                            <span key={cIdx}>{cell}</span>
+                          ))}
+                        </div>
+                      ))}
+                      {activeProduct.compositionNote && (
+                        <p className="text-slate-600 text-xs pt-1 whitespace-pre-line">{activeProduct.compositionNote}</p>
+                      )}
+                    </div>
+                  )}
                 </div>
               )}
 
@@ -523,7 +544,7 @@ export default function PoultryProducts({
               {activeProduct.benefits && (
                 <div className="text-xs sm:text-sm text-slate-800 leading-relaxed space-y-1 pt-1">
                   <strong className="text-slate-900 font-bold block">Benefits :</strong>
-                  <p className="text-slate-700 whitespace-pre-line">{activeProduct.benefits}</p>
+                  <p className="text-slate-700 whitespace-pre-line">{renderFormattedText(activeProduct.benefits)}</p>
                 </div>
               )}
 
@@ -577,7 +598,7 @@ export default function PoultryProducts({
                   {!/^(dosage|dosages)/i.test(activeProduct.dosage.trim()) && (
                     <strong className="text-slate-900 font-bold block">Dosage :</strong>
                   )}
-                  <p className="text-slate-700 whitespace-pre-line">{activeProduct.dosage}</p>
+                  <p className="text-slate-700 whitespace-pre-line">{renderFormattedText(activeProduct.dosage)}</p>
                 </div>
               )}
 
@@ -655,10 +676,14 @@ export default function PoultryProducts({
 
               {/* Bottom Regulatory Compliance Box (Left aligned directly above share section) */}
               <div className="pt-4 flex justify-start w-full">
-                <div className="border border-slate-900 p-2.5 text-left text-[11px] font-bold text-slate-900 leading-tight bg-white shadow-2xs max-w-[240px]">
-                  <p>Animal Feed Supplement</p>
-                  <p>Not For Human &amp; Medicinal Use</p>
-                  <p>For Animal Use Only</p>
+                <div className="border border-slate-900 p-2.5 text-left text-[11px] font-bold text-slate-900 leading-tight bg-white shadow-2xs max-w-[260px]">
+                  {(activeProduct.complianceText || [
+                    'Animal Feed Supplement',
+                    'Not For Human & Medicinal Use',
+                    'For Animal Use Only',
+                  ]).map((line, idx) => (
+                    <p key={idx}>{line}</p>
+                  ))}
                 </div>
               </div>
 
@@ -720,38 +745,6 @@ export default function PoultryProducts({
                   {/* Expandable Client Reviews Drawer */}
                   {isReviewsOpen && (
                     <div className="mt-4 p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-sm space-y-4 animate-in fade-in duration-200 max-w-xl">
-                      <div className="flex items-center justify-between border-b border-slate-200 pb-2.5">
-                        <div className="flex items-center gap-1.5">
-                          <span className="text-amber-500 text-sm">★★★★★</span>
-                          <span className="text-xs font-black text-slate-800">
-                            {activeProduct?.rating ? activeProduct.rating.toFixed(1) : '5.0'} / 5.0
-                          </span>
-                        </div>
-                        <span className="text-[11px] font-bold text-slate-500">Verified Client Feedback</span>
-                      </div>
-
-                      <div className="space-y-3 text-xs">
-                        <div className="border-b border-slate-200/80 pb-3">
-                          <div className="flex items-center justify-between mb-1">
-                            <span className="font-extrabold text-slate-900">Dr. M. S. Reddy (Veterinary Consultant)</span>
-                            <span className="text-[10px] text-slate-400">2 weeks ago</span>
-                          </div>
-                          <p className="text-slate-600 leading-relaxed font-normal">
-                            &ldquo;Consistent batch-to-batch homogeneity and excellent bird gut safety. Recommended for standard rotation schedules.&rdquo;
-                          </p>
-                        </div>
-
-                        <div className="border-b border-slate-200/80 pb-3">
-                          <div className="flex items-center justify-between mb-1">
-                            <span className="font-extrabold text-slate-900">Royal Farms Integration</span>
-                            <span className="text-[10px] text-slate-400">1 month ago</span>
-                          </div>
-                          <p className="text-slate-600 leading-relaxed font-normal">
-                            &ldquo;Noticeable gain in flock performance and zero adverse residue. Prompt dispatch and technical support from Nutridian team.&rdquo;
-                          </p>
-                        </div>
-                      </div>
-
                       {reviewSubmitted ? (
                         <div className="p-2.5 rounded-xl bg-emerald-50 border border-emerald-300 text-emerald-800 text-center font-bold text-xs">
                           Thank you! Your client review has been recorded.
@@ -766,7 +759,7 @@ export default function PoultryProducts({
                               setNewReview({ name: '', rating: 5, comment: '' })
                             }, 4000)
                           }}
-                          className="pt-2 space-y-2 border-t border-slate-200"
+                          className="space-y-2.5"
                         >
                           <span className="text-xs font-black text-slate-900 block">Leave a Client Review</span>
                           <input
